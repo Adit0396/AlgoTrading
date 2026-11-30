@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "picks": [
-        "BSE",
         "APLAPOLLO",
-        "MCX"
+        "CUPID",
+        "GODFRYPHLP"
       ],
-      "pnl_inr": -10841.86
+      "pnl_inr": -1854.55
     }
   ],
   "charts_loaded": 495,

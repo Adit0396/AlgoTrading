@@ -32,3 +32,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-11-25,ETERNAL (Eternal Ltd.) target; ICICIBANK (ICICI Bank Ltd.) stop; JWL (Jupiter Wagons Ltd.) target,3,2,1,0,5329.1,30781.79,38,67
 2026-11-26,HDFCBANK (HDFC Bank Ltd.) target; HINDALCO (Hindalco Industries Ltd.) target; MCX (Multi Commodity Exchange of India Ltd.) target,3,3,0,0,14005.57,44787.36,69,99
 2026-11-27,APLAPOLLO (APL Apollo Tubes Ltd.) stop; BSE (BSE Ltd.) stop; MCX (Multi Commodity Exchange of India Ltd.) closed 3:15,3,0,2,1,-10841.86,33945.5,66,105
+2026-11-30,APLAPOLLO (APL Apollo Tubes Ltd.) closed 3:15; CUPID (Cupid Ltd.) closed 3:15; GODFRYPHLP (Godfrey Phillips India Ltd.) closed 3:15,3,0,0,3,-1854.55,32090.95,59,100
