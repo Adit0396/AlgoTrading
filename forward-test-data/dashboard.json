@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T03:26:51Z",
+ "generated_at": "2026-12-01T10:06:00Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 23,
-  "trades": 69,
-  "target": 22,
+  "sessions": 24,
+  "trades": 72,
+  "target": 25,
   "stop": 29,
   "flat": 18,
-  "winners": 27,
-  "win_rate": 0.391,
-  "pnl_usd": -506.95,
-  "return_on_account": -0.1014,
-  "avg_r": -0.152,
-  "predicted_target_first_pct": 27.298,
-  "actual_target_first_pct": 31.9,
-  "predicted_stop_first_pct": 27.023,
-  "actual_stop_first_pct": 42.0
+  "winners": 30,
+  "win_rate": 0.417,
+  "pnl_usd": -363.64,
+  "return_on_account": -0.0727,
+  "avg_r": -0.104,
+  "predicted_target_first_pct": 26.961,
+  "actual_target_first_pct": 34.7,
+  "predicted_stop_first_pct": 27.293,
+  "actual_stop_first_pct": 40.3
  },
  "daily": [
   {
@@ -157,6 +157,11 @@
    "date": "2026-11-27",
    "pnl_usd": 35.25,
    "cumulative_usd": -506.95
+  },
+  {
+   "date": "2026-11-30",
+   "pnl_usd": 143.31,
+   "cumulative_usd": -363.64
   }
  ],
  "picks": [
@@ -4448,80 +4453,80 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-11-27T14:33:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Prediction: Broadcom Stock Could Have Another Big Year as AI Chip Revenue Accelerates",
      "link": "https://247wallst.com/investing/2026/11/27/prediction-broadcom-stock-could-have-another-big-year-as-ai-chip-revenue-accelerates/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T14:33:02+00:00",
+     "title": "Prediction: Broadcom Stock Could Have Another Big Year as AI Chip Revenue Accelerates"
     },
     {
-     "time": "2026-11-27T14:30:59+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years",
      "link": "https://finance.yahoo.com/markets/stocks/articles/10-best-strong-buy-stocks-142359236.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T14:30:59+00:00",
+     "title": "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years"
     },
     {
-     "time": "2026-11-27T14:27:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/mrvl-post-q3-earnings-time-142700413.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-11-27T14:27:00+00:00",
+     "title": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock?"
     },
     {
-     "time": "2026-11-27T13:47:30+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "AI Needs More Than Nvidia Chips. This Stock Could Benefit",
      "link": "https://247wallst.com/investing/2026/11/27/ai-needs-more-than-nvidia-chips-this-stock-could-benefit/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T13:47:30+00:00",
+     "title": "AI Needs More Than Nvidia Chips. This Stock Could Benefit"
     },
     {
-     "time": "2026-11-27T12:17:49+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "The Next Phase of AI Spending Could Put This Overlooked Stock in the Spotlight",
      "link": "https://247wallst.com/investing/2026/11/27/the-next-phase-of-ai-spending-could-put-this-overlooked-stock-in-the-spotlight/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T12:17:49+00:00",
+     "title": "The Next Phase of AI Spending Could Put This Overlooked Stock in the Spotlight"
     },
     {
-     "time": "2026-11-27T12:15:25+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Broadcom\u2019s 2027 Bull Case: AI Revenue Doubles to $115B and $230B\u2014Here\u2019s What Finally Unlocks the Stock",
      "link": "https://247wallst.com/investing/2026/11/27/broadcoms-2027-bull-case-ai-revenue-doubles-to-115b-and-230b-heres-what-finally-unlocks-the-stock/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T12:15:25+00:00",
+     "title": "Broadcom\u2019s 2027 Bull Case: AI Revenue Doubles to $115B and $230B\u2014Here\u2019s What Finally Unlocks the Stock"
     },
     {
-     "time": "2026-11-27T12:15:06+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Broadcom Makes More AI Money Than AMD\u2014So Why Is AMD\u2019s Stock Crushing It?",
      "link": "https://247wallst.com/investing/2026/11/27/broadcom-makes-more-ai-money-than-amd-so-why-is-amds-stock-crushing-it/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-11-27T12:15:06+00:00",
+     "title": "Broadcom Makes More AI Money Than AMD\u2014So Why Is AMD\u2019s Stock Crushing It?"
     },
     {
-     "time": "2026-11-27T11:48:37+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Why Is Broadcom Stock Rallying Today?",
      "link": "https://investorshub.advfn.com/market-news/article/40785/why-is-broadcom-stock-rallying-today?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T11:48:37+00:00",
+     "title": "Why Is Broadcom Stock Rallying Today?"
     }
    ]
   },
@@ -4569,82 +4574,264 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-11-27T14:56:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market",
      "link": "https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T14:56:00+00:00",
+     "title": "Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today\u2019s Market"
     },
     {
-     "time": "2026-11-27T14:52:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More.",
      "link": "https://finance.yahoo.com/m/4d380fe9-e29b-3b6c-8f18-28ee89ad558e/spacex-stock-jumps-thanks-to.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T14:52:00+00:00",
+     "title": "SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More."
     },
     {
-     "time": "2026-11-27T14:30:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How Leopold Aschenbrenner made a $225 million bet on AI infrastructure",
      "link": "https://finance.yahoo.com/video/leopold-aschenbrenner-made-225-million-143000764.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-11-27T14:30:00+00:00",
+     "title": "How Leopold Aschenbrenner made a $225 million bet on AI infrastructure"
     },
     {
-     "time": "2026-11-27T14:28:28+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Kioxia Stock Has Soared 21% in Two Days After an Nvidia SSD Test",
      "link": "https://247wallst.com/investing/2026/11/27/kioxia-stock-has-soared-21-in-two-days-after-an-nvidia-ssd-test/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
+     "time": "2026-11-27T14:28:28+00:00",
+     "title": "Kioxia Stock Has Soared 21% in Two Days After an Nvidia SSD Test"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "analyst"
+     ],
+     "time": "2026-11-27T13:58:40+00:00",
+     "title": "SanDisk Jumps 10% as Investors Return to Beaten-Down Memory Stocks; Micron and SK Hynix Rise 6% Despite TrendForce DRAM Warning"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://247wallst.com/investing/2026/11/27/why-sandisks-path-to-170-in-2027-hinges-on-one-test-of-its-multi-year-contracts/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-11-27T13:45:22+00:00",
+     "title": "Why SanDisk\u2019s Path to $170 in 2027 Hinges on One Test of Its Multi-Year Contracts"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://stocktwits.com/news-articles/markets/equity/sndk-mu-wdc-other-memory-stocks-rally-as-investors-return-to-beaten-down-ai-names/cNbCupeR9ND?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-11-27T13:19:21+00:00",
+     "title": "SNDK, MU, WDC, Other Memory Stocks Rally As Investors Return To Beaten-Down AI Names"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.tikr.com/blog/micron-stock-david-tepper-george-soros-investors?ref=yahoofinance&tlnk=yf-261127-3fj98j3p&.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-11-27T12:25:49+00:00",
+     "title": "David Tepper, George Soros and 2 Other Famous Investors Own Micron. Here\u2019s Who Bought and Sold Recently"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 284.23,
+   "stop": 281.06,
+   "target": 287.4,
+   "risk_per_share": 3.17,
+   "shares": 15.0,
+   "position_usd": 4263.45,
+   "max_loss_usd": 47.55,
+   "tm_target_pct": 25.1,
+   "tm_stop_pct": 45.2,
+   "tm_neither_pct": 29.6,
+   "tm_green_pct": 37.8,
+   "tm_avg_r": -0.226,
+   "hist_fired": 31.0,
+   "hist_target": 9.0,
+   "hist_stop": 17.0,
+   "hist_close": 5.0,
+   "hist_avg_r": -0.311,
+   "verdict": "Leans toward the stop: target first 25.1 % vs stop first 45.2 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:40",
+   "exit_price": 287.4,
+   "r_multiple": 1.0,
+   "pnl_usd": 47.55,
+   "dollar_volume_to_1015": 2141114904.0,
+   "scan_hits": 76.0,
+   "seed": 19.0,
+   "run_at": "2026-12-01 10:00 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-11-30 20:54 UTC, after this entry",
+   "or_high": 283.72,
+   "or_low": 278.4,
+   "breakout_pct": 0.18,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 284.23,
+   "rank": 1.0,
+   "candidates": 23.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "NFLX",
+   "name": "Netflix, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 60.82,
+   "stop": 60.25,
+   "target": 61.39,
+   "risk_per_share": 0.57,
+   "shares": 82.0,
+   "position_usd": 4987.24,
+   "max_loss_usd": 46.74,
+   "tm_target_pct": 28.8,
+   "tm_stop_pct": 49.4,
+   "tm_neither_pct": 21.8,
+   "tm_green_pct": 39.3,
+   "tm_avg_r": -0.211,
+   "hist_fired": 22.0,
+   "hist_target": 9.0,
+   "hist_stop": 6.0,
+   "hist_close": 7.0,
+   "hist_avg_r": 0.167,
+   "verdict": "Leans toward the stop: target first 28.8 % vs stop first 49.4 %.",
+   "actual_outcome": "target",
+   "exit_time": "12:20",
+   "exit_price": 61.39,
+   "r_multiple": 1.0,
+   "pnl_usd": 46.74,
+   "dollar_volume_to_1015": 258934130.0,
+   "scan_hits": 76.0,
+   "seed": 19.0,
+   "run_at": "2026-12-01 10:00 UTC",
+   "note": "",
+   "news_before_entry": "5 items (earnings, people); latest: George Soros, Cathie Wood and 2 Other Famous Investors Own Netflix. Here\u2019s Who Bought and Sold Recently",
+   "or_high": 60.63,
+   "or_low": 59.87,
+   "breakout_pct": 0.31,
+   "breakout_time": "10:05 AM",
+   "breakout_price": 60.79,
+   "rank": 3.0,
+   "candidates": 23.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-11-30T14:22:46+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "George Soros, Cathie Wood and 2 Other Famous Investors Own Netflix. Here\u2019s Who Bought and Sold Recently",
+     "link": "https://www.tikr.com/blog/george-soros-cathie-wood-and-2-other-famous-investors-own-netflix-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261130-jrhr4h3v&.tsrc=rss",
+     "tags": [],
      "important": false
     },
     {
-     "time": "2026-11-27T13:58:40+00:00",
+     "time": "2026-11-30T14:20:16+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "SanDisk Jumps 10% as Investors Return to Beaten-Down Memory Stocks; Micron and SK Hynix Rise 6% Despite TrendForce DRAM Warning",
-     "link": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/?.tsrc=rss",
+     "title": "Can Netflix's CEO Keep Growth In Double Digits?",
+     "link": "https://www.trefis.com/stock/nflx/articles/629746/can-netflix-s-ceo-keep-growth-in-double-digits/2026-11-30?.tsrc=rss",
      "tags": [
-      "analyst"
+      "people"
      ],
      "important": false
     },
     {
-     "time": "2026-11-27T13:45:22+00:00",
+     "time": "2026-11-30T13:38:33+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Why SanDisk\u2019s Path to $170 in 2027 Hinges on One Test of Its Multi-Year Contracts",
-     "link": "https://247wallst.com/investing/2026/11/27/why-sandisks-path-to-170-in-2027-hinges-on-one-test-of-its-multi-year-contracts/?.tsrc=rss",
+     "title": "David Einhorn and 9 Other Big Funds Bought Comcast Last Quarter, While 8 Sold. Who\u2019s Right?",
+     "link": "https://www.tikr.com/blog/comcast-stock-david-einhorn-big-funds-bought-sold?ref=yahoofinance&tlnk=yf-261130-6xc5wxv5&.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-11-27T13:19:21+00:00",
+     "time": "2026-11-30T12:55:58+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "SNDK, MU, WDC, Other Memory Stocks Rally As Investors Return To Beaten-Down AI Names",
-     "link": "https://stocktwits.com/news-articles/markets/equity/sndk-mu-wdc-other-memory-stocks-rally-as-investors-return-to-beaten-down-ai-names/cNbCupeR9ND?.tsrc=rss",
-     "tags": [],
+     "title": "Netflix Cut Its 2026 Ad Forecast to $2.7 Billion. Is Cash Flow Strong Enough?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-cut-2026-ad-forecast-125558959.html?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
      "important": false
     },
     {
-     "time": "2026-11-27T12:25:49+00:00",
+     "time": "2026-11-30T04:44:44+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "David Tepper, George Soros and 2 Other Famous Investors Own Micron. Here\u2019s Who Bought and Sold Recently",
-     "link": "https://www.tikr.com/blog/micron-stock-david-tepper-george-soros-investors?ref=yahoofinance&tlnk=yf-261127-3fj98j3p&.tsrc=rss",
+     "title": "NFLX, AMZN, DIS, SKYD Stocks In Focus: UK Could Reportedly Make Netflix And Amazon Prime Subscribers Pay BBC License Fee",
+     "link": "https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw?.tsrc=rss",
      "tags": [],
      "important": false
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "SMMT",
+   "name": "Summit Therapeutics Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 18.44,
+   "stop": 17.3,
+   "target": 19.58,
+   "risk_per_share": 1.14,
+   "shares": 43.0,
+   "position_usd": 792.92,
+   "max_loss_usd": 49.02,
+   "tm_target_pct": 4.7,
+   "tm_stop_pct": 5.1,
+   "tm_neither_pct": 90.1,
+   "tm_green_pct": 45.3,
+   "tm_avg_r": -0.05,
+   "hist_fired": 31.0,
+   "hist_target": 13.0,
+   "hist_stop": 16.0,
+   "hist_close": 2.0,
+   "hist_avg_r": -0.093,
+   "verdict": "Close to a coin flip: target first 4.7 % vs stop first 5.1 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:50",
+   "exit_price": 19.58,
+   "r_multiple": 1.0,
+   "pnl_usd": 49.02,
+   "dollar_volume_to_1015": 375408679.0,
+   "scan_hits": 76.0,
+   "seed": 19.0,
+   "run_at": "2026-12-01 10:00 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-11-30 15:30 UTC, after this entry",
+   "or_high": 18.3,
+   "or_low": 16.3,
+   "breakout_pct": 0.77,
+   "breakout_time": "9:55 AM",
+   "breakout_price": 18.32,
+   "rank": 2.0,
+   "candidates": 23.0,
+   "rule": "v3",
+   "news": []
   }
  ]
 }
