@@ -371,3 +371,9 @@ date,strategy,trades,pnl,detail
 2026-11-25,vwap,6,71.96,6 flips; +$71.96
 2026-11-25,momentum,1,-7.62,SPY short -$7.62 (first half hour -2.12%)
 2026-11-25,noise,0,0.0,stayed inside the noise area
+2026-11-30,v2,3,143.31,GOOGL +$47.55; SMMT +$49.02; NFLX +$46.74
+2026-11-30,learned,3,143.31,Current rule: GOOGL SMMT NFLX
+2026-11-30,sip,2,-59.47,KNTK long not triggered; SMMT long -$33.78; LFST short -$25.69
+2026-11-30,vwap,9,-16.65,9 flips; -$16.65
+2026-11-30,momentum,1,-8.22,SPY long -$8.22 (first half hour +0.35%)
+2026-11-30,noise,0,0,stayed inside the noise area
