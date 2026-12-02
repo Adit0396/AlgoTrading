@@ -376,4 +376,10 @@ date,strategy,trades,pnl,detail
 2026-11-30,sip,2,-59.47,KNTK long not triggered; SMMT long -$33.78; LFST short -$25.69
 2026-11-30,vwap,9,-16.65,9 flips; -$16.65
 2026-11-30,momentum,1,-8.22,SPY long -$8.22 (first half hour +0.35%)
-2026-11-30,noise,0,0,stayed inside the noise area
+2026-11-30,noise,0,0.0,stayed inside the noise area
+2026-12-01,v2,3,120.79,AMD +$45.09; GOOGL +$28.48; META +$47.22
+2026-12-01,learned,3,120.79,Current rule: AMD GOOGL META
+2026-12-01,sip,2,12.87,XYZ long +$51.97; RBRK long -$39.10; MWH short not triggered
+2026-12-01,vwap,4,-0.72,4 flips; -$0.72
+2026-12-01,momentum,1,-0.6,SPY long -$0.60 (first half hour +0.83%)
+2026-12-01,noise,1,-16.56,SPY long -$16.56

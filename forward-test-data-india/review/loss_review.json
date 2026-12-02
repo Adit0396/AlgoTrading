@@ -1058,5 +1058,31 @@
   ],
   "best": "Buy the pullback",
   "best_pnl": -324.0
+ },
+ {
+  "date": "2026-12-01",
+  "symbol": "BSE",
+  "name": "BSE Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -2532.6,
+  "wrong": "Market falling at entry (index -0.14% since the open); Chased the breakout (1.08% above the range); Wide stop (risk 1.89% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    1600.2
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 1600.2
  }
 ]

@@ -22,3 +22,4 @@ date,rule,exit,skips,picks,pnl
 2026-11-24,Current rule,base,,AAPL MSFT AMZN,2.41
 2026-11-25,Current rule,base,,GOOGL META PLTR,-54.01
 2026-11-30,Current rule,base,,GOOGL SMMT NFLX,143.31
+2026-12-01,Current rule,base,,AMD GOOGL META,120.79
