@@ -419,6 +419,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    59,
    100
+  ],
+  [
+   "'2026-12-01",
+   "'BSE (BSE Ltd.) closed 3:15; KALYANKJIL (Kalyan Jewellers India Ltd.) closed 3:15; WOCKPHARMA (Wockhardt Ltd.) closed 3:15",
+   3,
+   0,
+   0,
+   3,
+   1806.9,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   71,
+   101
   ]
  ]
 }
