@@ -299,6 +299,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    23,
    76
+  ],
+  [
+   "'2026-12-01",
+   "'AMD (Advanced Micro Devices, Inc.) target; GOOGL (Alphabet Inc.) target; META (Meta Platforms, Inc.) target",
+   3,
+   3,
+   0,
+   0,
+   120.79,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   40,
+   126
   ]
  ]
 }

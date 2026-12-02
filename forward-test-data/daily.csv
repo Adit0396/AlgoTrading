@@ -23,3 +23,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-11-25,"GOOGL (Alphabet Inc.) stop; META (Meta Platforms, Inc.) target; PLTR (Palantir Technologies Inc.) stop",3,1,2,0,-54.01,-542.2,58,111
 2026-11-27,"AMZN (Amazon.com, Inc.) target; AVGO (Broadcom Inc.) stop; SNDK (Sandisk Corporation) target",3,2,1,0,35.25,-506.95,70,91
 2026-11-30,"GOOGL (Alphabet Inc.) target; NFLX (Netflix, Inc.) target; SMMT (Summit Therapeutics Inc.) target",3,3,0,0,143.31,-363.64,23,76
+2026-12-01,"AMD (Advanced Micro Devices, Inc.) target; GOOGL (Alphabet Inc.) target; META (Meta Platforms, Inc.) target",3,3,0,0,120.79,-242.85,40,126
