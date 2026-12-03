@@ -1,0 +1,41 @@
+name: India live-money check
+
+# Simulation only. This workflow never places, stages or drafts an order.
+# Run by hand: replays the last ~45 NSE sessions at a Rs 10,000 account with Zerodha's charges and slippage.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forward-test
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get the day-trader skill pack (pinned)
+        run: |
+          git clone --quiet https://github.com/Jakeschincariol/day-trader-skill.git day-trader-skill
+          git -C day-trader-skill checkout --quiet 3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd
+      - name: Check
+        run: python -I -u live_check.py --repo day-trader-skill
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "orb-forward-test bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add forward-test-data-india/live-check 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -m "India live-money check $(date -u +%Y-%m-%d)"
+            git pull --rebase --quiet origin main
+            git push
+          fi
