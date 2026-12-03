@@ -385,7 +385,14 @@ date,strategy,trades,pnl,detail
 2026-12-01,momentum,1,590.46,NIFTYBEES long +₹590.46 (first half hour +0.21%)
 2026-12-01,noise,0,0.0,stayed inside the noise area
 2026-12-02,v2,3,8087.87,"TECHNOE -₹1,909.60; DIVISLAB +₹4,998.00; ASHOKLEY +₹4,999.47"
+2026-12-02,learned,3,8087.87,Current rule: TECHNOE DIVISLAB ASHOKLEY
 2026-12-02,sip,3,-6384.77,"ABCAPITAL short -₹1,299.94; APLAPOLLO short -₹3,413.85; TEJASNET short -₹1,670.98"
 2026-12-02,vwap,9,-3008.3,"9 flips; -₹3,008.30"
 2026-12-02,momentum,1,375.54,NIFTYBEES short +₹375.54 (first half hour -1.28%)
 2026-12-02,noise,3,-17.58,NIFTYBEES short +₹512.08; NIFTYBEES short -₹683.19; NIFTYBEES short +₹153.53
+2026-12-03,v2,3,11867.76,"THERMAX +₹4,983.30; KAYNES +₹4,992.96; MCX +₹1,891.50"
+2026-12-03,learned,3,11867.76,Current rule: THERMAX KAYNES MCX
+2026-12-03,sip,2,-2907.67,"TRITURBINE long not triggered; UNOMINDA long -₹1,263.00; COHANCE long -₹1,644.67"
+2026-12-03,vwap,12,-1278.77,"12 flips; -₹1,278.77"
+2026-12-03,momentum,1,427.25,NIFTYBEES long +₹427.25 (first half hour +0.27%)
+2026-12-03,noise,0,0,stayed inside the noise area
