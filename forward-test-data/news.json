@@ -1624,5 +1624,49 @@
   "AMD": [],
   "GOOGL": [],
   "META": []
+ },
+ "2026-12-02": {
+  "BE": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/bloom-energy-just-gained-47-in-a-week-is-spacexs-4-3gw-plan-really-that-good?ref=yahoofinance&tlnk=yf-261202-6r7cw263&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-02T15:20:38+00:00",
+    "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/be/articles/630489/is-bloom-energy-stock-still-a-buy-today/2026-12-02?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-02T15:12:03+00:00",
+    "title": "Is Bloom Energy Stock Still A Buy Today?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/02/bloom-energy-is-down-53-from-its-high-here-s-what-it-takes-to-get-back-to-the-peak/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-02T15:05:01+00:00",
+    "title": "Bloom Energy Is Down 53% From Its High. Here\u2019s What It Takes to Get Back to the Peak."
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/02/bloom-energy-just-rallied-45-in-a-week-is-300-or-150-next-for-be-stock/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "deal"
+    ],
+    "time": "2026-12-02T15:05:00+00:00",
+    "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?"
+   }
+  ],
+  "SPCX": [],
+  "TSLA": []
  }
 }
