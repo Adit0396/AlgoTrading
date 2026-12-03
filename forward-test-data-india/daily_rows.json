@@ -431,6 +431,30 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    71,
    101
+  ],
+  [
+   "'2026-12-02",
+   "'ASHOKLEY (Ashok Leyland Ltd.) target; DIVISLAB (Divi's Laboratories Ltd.) target; TECHNOE (Techno Electric & Engineering Company Ltd.) closed 3:15",
+   3,
+   2,
+   0,
+   1,
+   8087.87,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   20,
+   29
+  ],
+  [
+   "'2026-12-03",
+   "'KAYNES (Kaynes Technology India Ltd.) target; MCX (Multi Commodity Exchange of India Ltd.) closed 3:15; THERMAX (Thermax Ltd.) target",
+   3,
+   2,
+   0,
+   1,
+   11867.76,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   33,
+   57
   ]
  ]
 }

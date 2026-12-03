@@ -1,13 +1,22 @@
 {
   "days": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "picks": [
-        "BSE",
-        "KALYANKJIL",
-        "WOCKPHARMA"
+        "TECHNOE",
+        "DIVISLAB",
+        "ASHOKLEY"
       ],
-      "pnl_inr": 1806.9
+      "pnl_inr": 8087.87
+    },
+    {
+      "date": "2026-12-03",
+      "picks": [
+        "THERMAX",
+        "KAYNES",
+        "MCX"
+      ],
+      "pnl_inr": 11867.76
     }
   ],
   "charts_loaded": 495,
