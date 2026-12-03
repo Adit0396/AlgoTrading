@@ -1,0 +1,249 @@
+{
+ "days": [
+  "2026-09-28",
+  "2026-12-02",
+  43
+ ],
+ "capital": 10000.0,
+ "leverage": 5.0,
+ "results": [
+  {
+   "name": "Stocks in Play, stop 10% of ATR",
+   "days": 43,
+   "trades": 90,
+   "slip_0": {
+    "net": 446.93,
+    "wins": 17,
+    "win_rate": 0.189,
+    "max_drawdown": -1193.84,
+    "net_without_top5": -2331.94,
+    "per_month": 218.27
+   },
+   "slip_0.05": {
+    "net": -996.84,
+    "wins": 17,
+    "win_rate": 0.189,
+    "max_drawdown": -1481.99,
+    "net_without_top5": -3692.95,
+    "per_month": -486.83
+   },
+   "slip_0.1": {
+    "net": -2440.61,
+    "wins": 17,
+    "win_rate": 0.189,
+    "max_drawdown": -2611.53,
+    "net_without_top5": -5053.97,
+    "per_month": -1191.93
+   },
+   "gross": 1981.78,
+   "charges": 1534.85,
+   "avg_position": 16037.4,
+   "avg_risk": 53.07,
+   "avg_charges": 17.05
+  },
+  {
+   "name": "Stocks in Play, stop 10% of ATR, long only",
+   "days": 43,
+   "trades": 51,
+   "slip_0": {
+    "net": 682.45,
+    "wins": 11,
+    "win_rate": 0.216,
+    "max_drawdown": -836.74,
+    "net_without_top5": -1606.02,
+    "per_month": 333.29
+   },
+   "slip_0.05": {
+    "net": -140.73,
+    "wins": 11,
+    "win_rate": 0.216,
+    "max_drawdown": -1263.94,
+    "net_without_top5": -2347.18,
+    "per_month": -68.73
+   },
+   "slip_0.1": {
+    "net": -963.9,
+    "wins": 11,
+    "win_rate": 0.216,
+    "max_drawdown": -1974.89,
+    "net_without_top5": -3088.35,
+    "per_month": -470.74
+   },
+   "gross": 1557.59,
+   "charges": 875.15,
+   "avg_position": 16127.18,
+   "avg_risk": 51.49,
+   "avg_charges": 17.16
+  },
+  {
+   "name": "Stocks in Play, stop 25% of ATR",
+   "days": 43,
+   "trades": 90,
+   "slip_0": {
+    "net": 2161.06,
+    "wins": 31,
+    "win_rate": 0.344,
+    "max_drawdown": -1214.71,
+    "net_without_top5": -1153.96,
+    "per_month": 1055.4
+   },
+   "slip_0.05": {
+    "net": 1081.37,
+    "wins": 31,
+    "win_rate": 0.344,
+    "max_drawdown": -1524.54,
+    "net_without_top5": -2165.25,
+    "per_month": 528.11
+   },
+   "slip_0.1": {
+    "net": 1.68,
+    "wins": 31,
+    "win_rate": 0.344,
+    "max_drawdown": -1901.14,
+    "net_without_top5": -3176.54,
+    "per_month": 0.82
+   },
+   "gross": 3309.06,
+   "charges": 1148.0,
+   "avg_position": 11988.11,
+   "avg_risk": 92.09,
+   "avg_charges": 12.76
+  },
+  {
+   "name": "Stocks in Play, stop 25% of ATR, long only",
+   "days": 43,
+   "trades": 51,
+   "slip_0": {
+    "net": 1862.07,
+    "wins": 21,
+    "win_rate": 0.412,
+    "max_drawdown": -656.5,
+    "net_without_top5": -364.82,
+    "per_month": 909.38
+   },
+   "slip_0.05": {
+    "net": 1228.77,
+    "wins": 21,
+    "win_rate": 0.412,
+    "max_drawdown": -793.96,
+    "net_without_top5": -928.03,
+    "per_month": 600.1
+   },
+   "slip_0.1": {
+    "net": 595.46,
+    "wins": 21,
+    "win_rate": 0.412,
+    "max_drawdown": -988.32,
+    "net_without_top5": -1491.25,
+    "per_month": 290.81
+   },
+   "gross": 2535.51,
+   "charges": 673.44,
+   "avg_position": 12394.28,
+   "avg_risk": 92.7,
+   "avg_charges": 13.2
+  },
+  {
+   "name": "Stocks in Play, stop 50% of ATR",
+   "days": 43,
+   "trades": 90,
+   "slip_0": {
+    "net": 1056.62,
+    "wins": 40,
+    "win_rate": 0.444,
+    "max_drawdown": -773.63,
+    "net_without_top5": -761.15,
+    "per_month": 516.03
+   },
+   "slip_0.05": {
+    "net": 517.7,
+    "wins": 40,
+    "win_rate": 0.444,
+    "max_drawdown": -943.64,
+    "net_without_top5": -1261.24,
+    "per_month": 252.83
+   },
+   "slip_0.1": {
+    "net": -21.22,
+    "wins": 39,
+    "win_rate": 0.433,
+    "max_drawdown": -1123.97,
+    "net_without_top5": -1761.34,
+    "per_month": -10.36
+   },
+   "gross": 1629.64,
+   "charges": 573.02,
+   "avg_position": 5986.68,
+   "avg_risk": 89.95,
+   "avg_charges": 6.37
+  },
+  {
+   "name": "Stocks in Play, stop 50% of ATR, long only",
+   "days": 43,
+   "trades": 51,
+   "slip_0": {
+    "net": 657.54,
+    "wins": 25,
+    "win_rate": 0.49,
+    "max_drawdown": -386.35,
+    "net_without_top5": -510.98,
+    "per_month": 321.12
+   },
+   "slip_0.05": {
+    "net": 339.31,
+    "wins": 25,
+    "win_rate": 0.49,
+    "max_drawdown": -442.83,
+    "net_without_top5": -791.81,
+    "per_month": 165.71
+   },
+   "slip_0.1": {
+    "net": 21.08,
+    "wins": 24,
+    "win_rate": 0.471,
+    "max_drawdown": -499.3,
+    "net_without_top5": -1072.64,
+    "per_month": 10.29
+   },
+   "gross": 995.9,
+   "charges": 338.36,
+   "avg_position": 6230.71,
+   "avg_risk": 91.26,
+   "avg_charges": 6.63
+  },
+  {
+   "name": "Current rule (15-min ORB, long only)",
+   "days": 43,
+   "trades": 114,
+   "slip_0": {
+    "net": -676.46,
+    "wins": 52,
+    "win_rate": 0.456,
+    "max_drawdown": -1217.28,
+    "net_without_top5": -1137.28,
+    "per_month": -330.37
+   },
+   "slip_0.05": {
+    "net": -1440.83,
+    "wins": 52,
+    "win_rate": 0.456,
+    "max_drawdown": -1543.46,
+    "net_without_top5": -1877.31,
+    "per_month": -703.66
+   },
+   "slip_0.1": {
+    "net": -2205.2,
+    "wins": 52,
+    "win_rate": 0.456,
+    "max_drawdown": -2257.0,
+    "net_without_top5": -2619.8,
+    "per_month": -1076.96
+   },
+   "gross": 136.02,
+   "charges": 812.48,
+   "avg_position": 6705.13,
+   "avg_risk": 87.45,
+   "avg_charges": 7.13
+  }
+ ]
+}
