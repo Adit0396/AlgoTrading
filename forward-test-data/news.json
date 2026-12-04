@@ -1668,5 +1668,165 @@
   ],
   "SPCX": [],
   "TSLA": []
+ },
+ "2026-12-03": {
+  "IBM": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/ai/articles/orvera-ai-appoints-shruti-gupta-151500015.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "people"
+    ],
+    "time": "2026-12-03T15:15:00+00:00",
+    "title": "Orvera AI Appoints Shruti Gupta as Head of Channel Partnerships"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/ionq-soars-13-as-encryption-warning-lifts-quantum-stocks-cloudflare-ceo-says-no-longer-a-drill?ref=yahoofinance&tlnk=yf-261203-hhrcj3xj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "people"
+    ],
+    "time": "2026-12-03T15:13:14+00:00",
+    "title": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says \u201cNo Longer a Drill\u201d"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/03/ibm-vs-ionq-which-quantum-stock-is-the-better-buy-during-the-encryption-scare/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "analyst"
+    ],
+    "time": "2026-12-03T15:07:02+00:00",
+    "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T14:56:12+00:00",
+    "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/articles/business-process-modelling-market-report-144100295.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "capital"
+    ],
+    "time": "2026-12-03T14:41:00+00:00",
+    "title": "Business Process Modelling Market Report 2026 Forecasts Growth from $27.2 Billion (2025) to $43.65 Billion by 2030, Profiling Microsoft, IBM, Oracle, Pegasystems, Appian, Camunda & Other Key Players"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/articles/business-process-testing-simulation-market-144000485.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "capital"
+    ],
+    "time": "2026-12-03T14:40:00+00:00",
+    "title": "Business Process Testing and Simulation Market Report 2026 Forecasts Growth from $46.48 Billion (2025) to $82.6 Billion by 2030, Profiling IBM, Oracle, Dassault Syst\u00e8mes, Pegasystems, Appian & Other Key Players"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-aims-plug-cloud-vulnerabilities-143800198.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T14:38:00+00:00",
+    "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?"
+   }
+  ],
+  "SNDK": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron?ref=yahoofinance&tlnk=yf-261203-7337853r&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "analyst"
+    ],
+    "time": "2026-12-03T15:18:17+00:00",
+    "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T15:06:13+00:00",
+    "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/03/micron-could-be-sitting-on-one-of-the-biggest-opportunities-in-the-ai-revolution/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-03T15:04:28+00:00",
+    "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T14:42:01+00:00",
+    "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/03/micron-vs-sandisk-the-ai-memory-boom-is-big-enough-for-both-heres-the-better-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T14:11:02+00:00",
+    "title": "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy."
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-03T13:45:00+00:00",
+    "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/m/6702bc4f-da11-34a4-8941-b1c367e1c72b/tesla-forgets-its-memory.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-03T13:39:14+00:00",
+    "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip."
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset?ref=yahoofinance&tlnk=yf-261203-599v9fgc&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "people"
+    ],
+    "time": "2026-12-03T13:35:47+00:00",
+    "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d"
+   }
+  ],
+  "TSLA": []
  }
 }

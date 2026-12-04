@@ -323,6 +323,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    82,
    149
+  ],
+  [
+   "'2026-12-03",
+   "'IBM (International Business Machines Corporation) target; SNDK (Sandisk Corporation) target; TSLA (Tesla, Inc.) target",
+   3,
+   3,
+   0,
+   0,
+   132.36,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   72,
+   117
   ]
  ]
 }

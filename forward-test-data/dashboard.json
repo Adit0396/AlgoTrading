@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:07:14Z",
+ "generated_at": "2026-12-04T10:47:42Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 26,
-  "trades": 78,
-  "target": 31,
+  "sessions": 27,
+  "trades": 81,
+  "target": 34,
   "stop": 29,
   "flat": 18,
-  "winners": 36,
-  "win_rate": 0.462,
-  "pnl_usd": -107.46,
-  "return_on_account": -0.0215,
-  "avg_r": -0.019,
-  "predicted_target_first_pct": 28.321,
-  "actual_target_first_pct": 39.7,
-  "predicted_stop_first_pct": 29.244,
-  "actual_stop_first_pct": 37.2
+  "winners": 39,
+  "win_rate": 0.481,
+  "pnl_usd": 24.9,
+  "return_on_account": 0.005,
+  "avg_r": 0.019,
+  "predicted_target_first_pct": 28.573,
+  "actual_target_first_pct": 42.0,
+  "predicted_stop_first_pct": 29.71,
+  "actual_stop_first_pct": 35.8
  },
  "daily": [
   {
@@ -172,6 +172,11 @@
    "date": "2026-12-02",
    "pnl_usd": 135.39,
    "cumulative_usd": -107.46
+  },
+  {
+   "date": "2026-12-03",
+   "pnl_usd": 132.36,
+   "cumulative_usd": 24.9
   }
  ],
  "picks": [
@@ -5019,42 +5024,42 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-02T15:20:38+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?",
      "link": "https://www.tikr.com/blog/bloom-energy-just-gained-47-in-a-week-is-spacexs-4-3gw-plan-really-that-good?ref=yahoofinance&tlnk=yf-261202-6r7cw263&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-02T15:20:38+00:00",
+     "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?"
     },
     {
-     "time": "2026-12-02T15:12:03+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Is Bloom Energy Stock Still A Buy Today?",
      "link": "https://www.trefis.com/stock/be/articles/630489/is-bloom-energy-stock-still-a-buy-today/2026-12-02?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-02T15:12:03+00:00",
+     "title": "Is Bloom Energy Stock Still A Buy Today?"
     },
     {
-     "time": "2026-12-02T15:05:01+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bloom Energy Is Down 53% From Its High. Here\u2019s What It Takes to Get Back to the Peak.",
      "link": "https://www.fool.com/investing/2026/12/02/bloom-energy-is-down-53-from-its-high-here-s-what-it-takes-to-get-back-to-the-peak/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-02T15:05:01+00:00",
+     "title": "Bloom Energy Is Down 53% From Its High. Here\u2019s What It Takes to Get Back to the Peak."
     },
     {
-     "time": "2026-12-02T15:05:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
      "link": "https://247wallst.com/investing/2026/12/02/bloom-energy-just-rallied-45-in-a-week-is-300-or-150-next-for-be-stock/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "deal"
      ],
-     "important": false
+     "time": "2026-12-02T15:05:00+00:00",
+     "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?"
     }
    ]
   },
@@ -5143,6 +5148,293 @@
    "breakout_price": 422.18,
    "rank": 1.0,
    "candidates": 82.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "IBM",
+   "name": "International Business Machines Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 268.51,
+   "stop": 264.26,
+   "target": 272.76,
+   "risk_per_share": 4.25,
+   "shares": 11.0,
+   "position_usd": 2953.61,
+   "max_loss_usd": 46.75,
+   "tm_target_pct": 21.2,
+   "tm_stop_pct": 21.6,
+   "tm_neither_pct": 57.1,
+   "tm_green_pct": 48.4,
+   "tm_avg_r": -0.016,
+   "hist_fired": 34.0,
+   "hist_target": 13.0,
+   "hist_stop": 14.0,
+   "hist_close": 7.0,
+   "hist_avg_r": -0.042,
+   "verdict": "Close to a coin flip: target first 21.2 % vs stop first 21.6 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:50",
+   "exit_price": 272.76,
+   "r_multiple": 1.0,
+   "pnl_usd": 46.75,
+   "dollar_volume_to_1015": 916338328.0,
+   "scan_hits": 117.0,
+   "seed": 19.0,
+   "run_at": "2026-12-04 10:42 UTC",
+   "note": "",
+   "news_before_entry": "7 items (analyst, capital, people); latest: Orvera AI Appoints Shruti Gupta as Head of Channel Partnerships",
+   "or_high": 267.37,
+   "or_low": 261.16,
+   "breakout_pct": 0.43,
+   "breakout_time": "9:55 AM",
+   "breakout_price": 267.86,
+   "rank": 3.0,
+   "candidates": 72.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-03T15:15:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Orvera AI Appoints Shruti Gupta as Head of Channel Partnerships",
+     "link": "https://finance.yahoo.com/technology/ai/articles/orvera-ai-appoints-shruti-gupta-151500015.html?.tsrc=rss",
+     "tags": [
+      "people"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T15:13:14+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says \u201cNo Longer a Drill\u201d",
+     "link": "https://www.tikr.com/blog/ionq-soars-13-as-encryption-warning-lifts-quantum-stocks-cloudflare-ceo-says-no-longer-a-drill?ref=yahoofinance&tlnk=yf-261203-hhrcj3xj&.tsrc=rss",
+     "tags": [
+      "people"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T15:07:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
+     "link": "https://www.fool.com/investing/2026/12/03/ibm-vs-ionq-which-quantum-stock-is-the-better-buy-during-the-encryption-scare/?.tsrc=rss",
+     "tags": [
+      "analyst"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:56:12+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
+     "link": "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:41:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Business Process Modelling Market Report 2026 Forecasts Growth from $27.2 Billion (2025) to $43.65 Billion by 2030, Profiling Microsoft, IBM, Oracle, Pegasystems, Appian, Camunda & Other Key Players",
+     "link": "https://finance.yahoo.com/technology/articles/business-process-modelling-market-report-144100295.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:40:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Business Process Testing and Simulation Market Report 2026 Forecasts Growth from $46.48 Billion (2025) to $82.6 Billion by 2030, Profiling IBM, Oracle, Dassault Syst\u00e8mes, Pegasystems, Appian & Other Key Players",
+     "link": "https://finance.yahoo.com/technology/articles/business-process-testing-simulation-market-144000485.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:38:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-aims-plug-cloud-vulnerabilities-143800198.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SNDK",
+   "name": "Sandisk Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 98.07,
+   "stop": 95.79,
+   "target": 100.35,
+   "risk_per_share": 2.28,
+   "shares": 21.0,
+   "position_usd": 2059.47,
+   "max_loss_usd": 47.88,
+   "tm_target_pct": 34.4,
+   "tm_stop_pct": 52.7,
+   "tm_neither_pct": 13.0,
+   "tm_green_pct": 40.7,
+   "tm_avg_r": -0.185,
+   "hist_fired": 24.0,
+   "hist_target": 10.0,
+   "hist_stop": 8.0,
+   "hist_close": 6.0,
+   "hist_avg_r": 0.107,
+   "verdict": "Leans toward the stop: target first 34.4 % vs stop first 52.7 %.",
+   "actual_outcome": "target",
+   "exit_time": "11:10",
+   "exit_price": 100.35,
+   "r_multiple": 1.0,
+   "pnl_usd": 47.88,
+   "dollar_volume_to_1015": 4336202278.0,
+   "scan_hits": 117.0,
+   "seed": 19.0,
+   "run_at": "2026-12-04 10:42 UTC",
+   "note": "",
+   "news_before_entry": "8 items (analyst, earnings, people); latest: Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+   "or_high": 97.83,
+   "or_low": 93.75,
+   "breakout_pct": 0.25,
+   "breakout_time": "10:00 AM",
+   "breakout_price": 98.19,
+   "rank": 1.0,
+   "candidates": 72.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-03T15:18:17+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+     "link": "https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron?ref=yahoofinance&tlnk=yf-261203-7337853r&.tsrc=rss",
+     "tags": [
+      "analyst"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T15:06:13+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+     "link": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T15:04:28+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+     "link": "https://247wallst.com/investing/2026/12/03/micron-could-be-sitting-on-one-of-the-biggest-opportunities-in-the-ai-revolution/?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:42:01+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
+     "link": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T14:11:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy.",
+     "link": "https://www.fool.com/investing/2026/12/03/micron-vs-sandisk-the-ai-memory-boom-is-big-enough-for-both-heres-the-better-buy/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T13:45:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T13:39:14+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
+     "link": "https://finance.yahoo.com/m/6702bc4f-da11-34a4-8941-b1c367e1c72b/tesla-forgets-its-memory.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T13:35:47+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d",
+     "link": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset?ref=yahoofinance&tlnk=yf-261203-599v9fgc&.tsrc=rss",
+     "tags": [
+      "people"
+     ],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 423.93,
+   "stop": 420.5,
+   "target": 427.36,
+   "risk_per_share": 3.43,
+   "shares": 11.0,
+   "position_usd": 4663.23,
+   "max_loss_usd": 37.73,
+   "tm_target_pct": 49.0,
+   "tm_stop_pct": 49.8,
+   "tm_neither_pct": 1.2,
+   "tm_green_pct": 49.6,
+   "tm_avg_r": -0.008,
+   "hist_fired": 35.0,
+   "hist_target": 10.0,
+   "hist_stop": 15.0,
+   "hist_close": 10.0,
+   "hist_avg_r": -0.161,
+   "verdict": "Close to a coin flip: target first 49.0 % vs stop first 49.8 %.",
+   "actual_outcome": "target",
+   "exit_time": "11:50",
+   "exit_price": 427.36,
+   "r_multiple": 1.0,
+   "pnl_usd": 37.73,
+   "dollar_volume_to_1015": 2730803549.0,
+   "scan_hits": 117.0,
+   "seed": 19.0,
+   "run_at": "2026-12-04 10:42 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-03 23:17 UTC, after this entry",
+   "or_high": 422.92,
+   "or_low": 418.08,
+   "breakout_pct": 0.24,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 422.95,
+   "rank": 2.0,
+   "candidates": 72.0,
    "rule": "v3",
    "news": []
   }
