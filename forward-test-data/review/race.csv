@@ -388,9 +388,10 @@ date,strategy,trades,pnl,detail
 2026-12-02,sip,2,40.16,GTLB short +$72.35; RKT short not triggered; MDB short -$32.19
 2026-12-02,vwap,6,-33.89,6 flips; -$33.89
 2026-12-02,momentum,1,-9.36,SPY long -$9.36 (first half hour +0.10%)
-2026-12-02,noise,0,0,stayed inside the noise area
+2026-12-02,noise,0,0.0,stayed inside the noise area
 2026-12-03,v2,3,132.36,SNDK +$47.88; TSLA +$37.73; IBM +$46.75
+2026-12-03,learned,3,132.36,Current rule: SNDK TSLA IBM
 2026-12-03,sip,3,-37.26,JMKE long +$20.96; VSXY short -$40.36; BOX long -$17.86
 2026-12-03,vwap,6,33.41,6 flips; +$33.41
 2026-12-03,momentum,1,-3.66,SPY short -$3.66 (first half hour -0.42%)
-2026-12-03,noise,0,0,stayed inside the noise area
+2026-12-03,noise,0,0.0,stayed inside the noise area
