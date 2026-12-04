@@ -1,22 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "picks": [
-        "TECHNOE",
         "DIVISLAB",
-        "ASHOKLEY"
+        "APLAPOLLO",
+        "NETWEB"
       ],
-      "pnl_inr": 8087.87
-    },
-    {
-      "date": "2026-12-03",
-      "picks": [
-        "THERMAX",
-        "KAYNES",
-        "MCX"
-      ],
-      "pnl_inr": 11867.76
+      "pnl_inr": -10487.44
     }
   ],
   "charts_loaded": 495,
