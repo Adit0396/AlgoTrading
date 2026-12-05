@@ -1,0 +1,23 @@
+name: Paper smoke test (temporary)
+on:
+  push:
+    branches: [paper-smoke]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PAPER_OUT: /tmp/paper-smoke
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          git clone --quiet https://github.com/Jakeschincariol/day-trader-skill.git day-trader-skill
+          git -C day-trader-skill checkout --quiet 3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd
+      - run: python -m unittest discover -s tests
+      - run: python -I -u paper.py --repo day-trader-skill prep --date 2026-12-04
+      - run: python -I -u paper.py --repo day-trader-skill picks --date 2026-12-04 --as-of 09:33
+      - run: python -I -u paper.py --repo day-trader-skill picks --date 2026-12-03 --as-of 09:33
+      - run: python -I -u paper.py settle && cat /tmp/paper-smoke/trades.csv && head -c 1500 /tmp/paper-smoke/sheet_paper.json
