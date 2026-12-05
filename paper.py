@@ -54,7 +54,7 @@ TOP = 3
 RANGE_END = 9 * 60 + 30          # the range is 9:15 to 9:30
 FLAT = 15 * 60 + 15              # close by 15:15 (Zerodha squares off at 15:20 for Rs 59 an order)
 LATEST_PUBLISH = 10 * 60 + 30    # picks published after 10:30 are recorded as missed, not traded
-LIVE_FROM = "2026-12-28"         # alerts before this date say "paper: practise, don't place"
+LIVE_FROM = "9999-12-31"         # first live day; until then alerts say "paper: practise, don't place"
 FIELDS = ["date", "symbol", "name", "rel_vol", "status", "published", "trigger", "limit", "stop", "qty",
           "entry", "entry_time", "exit", "exit_time", "outcome", "entry_slip_pct", "gross", "charges", "net",
           "ideal_outcome", "ideal_net"]
@@ -319,10 +319,11 @@ def picks_mode(repo, today, as_of=None):
         picks.update(picks=[], note="missed: the job only ran at %s IST" % hhmm(now_min))
     else:
         picks["picks"] = describe(choose(charts, today, names, sp), names, now_min, sp)
+    text = alert_text(picks) if picks["picks"] or not picks.get("note") else picks["note"]
+    picks["alert"] = text
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:
         json.dump(picks, fh, indent=1)
-    text = alert_text(picks) if picks["picks"] or not picks.get("note") else picks["note"]
     print(text)
     notify(text)
     return 0
