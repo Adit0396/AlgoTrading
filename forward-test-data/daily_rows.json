@@ -335,6 +335,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    72,
    117
+  ],
+  [
+   "'2026-12-04",
+   "'BRK.B (Berkshire Hathaway Inc. New) stop; COST (Costco Wholesale Corporation) target; KO (Coca-Cola Company (The)) stop",
+   3,
+   1,
+   2,
+   0,
+   -32.88,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   82,
+   105
   ]
  ]
 }

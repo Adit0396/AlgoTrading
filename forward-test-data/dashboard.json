@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:47:42Z",
+ "generated_at": "2026-12-05T03:01:51Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 27,
-  "trades": 81,
-  "target": 34,
-  "stop": 29,
+  "sessions": 28,
+  "trades": 84,
+  "target": 35,
+  "stop": 31,
   "flat": 18,
-  "winners": 39,
-  "win_rate": 0.481,
-  "pnl_usd": 24.9,
-  "return_on_account": 0.005,
-  "avg_r": 0.019,
-  "predicted_target_first_pct": 28.573,
-  "actual_target_first_pct": 42.0,
-  "predicted_stop_first_pct": 29.71,
-  "actual_stop_first_pct": 35.8
+  "winners": 40,
+  "win_rate": 0.476,
+  "pnl_usd": -7.98,
+  "return_on_account": -0.0016,
+  "avg_r": 0.006,
+  "predicted_target_first_pct": 29.505,
+  "actual_target_first_pct": 41.7,
+  "predicted_stop_first_pct": 29.986,
+  "actual_stop_first_pct": 36.9
  },
  "daily": [
   {
@@ -177,6 +177,11 @@
    "date": "2026-12-03",
    "pnl_usd": 132.36,
    "cumulative_usd": 24.9
+  },
+  {
+   "date": "2026-12-04",
+   "pnl_usd": -32.88,
+   "cumulative_usd": -7.98
   }
  ],
  "picks": [
@@ -5195,77 +5200,77 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-03T15:15:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Orvera AI Appoints Shruti Gupta as Head of Channel Partnerships",
      "link": "https://finance.yahoo.com/technology/ai/articles/orvera-ai-appoints-shruti-gupta-151500015.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "people"
      ],
-     "important": false
+     "time": "2026-12-03T15:15:00+00:00",
+     "title": "Orvera AI Appoints Shruti Gupta as Head of Channel Partnerships"
     },
     {
-     "time": "2026-12-03T15:13:14+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says \u201cNo Longer a Drill\u201d",
      "link": "https://www.tikr.com/blog/ionq-soars-13-as-encryption-warning-lifts-quantum-stocks-cloudflare-ceo-says-no-longer-a-drill?ref=yahoofinance&tlnk=yf-261203-hhrcj3xj&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "people"
      ],
-     "important": false
+     "time": "2026-12-03T15:13:14+00:00",
+     "title": "IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says \u201cNo Longer a Drill\u201d"
     },
     {
-     "time": "2026-12-03T15:07:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?",
      "link": "https://www.fool.com/investing/2026/12/03/ibm-vs-ionq-which-quantum-stock-is-the-better-buy-during-the-encryption-scare/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "analyst"
      ],
-     "important": false
+     "time": "2026-12-03T15:07:02+00:00",
+     "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?"
     },
     {
-     "time": "2026-12-03T14:56:12+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
      "link": "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T14:56:12+00:00",
+     "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d"
     },
     {
-     "time": "2026-12-03T14:41:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Business Process Modelling Market Report 2026 Forecasts Growth from $27.2 Billion (2025) to $43.65 Billion by 2030, Profiling Microsoft, IBM, Oracle, Pegasystems, Appian, Camunda & Other Key Players",
      "link": "https://finance.yahoo.com/technology/articles/business-process-modelling-market-report-144100295.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
-     "important": false
+     "time": "2026-12-03T14:41:00+00:00",
+     "title": "Business Process Modelling Market Report 2026 Forecasts Growth from $27.2 Billion (2025) to $43.65 Billion by 2030, Profiling Microsoft, IBM, Oracle, Pegasystems, Appian, Camunda & Other Key Players"
     },
     {
-     "time": "2026-12-03T14:40:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Business Process Testing and Simulation Market Report 2026 Forecasts Growth from $46.48 Billion (2025) to $82.6 Billion by 2030, Profiling IBM, Oracle, Dassault Syst\u00e8mes, Pegasystems, Appian & Other Key Players",
      "link": "https://finance.yahoo.com/technology/articles/business-process-testing-simulation-market-144000485.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
-     "important": false
+     "time": "2026-12-03T14:40:00+00:00",
+     "title": "Business Process Testing and Simulation Market Report 2026 Forecasts Growth from $46.48 Billion (2025) to $82.6 Billion by 2030, Profiling IBM, Oracle, Dassault Syst\u00e8mes, Pegasystems, Appian & Other Key Players"
     },
     {
-     "time": "2026-12-03T14:38:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-aims-plug-cloud-vulnerabilities-143800198.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T14:38:00+00:00",
+     "title": "IBM Aims to Plug Cloud Vulnerabilities: Reason to Bet on the Stock?"
     }
    ]
   },
@@ -5313,84 +5318,84 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-03T15:18:17+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
      "link": "https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron?ref=yahoofinance&tlnk=yf-261203-7337853r&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "analyst"
      ],
-     "important": false
+     "time": "2026-12-03T15:18:17+00:00",
+     "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron"
     },
     {
-     "time": "2026-12-03T15:06:13+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
      "link": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T15:06:13+00:00",
+     "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?"
     },
     {
-     "time": "2026-12-03T15:04:28+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
      "link": "https://247wallst.com/investing/2026/12/03/micron-could-be-sitting-on-one-of-the-biggest-opportunities-in-the-ai-revolution/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-03T15:04:28+00:00",
+     "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution"
     },
     {
-     "time": "2026-12-03T14:42:01+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
      "link": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T14:42:01+00:00",
+     "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter"
     },
     {
-     "time": "2026-12-03T14:11:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy.",
      "link": "https://www.fool.com/investing/2026/12/03/micron-vs-sandisk-the-ai-memory-boom-is-big-enough-for-both-heres-the-better-buy/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T14:11:02+00:00",
+     "title": "Micron vs. Sandisk: The AI Memory Boom Is Big Enough for Both. Here's the Better Buy."
     },
     {
-     "time": "2026-12-03T13:45:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital",
      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-micron-134500459.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-03T13:45:00+00:00",
+     "title": "The Zacks Analyst Blog Highlights Micron, Sandisk, Seagate and Western Digital"
     },
     {
-     "time": "2026-12-03T13:39:14+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
      "link": "https://finance.yahoo.com/m/6702bc4f-da11-34a4-8941-b1c367e1c72b/tesla-forgets-its-memory.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-03T13:39:14+00:00",
+     "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip."
     },
     {
-     "time": "2026-12-03T13:35:47+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d",
      "link": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset?ref=yahoofinance&tlnk=yf-261203-599v9fgc&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "people"
      ],
-     "important": false
+     "time": "2026-12-03T13:35:47+00:00",
+     "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory \u201ca Strategic Asset\u201d"
     }
    ]
   },
@@ -5437,6 +5442,299 @@
    "candidates": 72.0,
    "rule": "v3",
    "news": []
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "BRK.B",
+   "name": "Berkshire Hathaway Inc. New",
+   "entry_time": "10:15 AM",
+   "entry": 583.5,
+   "stop": 580.71,
+   "target": 586.29,
+   "risk_per_share": 2.79,
+   "shares": 8.0,
+   "position_usd": 4668.0,
+   "max_loss_usd": 22.32,
+   "tm_target_pct": 51.8,
+   "tm_stop_pct": 33.6,
+   "tm_neither_pct": 14.6,
+   "tm_green_pct": 59.1,
+   "tm_avg_r": 0.181,
+   "hist_fired": 36.0,
+   "hist_target": 17.0,
+   "hist_stop": 12.0,
+   "hist_close": 7.0,
+   "hist_avg_r": 0.13,
+   "verdict": "Leans toward the target: target first 51.8 % vs stop first 33.6 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:20",
+   "exit_price": 580.71,
+   "r_multiple": -1.0,
+   "pnl_usd": -22.32,
+   "dollar_volume_to_1015": 368080069.0,
+   "scan_hits": 105.0,
+   "seed": 19.0,
+   "run_at": "2026-12-05 02:56 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-04 19:52 UTC, after this entry",
+   "or_high": 582.04,
+   "or_low": 579.39,
+   "breakout_pct": 0.25,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 582.72,
+   "rank": 3.0,
+   "candidates": 82.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "COST",
+   "name": "Costco Wholesale Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 1112.83,
+   "stop": 1109.23,
+   "target": 1116.43,
+   "risk_per_share": 3.6,
+   "shares": 4.0,
+   "position_usd": 4451.32,
+   "max_loss_usd": 14.4,
+   "tm_target_pct": 56.7,
+   "tm_stop_pct": 43.0,
+   "tm_neither_pct": 0.3,
+   "tm_green_pct": 56.8,
+   "tm_avg_r": 0.136,
+   "hist_fired": 34.0,
+   "hist_target": 15.0,
+   "hist_stop": 7.0,
+   "hist_close": 12.0,
+   "hist_avg_r": 0.211,
+   "verdict": "Leans toward the target: target first 56.7 % vs stop first 43.0 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:20",
+   "exit_price": 1116.43,
+   "r_multiple": 1.0,
+   "pnl_usd": 14.4,
+   "dollar_volume_to_1015": 725134192.0,
+   "scan_hits": 105.0,
+   "seed": 19.0,
+   "run_at": "2026-12-05 02:56 UTC",
+   "note": "",
+   "news_before_entry": "8 items (earnings, macro, risk); latest: General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
+   "or_high": 1112.0,
+   "or_low": 1106.46,
+   "breakout_pct": 0.07,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 1112.83,
+   "rank": 1.0,
+   "candidates": 82.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-04T13:14:15+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-facing-131415508.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T12:39:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Campbell's to Report Q3 Earnings: What to Expect From the Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/campbells-report-q3-earnings-expect-123900817.html?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T12:17:38+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Costco\u2019s Secret Growth Engine Could Make Investors a Lot of Money",
+     "link": "https://247wallst.com/investing/2026/12/04/costcos-secret-growth-engine-could-make-investors-a-lot-of-money/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T07:13:14+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
+     "link": "https://finance.yahoo.com/economy/policy/articles/target-stock-leads-tariff-refund-071314939.html?.tsrc=rss",
+     "tags": [
+      "macro"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T06:51:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T05:05:58+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "DoorDash Is Buying Instacart\u2019s $37 Billion of Orders. Uber\u2019s Grocery Business Runs at About $15 Billion",
+     "link": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T23:23:37+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Is Costco or Sam\u2019s Club Cheaper? We Shopped at Both to Find Out",
+     "link": "https://finance.yahoo.com/general/articles/costco-sam-club-cheaper-shopped-232337114.html?.tsrc=rss",
+     "tags": [
+      "risk"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-03T22:18:44+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%",
+     "link": "https://www.barchart.com/story/news/9130012/as-nvidia-and-other-ai-stocks-bleed-red-for-2026-powerhouse-costco-stock-is-up-more-than-25?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "KO",
+   "name": "Coca-Cola Company (The)",
+   "entry_time": "10:15 AM",
+   "entry": 95.68,
+   "stop": 95.2,
+   "target": 96.16,
+   "risk_per_share": 0.48,
+   "shares": 52.0,
+   "position_usd": 4975.36,
+   "max_loss_usd": 24.96,
+   "tm_target_pct": 52.7,
+   "tm_stop_pct": 34.9,
+   "tm_neither_pct": 12.4,
+   "tm_green_pct": 58.7,
+   "tm_avg_r": 0.174,
+   "hist_fired": 38.0,
+   "hist_target": 14.0,
+   "hist_stop": 17.0,
+   "hist_close": 7.0,
+   "hist_avg_r": -0.088,
+   "verdict": "Leans toward the target: target first 52.7 % vs stop first 34.9 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:30",
+   "exit_price": 95.2,
+   "r_multiple": -1.0,
+   "pnl_usd": -24.96,
+   "dollar_volume_to_1015": 533125718.0,
+   "scan_hits": 105.0,
+   "seed": 19.0,
+   "run_at": "2026-12-05 02:56 UTC",
+   "note": "",
+   "news_before_entry": "10 items (analyst, capital, deal, legal); latest: Stagwell (STGW) Vice Chairman David Sable Inducted into the AAF Advertising Hall of Fame",
+   "or_high": 95.6,
+   "or_low": 94.81,
+   "breakout_pct": 0.08,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 95.69,
+   "rank": 2.0,
+   "candidates": 82.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-04T15:00:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Stagwell (STGW) Vice Chairman David Sable Inducted into the AAF Advertising Hall of Fame",
+     "link": "https://finance.yahoo.com/media-advertising/articles/stagwell-stgw-vice-chairman-david-150000114.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T14:34:44+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
+     "link": "https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html?.tsrc=rss",
+     "tags": [
+      "analyst"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T13:25:57+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "What Will Decide Coca-Cola Stock Over The Next Six Months?",
+     "link": "https://www.trefis.com/stock/ko/articles/631421/what-will-decide-coca-cola-stock-over-the-next-six-months-2/2026-12-04?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T13:14:15+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-facing-131415508.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T13:03:26+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
+     "link": "https://247wallst.com/investing/2026/12/04/these-5-dividend-kings-have-raised-their-payouts-for-a-combined-302-years/?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T12:32:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Prediction: This High-Yield Stock Will Pay Investors More Dividends in 2027 Than Ever Before",
+     "link": "https://www.fool.com/investing/2026/12/04/prediction-this-high-yield-stock-will-pay-investors-more-dividends-in-2027-than-ever-before/?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T12:14:28+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "3 Great Dividend Stocks To Own In December 2026",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-121428387.html?.tsrc=rss",
+     "tags": [
+      "legal",
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-04T11:43:01+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Coca-Cola Just Won Regal\u2019s Movie Theaters Back From Pepsi. For Retirees Living on Dividends, PepsiCo Still Pays Nearly Twice as Much. Here\u2019s the Math on $10,000",
+     "link": "https://247wallst.com/investing/2026/12/04/coca-cola-just-won-regals-movie-theaters-back-from-pepsi-for-retirees-living-on-dividends-pepsico-still-pays-nearly-twice-as-much-heres-the-math-on-10000/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
   }
  ]
 }
