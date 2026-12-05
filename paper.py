@@ -324,6 +324,7 @@ def picks_mode(repo, today, as_of=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:
         json.dump(picks, fh, indent=1)
+    write_outputs(load_trades())
     print(text)
     notify(text)
     return 0
@@ -424,8 +425,30 @@ def sheet_rows(rows, s):
     return out
 
 
+def pending_rows(rows):
+    """Published orders not settled yet, so the sheet shows the day's orders as soon as they are out."""
+    done = {r["date"] for r in rows}
+    out = []
+    pdir = os.path.join(OUT, "picks")
+    for f in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
+        if f[:-5] in done:
+            continue
+        with open(os.path.join(pdir, f)) as fh:
+            picks = json.load(fh)
+        pub = picks.get("published_min")
+        for p in picks.get("picks", []) or [{"symbol": "", "status": picks.get("note") or "no stocks qualified"}]:
+            row = {k: "" for k in FIELDS}
+            row.update(date=picks["date"], symbol=p["symbol"], name=p.get("name", ""), rel_vol=p.get("rel_vol", ""),
+                       published=hhmm(pub) if pub else "", trigger=p.get("trigger", ""), limit=p.get("limit", ""),
+                       stop=p.get("stop", ""), qty=p.get("qty", ""),
+                       status="order: results after the close" if p["status"] == "order" else p["status"])
+            out.append(row)
+    return out
+
+
 def write_outputs(rows):
     s = summarise(rows)
+    rows = rows + pending_rows(rows)
     with open(os.path.join(OUT, "summary.json"), "w") as fh:
         json.dump(s, fh, indent=1)
     with open(os.path.join(OUT, "sheet_paper.json"), "w") as fh:

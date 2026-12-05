@@ -123,5 +123,27 @@ class Settle(unittest.TestCase):
         self.assertTrue(paper.alert_text(picks).startswith("LIVE"))
 
 
+class Pending(unittest.TestCase):
+    def test_unsettled_orders_show_without_counting(self):
+        import tempfile
+        d = tempfile.mkdtemp()
+        old = paper.OUT
+        paper.OUT = d
+        try:
+            os.makedirs(os.path.join(d, "picks"))
+            with open(os.path.join(d, "picks", "2026-12-07.json"), "w") as fh:
+                json.dump({"date": "2026-12-07", "published_min": 572, "picks": [
+                    {"symbol": "AAA", "name": "Aaa", "status": "order", "trigger": 101, "limit": 101.3, "stop": 98,
+                     "qty": 33}]}, fh)
+            paper.write_outputs([])
+            sheet = json.load(open(os.path.join(d, "sheet_paper.json")))
+            self.assertEqual(sheet[7][2], "AAA")
+            self.assertEqual(sheet[7][5], "order: results after the close")
+            self.assertEqual(sheet[7][6], 101)
+            self.assertEqual(sheet[4][1], 0)            # not counted as an order yet
+        finally:
+            paper.OUT = old
+
+
 if __name__ == "__main__":
     unittest.main()
