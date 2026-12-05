@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-03",
+ "published_min": 573,
+ "published_utc": "2026-12-05T01:28:17",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "TRITURBINE",
+   "name": "Triveni Turbine Ltd.",
+   "rel_vol": 39.81,
+   "range_high": 503.6000061035156,
+   "range_low": 464.3500061035156,
+   "open": 464.3500061035156,
+   "atr": 15.39,
+   "trigger": 503.65,
+   "limit": 505.2,
+   "stop": 499.8,
+   "qty": 25,
+   "value": 12591,
+   "risk": 96,
+   "status": "order"
+  },
+  {
+   "symbol": "UNOMINDA",
+   "name": "UNO Minda Ltd.",
+   "rel_vol": 10.58,
+   "range_high": 1428.0,
+   "range_low": 1391.199951171875,
+   "open": 1391.199951171875,
+   "atr": 36.09,
+   "trigger": 1428.0,
+   "limit": 1432.3,
+   "stop": 1418.9,
+   "qty": 10,
+   "value": 14280,
+   "risk": 91,
+   "status": "order"
+  },
+  {
+   "symbol": "COHANCE",
+   "name": "Cohance Lifesciences Ltd.",
+   "rel_vol": 7.64,
+   "range_high": 512.75,
+   "range_low": 490.6000061035156,
+   "open": 493.0,
+   "atr": 16.89,
+   "trigger": 512.75,
+   "limit": 514.3,
+   "stop": 508.5,
+   "qty": 23,
+   "value": 11793,
+   "risk": 98,
+   "status": "order"
+  }
+ ]
+}

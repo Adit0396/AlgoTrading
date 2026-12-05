@@ -1,0 +1,29 @@
+{
+ "sessions": 3,
+ "orders": 6,
+ "filled": 5,
+ "not_triggered": 1,
+ "skipped_late": 0,
+ "missed_days": 0,
+ "wins": 0,
+ "net": -588.66,
+ "ideal_net": -562.35,
+ "charges": 72.05,
+ "account": 9411.34,
+ "max_drawdown": -588.66,
+ "avg_entry_slip_pct": 0.142,
+ "daily": [
+  [
+   "2026-12-02",
+   0
+  ],
+  [
+   "2026-12-03",
+   -272.08
+  ],
+  [
+   "2026-12-04",
+   -316.58
+  ]
+ ]
+}

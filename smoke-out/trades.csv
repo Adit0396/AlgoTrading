@@ -1,0 +1,10 @@
+date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_time,exit,exit_time,outcome,entry_slip_pct,gross,charges,net,ideal_outcome,ideal_net
+2026-12-02,ABCAPITAL,Aditya Birla Capital Ltd.,10.32,skip: range fell (would be a short),09:36,,,,,,,,,,,,,,,
+2026-12-02,APLAPOLLO,APL Apollo Tubes Ltd.,6.07,skip: range fell (would be a short),09:36,,,,,,,,,,,,,,,
+2026-12-02,TEJASNET,Tejas Networks Ltd.,6.06,skip: range fell (would be a short),09:36,,,,,,,,,,,,,,,
+2026-12-03,COHANCE,Cohance Lifesciences Ltd.,7.64,order,09:33,512.75,514.3,508.5,23,514.3,09:33,508.25,09:50,stop,0.302,-139.25,12.48,-151.73,stop,-125.42
+2026-12-03,TRITURBINE,Triveni Turbine Ltd.,39.81,order,09:33,503.65,505.2,499.8,25,,,,,not triggered,,,,,not triggered,0.0
+2026-12-03,UNOMINDA,UNO Minda Ltd.,10.58,order,09:33,1428.0,1432.3,1418.9,10,1428.71,09:34,1418.19,09:44,stop,0.05,-105.23,15.12,-120.35,stop,-120.35
+2026-12-04,BALRAMCHIN,Balrampur Chini Mills Ltd.,4.75,order,09:33,701.0,703.15,695.7,18,702.8,09:33,695.35,09:47,stop,0.257,-134.08,13.36,-147.44,stop,-147.44
+2026-12-04,HINDUNILVR,Hindustan Unilever Ltd.,5.26,order,09:33,2216.9,2223.6,2204.7,7,2218.01,11:00,2203.6,12:10,stop,0.05,-100.88,16.44,-117.31,stop,-117.31
+2026-12-04,JSWINFRA,JSW Infrastructure Ltd.,4.0,order,09:33,353.75,354.85,351.2,39,353.93,13:04,352.97,15:15,closed 15:15,0.05,-37.18,14.65,-51.83,closed 15:15,-51.83

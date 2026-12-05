@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-04",
+ "published_min": 573,
+ "published_utc": "2026-12-05T01:27:51",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 192,
+ "failed": 0,
+ "picks": [
+  {
+   "symbol": "HINDUNILVR",
+   "name": "Hindustan Unilever Ltd.",
+   "rel_vol": 5.26,
+   "range_high": 2216.89990234375,
+   "range_low": 2161.800048828125,
+   "open": 2161.800048828125,
+   "atr": 48.73,
+   "trigger": 2216.9,
+   "limit": 2223.6,
+   "stop": 2204.7,
+   "qty": 7,
+   "value": 15518,
+   "risk": 85,
+   "status": "order"
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "name": "Balrampur Chini Mills Ltd.",
+   "rel_vol": 4.75,
+   "range_high": 701.0,
+   "range_low": 675.4000244140625,
+   "open": 675.4000244140625,
+   "atr": 21.12,
+   "trigger": 701.0,
+   "limit": 703.15,
+   "stop": 695.7,
+   "qty": 18,
+   "value": 12618,
+   "risk": 95,
+   "status": "order"
+  },
+  {
+   "symbol": "JSWINFRA",
+   "name": "JSW Infrastructure Ltd.",
+   "rel_vol": 4.0,
+   "range_high": 353.70001220703125,
+   "range_low": 348.79998779296875,
+   "open": 351.20001220703125,
+   "atr": 10.04,
+   "trigger": 353.75,
+   "limit": 354.85,
+   "stop": 351.2,
+   "qty": 39,
+   "value": 13796,
+   "risk": 99,
+   "status": "order"
+  }
+ ]
+}
