@@ -1108,5 +1108,75 @@
   ],
   "best": "Buy the pullback",
   "best_pnl": 130.0
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -648.0,
+  "wrong": "Market falling at entry (index -0.20% since the open); Chased the breakout (1.43% above the range); Wide stop (risk 2.16% of price); Ordinary volume (0.3x usual volume)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    302.4
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if ordinary volume"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 302.4
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "DIVISLAB",
+  "name": "Divi's Laboratories Ltd.",
+  "outcome": "stop",
+  "exit_time": "12:15",
+  "pnl": -4862.0,
+  "wrong": "Market falling at entry (index -0.20% since the open); Chased the breakout (0.56% above the range)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "NETWEB",
+  "name": "Netweb Technologies India Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:35",
+  "pnl": -4977.44,
+  "wrong": "Market falling at entry (index -0.20% since the open); Already fading (1.1R below its high)",
+  "after": "was up 0.6R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2488.72
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if already fading"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 2488.72
  }
 ]

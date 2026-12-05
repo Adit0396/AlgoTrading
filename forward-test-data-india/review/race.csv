@@ -397,6 +397,7 @@ date,strategy,trades,pnl,detail
 2026-12-03,momentum,1,427.25,NIFTYBEES long +₹427.25 (first half hour +0.27%)
 2026-12-03,noise,0,0.0,stayed inside the noise area
 2026-12-04,v2,3,-10487.44,"DIVISLAB -₹4,862.00; APLAPOLLO -₹648.00; NETWEB -₹4,977.44"
+2026-12-04,learned,3,-10487.44,Current rule: DIVISLAB APLAPOLLO NETWEB
 2026-12-04,sip,3,-4020.4,"HINDUNILVR long -₹1,096.39; BALRAMCHIN long -₹1,505.96; JSWINFRA long -₹1,418.05"
 2026-12-04,vwap,5,339.42,5 flips; +₹339.42
 2026-12-04,momentum,1,-578.39,NIFTYBEES short -₹578.39 (first half hour -0.13%)

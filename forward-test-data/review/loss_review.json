@@ -976,5 +976,52 @@
   ],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "BRK.B",
+  "name": "Berkshire Hathaway Inc. New",
+  "outcome": "stop",
+  "exit_time": "11:20",
+  "pnl": -22.32,
+  "wrong": "Market falling at entry (index -0.46% since the open); Fresh breakout (broke out at 10:10); Ordinary volume (0.8x usual volume)",
+  "after": "was up 0.5R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    11.12
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 11.12
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "KO",
+  "name": "Coca-Cola Company (The)",
+  "outcome": "stop",
+  "exit_time": "11:30",
+  "pnl": -24.96,
+  "wrong": "Market falling at entry (index -0.46% since the open); Fresh breakout (broke out at 10:10)",
+  "after": "was up 0.6R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    12.48
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 12.48
  }
 ]
