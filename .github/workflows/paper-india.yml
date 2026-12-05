@@ -1,0 +1,70 @@
+name: India paper test
+
+# Paper only. This workflow never places, stages or drafts an order.
+# picks: started by a push to the paper-go branch. A Claude scheduled task pushes one at 14:01 Brisbane
+#        (9:31 AM India) on weekdays, because GitHub starts scheduled runs hours late. The run takes
+#        under a minute; picks are published once a day and later runs that day do nothing.
+#        Sent to ntfy.sh as well if the NTFY_TOPIC secret is set.
+# settle: 10:25 UTC (3:55 PM India) or whenever GitHub gets to it: Yahoo keeps 7 days of 1-minute bars,
+#        and each run settles every published day that isn't settled yet.
+
+on:
+  push:
+    branches: [paper-go]
+  schedule:
+    - cron: "25 10 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "picks, prep, settle or sheet"
+        required: true
+        default: "settle"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-india # writes only paper-data-india/, so it need not wait for the forward tests
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Which step
+        id: mode
+        run: |
+          case "${{ github.event_name }}" in
+            push) m=picks ;;
+            schedule) m=settle ;;
+            *) m="${{ inputs.mode }}" ;;
+          esac
+          echo "mode=$m" >> "$GITHUB_OUTPUT"
+      - name: Get the day-trader skill pack (pinned)
+        run: |
+          git clone --quiet https://github.com/Jakeschincariol/day-trader-skill.git day-trader-skill
+          git -C day-trader-skill checkout --quiet 3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd
+      - name: Run
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -I -u paper.py --repo day-trader-skill ${{ steps.mode.outputs.mode }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "orb-forward-test bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add paper-data-india 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "India paper test (${{ steps.mode.outputs.mode }}) $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

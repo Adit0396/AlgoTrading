@@ -208,6 +208,26 @@ const data = await res.json();   // data.totals, data.daily, data.picks
 
 GitHub caches raw files for up to about 5 minutes, so a new run can take that long to show.
 
+## India paper test (Rs 10,000, real time)
+
+`paper.py` runs the one version that survived costs in `live_check.py` (Stocks in Play ORB, 15-minute
+range, stop 25% of ATR, buying only) in real time, at a Rs 10,000 Zerodha intraday account. Paper only:
+it never places an order. Each weekday:
+
+1. **9:31 AM India** (14:01 Brisbane): a Claude scheduled task pushes a commit to the `paper-go` branch,
+   which starts `.github/workflows/paper-india.yml` within seconds (GitHub's own schedule runs hours
+   late). It picks the day's top 3 stocks by relative volume and writes the exact orders to
+   `paper-data-india/picks/DATE.json`: a stop-loss BUY (Intraday) at the range high with a limit 0.3%
+   above, then a SELL SL-M at trigger minus 25% of ATR, closed by 15:15. Sized to lose Rs 100 at the stop.
+   Stocks whose range fell (shorts) or that broke out before the alert are skipped.
+2. **After the close**: `settle` replays each order on 1-minute prices, counting only prices after the
+   alert, with fills 0.05% worse (never above the limit) and Zerodha's charges. The same orders placed the
+   instant the range closed are scored too, so the cost of the delay shows.
+3. The Claude sheet sync copies `sheet_paper.json` into the **India Paper** tab.
+
+Set a repo secret `NTFY_TOPIC` to also get each day's orders on your phone through the free ntfy app.
+Tests: `python -m unittest tests.test_paper`.
+
 ## Schedule
 
 `.github/workflows/forward-test.yml` is scheduled for 21:23 UTC Monday to Friday: 7:23 AM
