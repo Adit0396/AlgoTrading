@@ -43,7 +43,7 @@ jobs:
         run: |
           case "${{ github.event_name }}" in
             push) m=picks
-                  case "${{ github.event.head_commit.message }}" in *late-ok*) m="picks --late" ;; esac ;;
+                  case "${{ github.event.head_commit.message }}" in *late-ok*) m="picks --late" ;; *settle-now*) m=settle ;; esac ;;
             schedule) m=settle ;;
             *) m="${{ inputs.mode }}" ;;
           esac
