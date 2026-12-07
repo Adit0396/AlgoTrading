@@ -1,0 +1,16 @@
+{
+ "sessions": 0,
+ "orders": 0,
+ "filled": 0,
+ "not_triggered": 0,
+ "skipped_late": 0,
+ "missed_days": 0,
+ "wins": 0,
+ "net": 0,
+ "ideal_net": 0,
+ "charges": 0,
+ "account": 10000.0,
+ "max_drawdown": 0.0,
+ "avg_entry_slip_pct": null,
+ "daily": []
+}
