@@ -288,7 +288,7 @@ def notify(text):
         print("ntfy failed:", e)
 
 
-def picks_mode(repo, today, as_of=None):
+def picks_mode(repo, today, as_of=None, late=False):
     path = os.path.join(OUT, "picks", today + ".json")
     if os.path.exists(path):
         print("picks for %s already published" % today)
@@ -315,11 +315,15 @@ def picks_mode(repo, today, as_of=None):
     picks = {"date": today, "published_min": now_min, "published_utc": datetime.datetime.utcnow().isoformat(timespec="seconds"),
              "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
              "charts": len(charts), "failed": len(failed)}
-    if now_min > LATEST_PUBLISH:
+    if late and now_min > LATEST_PUBLISH:
+        picks["note"] = "late start at %s IST, run on request" % hhmm(now_min)
+    if now_min > LATEST_PUBLISH and not late:
         picks.update(picks=[], note="missed: the job only ran at %s IST" % hhmm(now_min))
     else:
         picks["picks"] = describe(choose(charts, today, names, sp), names, now_min, sp)
-    text = alert_text(picks) if picks["picks"] or not picks.get("note") else picks["note"]
+    text = alert_text(picks) if picks.get("picks") or not picks.get("note") else picks["note"]
+    if late and picks.get("note"):
+        text = "LATE START %s\n%s" % (hhmm(now_min), text)
     picks["alert"] = text
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:
@@ -461,6 +465,7 @@ def main():
     ap.add_argument("mode", choices=("prep", "picks", "settle", "sheet"))
     ap.add_argument("--repo", default="day-trader-skill")
     ap.add_argument("--date", help="India date (default: today in India)")
+    ap.add_argument("--late", action="store_true", help="picks only: publish even after 10:30 (a run on request)")
     ap.add_argument("--as-of", help="picks only: replay a past morning as if published at HH:MM India time")
     a = ap.parse_args()
     today = a.date or ist_now().strftime("%Y-%m-%d")
@@ -468,7 +473,7 @@ def main():
     if a.mode == "prep":
         prep(a.repo, today)
     elif a.mode == "picks":
-        picks_mode(a.repo, today, a.as_of)
+        picks_mode(a.repo, today, a.as_of, a.late)
     elif a.mode == "settle":
         write_outputs(settle_mode())
     else:

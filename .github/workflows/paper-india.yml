@@ -42,7 +42,8 @@ jobs:
         id: mode
         run: |
           case "${{ github.event_name }}" in
-            push) m=picks ;;
+            push) m=picks
+                  case "${{ github.event.head_commit.message }}" in *late-ok*) m="picks --late" ;; esac ;;
             schedule) m=settle ;;
             *) m="${{ inputs.mode }}" ;;
           esac
