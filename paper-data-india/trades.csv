@@ -1,0 +1,4 @@
+date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_time,exit,exit_time,outcome,entry_slip_pct,gross,charges,net,ideal_outcome,ideal_net
+2026-12-07,INTELLECT,Intellect Design Arena Ltd.,6.53,order,10:54,564.75,566.45,558.65,16,565.03,10:59,591.7,15:15,closed 15:15,0.05,426.75,9.88,416.86,closed 15:15,416.86
+2026-12-07,KPITTECH,KPIT Technologies Ltd.,8.87,skip: already broke out before the alert,10:54,,,,,,,,,,,,,,,
+2026-12-07,REDINGTON,Redington Ltd.,12.05,skip: already broke out before the alert,10:54,,,,,,,,,,,,,,,
