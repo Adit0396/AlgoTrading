@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-07",
+ "published_min": 654,
+ "published_utc": "2026-12-07T05:23:01",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "note": "late start at 10:54 IST, run on request",
+ "picks": [
+  {
+   "symbol": "REDINGTON",
+   "name": "Redington Ltd.",
+   "rel_vol": 12.05,
+   "range_high": 328.29998779296875,
+   "range_low": 313.5,
+   "open": 313.5,
+   "atr": 11.46,
+   "trigger": 328.3,
+   "limit": 329.3,
+   "stop": 325.4,
+   "qty": 34,
+   "value": 11162,
+   "risk": 99,
+   "status": "skip: already broke out before the alert"
+  },
+  {
+   "symbol": "KPITTECH",
+   "name": "KPIT Technologies Ltd.",
+   "rel_vol": 8.87,
+   "range_high": 536.2999877929688,
+   "range_low": 511.3500061035156,
+   "open": 511.3500061035156,
+   "atr": 14.85,
+   "trigger": 536.3,
+   "limit": 537.95,
+   "stop": 532.55,
+   "qty": 26,
+   "value": 13944,
+   "risk": 98,
+   "status": "skip: already broke out before the alert"
+  },
+  {
+   "symbol": "INTELLECT",
+   "name": "Intellect Design Arena Ltd.",
+   "rel_vol": 6.53,
+   "range_high": 564.75,
+   "range_low": 537.9000244140625,
+   "open": 537.9000244140625,
+   "atr": 24.26,
+   "trigger": 564.75,
+   "limit": 566.45,
+   "stop": 558.65,
+   "qty": 16,
+   "value": 9036,
+   "risk": 98,
+   "status": "order"
+  }
+ ],
+ "alert": "LATE START 10:54\nPAPER (practise, don't place) ORB 2026-12-07, 10:54 IST\n- REDINGTON: already broke out before the alert\n- KPITTECH: already broke out before the alert\n1) BUY INTELLECT 16 sh, Intraday, SL: trigger 564.75, limit 566.45. Once filled: SELL SL-M trigger 558.65. Close by 3:15 PM IST."
+}
