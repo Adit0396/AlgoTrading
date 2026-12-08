@@ -27,3 +27,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-02,"BE (Bloom Energy Corporation) target; SPCX (Space Exploration Technologies Corp.) target; TSLA (Tesla, Inc.) target",3,3,0,0,135.39,-107.46,82,149
 2026-12-03,"IBM (International Business Machines Corporation) target; SNDK (Sandisk Corporation) target; TSLA (Tesla, Inc.) target",3,3,0,0,132.36,24.9,72,117
 2026-12-04,BRK.B (Berkshire Hathaway Inc. New) stop; COST (Costco Wholesale Corporation) target; KO (Coca-Cola Company (The)) stop,3,1,2,0,-32.88,-7.98,82,105
+2026-12-07,"AMD (Advanced Micro Devices, Inc.) closed 3:55; ASML (ASML Holding N.V.) target; MRVL (Marvell Technology, Inc.) closed 3:55",3,1,0,2,60.9,52.92,54,91

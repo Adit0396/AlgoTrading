@@ -347,6 +347,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    82,
    105
+  ],
+  [
+   "'2026-12-07",
+   "'AMD (Advanced Micro Devices, Inc.) closed 3:55; ASML (ASML Holding N.V.) target; MRVL (Marvell Technology, Inc.) closed 3:55",
+   3,
+   1,
+   0,
+   2,
+   60.9,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   54,
+   91
   ]
  ]
 }
