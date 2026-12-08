@@ -1178,5 +1178,50 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 2488.72
+ },
+ {
+  "date": "2026-12-07",
+  "symbol": "KALYANKJIL",
+  "name": "Kalyan Jewellers India Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:50",
+  "pnl": -4989.8,
+  "wrong": "Chased the breakout (0.79% above the range); Wide stop (risk 2.32% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-07",
+  "symbol": "TATAELXSI",
+  "name": "Tata Elxsi Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -862.5,
+  "wrong": "Chased the breakout (3.27% above the range); Wide stop (risk 4.85% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    1060.0
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 1060.0
  }
 ]

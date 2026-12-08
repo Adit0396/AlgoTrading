@@ -1023,5 +1023,34 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 12.48
+ },
+ {
+  "date": "2026-12-07",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -0.36,
+  "wrong": "Market falling at entry (index -0.27% since the open); Fresh breakout (broke out at 10:15); Already fading (0.5R below its high); Ordinary volume (0.7x usual volume)",
+  "after": "",
+  "fixes": [
+   [
+    "Target 0.5R",
+    23.76
+   ],
+   [
+    "Buy the pullback",
+    4.6
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if already fading",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 23.76
  }
 ]

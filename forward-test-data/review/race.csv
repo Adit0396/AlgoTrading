@@ -401,3 +401,9 @@ date,strategy,trades,pnl,detail
 2026-12-04,vwap,8,-17.13,8 flips; -$17.13
 2026-12-04,momentum,1,-10.86,SPY short -$10.86 (first half hour -0.90%)
 2026-12-04,noise,2,-19.92,SPY short -$7.98; SPY short -$11.94
+2026-12-07,v2,3,79.4,SNDK +$50.00; AMD -$0.36; MRVL +$29.76
+2026-12-07,learned,3,79.4,Current rule: SNDK AMD MRVL
+2026-12-07,sip,3,-61.66,BKV short -$26.04; MOD short -$24.72; LNG short -$10.90
+2026-12-07,vwap,6,-32.27,6 flips; -$32.27
+2026-12-07,momentum,1,-7.32,SPY short -$7.32 (first half hour -0.64%)
+2026-12-07,noise,2,5.34,SPY short +$0.48; SPY short +$4.86

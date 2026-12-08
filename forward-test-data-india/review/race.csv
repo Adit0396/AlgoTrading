@@ -402,3 +402,9 @@ date,strategy,trades,pnl,detail
 2026-12-04,vwap,5,339.42,5 flips; +₹339.42
 2026-12-04,momentum,1,-578.39,NIFTYBEES short -₹578.39 (first half hour -0.13%)
 2026-12-04,noise,1,-663.02,NIFTYBEES long -₹663.02
+2026-12-07,v2,3,-4317.3,"INFY +₹1,535.00; KALYANKJIL -₹4,989.80; TATAELXSI -₹862.50"
+2026-12-07,learned,3,-4317.3,Current rule: INFY KALYANKJIL TATAELXSI
+2026-12-07,sip,3,-5274.89,"REDINGTON long -₹1,743.78; KPITTECH long -₹1,384.35; INTELLECT long -₹2,146.76"
+2026-12-07,vwap,7,-1378.84,"7 flips; -₹1,378.84"
+2026-12-07,momentum,1,1887.03,"NIFTYBEES long +₹1,887.03 (first half hour +0.12%)"
+2026-12-07,noise,0,0,stayed inside the noise area
