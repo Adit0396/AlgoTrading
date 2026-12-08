@@ -479,6 +479,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    48,
    69
+  ],
+  [
+   "'2026-12-08",
+   "'DATAPATTNS (Data Patterns (India) Ltd.) closed 3:15; FORCEMOT (Force Motors Ltd.) closed 3:15; INFY (Infosys Ltd.) target",
+   3,
+   1,
+   0,
+   2,
+   2403.8,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   45,
+   74
   ]
  ]
 }

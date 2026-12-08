@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "picks": [
+        "DATAPATTNS",
         "INFY",
-        "KALYANKJIL",
-        "TATAELXSI"
+        "FORCEMOT"
       ],
-      "pnl_inr": -4317.3
+      "pnl_inr": 2403.8
     }
   ],
   "charts_loaded": 495,

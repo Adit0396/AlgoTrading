@@ -300,5 +300,29 @@
   "INFY": [],
   "KALYANKJIL": [],
   "TATAELXSI": []
+ },
+ "2026-12-08": {
+  "DATAPATTNS": [],
+  "FORCEMOT": [],
+  "INFY": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-07T15:40:38+00:00",
+    "title": "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/infosys-limited-infy-sold-portfolio-151815734.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-07T15:18:15+00:00",
+    "title": "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?"
+   }
+  ]
  }
 }
