@@ -467,6 +467,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    27,
    47
+  ],
+  [
+   "'2026-12-07",
+   "'INFY (Infosys Ltd.) closed 3:15; KALYANKJIL (Kalyan Jewellers India Ltd.) stop; TATAELXSI (Tata Elxsi Ltd.) closed 3:15",
+   3,
+   0,
+   1,
+   2,
+   -4317.3,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   48,
+   69
   ]
  ]
 }
