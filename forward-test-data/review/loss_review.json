@@ -1052,5 +1052,65 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 23.76
+ },
+ {
+  "date": "2026-12-08",
+  "symbol": "CRWD",
+  "name": "CrowdStrike Holdings, Inc.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -15.6,
+  "wrong": "Market falling at entry (index -0.10% since the open); Chased the breakout (0.61% above the range); Wide stop (risk 2.82% of price); Ordinary volume (0.9x usual volume)",
+  "after": "",
+  "fixes": [
+   [
+    "Target 0.5R",
+    21.96
+   ],
+   [
+    "Exit at 12:00",
+    19.98
+   ],
+   [
+    "Buy the pullback",
+    45.92
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": 45.92
+ },
+ {
+  "date": "2026-12-08",
+  "symbol": "SNOW",
+  "name": "Snowflake Inc.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -1.3,
+  "wrong": "Market falling at entry (index -0.10% since the open); Chased the breakout (1.65% above the range); Wide stop (risk 3.22% of price); Already fading (0.8R below its high)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    0.65
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if already fading"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 0.65
  }
 ]

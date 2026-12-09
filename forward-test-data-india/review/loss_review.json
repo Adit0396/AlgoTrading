@@ -1223,5 +1223,26 @@
   ],
   "best": "Exit at 12:00",
   "best_pnl": 1060.0
+ },
+ {
+  "date": "2026-12-08",
+  "symbol": "DATAPATTNS",
+  "name": "Data Patterns (India) Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -2878.2,
+  "wrong": "Chased the breakout (2.21% above the range); Wide stop (risk 3.90% of price); Big gap up (gapped up 8.0%)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

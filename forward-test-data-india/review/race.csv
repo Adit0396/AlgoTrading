@@ -407,4 +407,10 @@ date,strategy,trades,pnl,detail
 2026-12-07,sip,3,-5274.89,"REDINGTON long -₹1,743.78; KPITTECH long -₹1,384.35; INTELLECT long -₹2,146.76"
 2026-12-07,vwap,7,-1378.84,"7 flips; -₹1,378.84"
 2026-12-07,momentum,1,1887.03,"NIFTYBEES long +₹1,887.03 (first half hour +0.12%)"
-2026-12-07,noise,0,0,stayed inside the noise area
+2026-12-07,noise,0,0.0,stayed inside the noise area
+2026-12-08,v2,3,2403.8,"DATAPATTNS -₹2,878.20; INFY +₹4,982.00; FORCEMOT +₹300.00"
+2026-12-08,learned,3,2403.8,Current rule: DATAPATTNS INFY FORCEMOT
+2026-12-08,sip,1,-1846.04,"BHARATFORG short not triggered; FORTIS long not triggered; BEML short -₹1,846.04"
+2026-12-08,vwap,8,498.77,8 flips; +₹498.77
+2026-12-08,momentum,1,-774.63,NIFTYBEES long -₹774.63 (first half hour +0.40%)
+2026-12-08,noise,1,-487.16,NIFTYBEES long -₹487.16

@@ -407,3 +407,9 @@ date,strategy,trades,pnl,detail
 2026-12-07,vwap,6,-32.27,6 flips; -$32.27
 2026-12-07,momentum,1,-7.32,SPY short -$7.32 (first half hour -0.64%)
 2026-12-07,noise,2,5.34,SPY short +$0.48; SPY short +$4.86
+2026-12-08,v2,3,9.35,CRWD -$15.60; PLTR +$26.25; SNOW -$1.30
+2026-12-08,learned,3,9.35,Current rule: CRWD PLTR SNOW
+2026-12-08,sip,2,-31.02,GDDY short not triggered; ALH long -$14.74; LTH long -$16.28
+2026-12-08,vwap,3,22.66,3 flips; +$22.66
+2026-12-08,momentum,1,-3.0,SPY long -$3.00 (first half hour +0.24%)
+2026-12-08,noise,0,0,stayed inside the noise area
