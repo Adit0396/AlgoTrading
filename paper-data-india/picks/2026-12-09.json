@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-09",
+ "published_min": 573,
+ "published_utc": "2026-12-09T04:02:21",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "FINCABLES",
+   "name": "Finolex Cables Ltd.",
+   "rel_vol": 17.86,
+   "range_high": 1258.0,
+   "range_low": 1192.0999755859375,
+   "open": 1192.0999755859375,
+   "atr": 40.56,
+   "trigger": 1258.0,
+   "limit": 1261.8,
+   "stop": 1247.8,
+   "qty": 9,
+   "value": 11322,
+   "risk": 92,
+   "status": "order"
+  },
+  {
+   "symbol": "HSCL",
+   "name": "Himadri Speciality Chemical Ltd.",
+   "rel_vol": 11.37,
+   "range_high": 626.3499755859375,
+   "range_low": 612.0499877929688,
+   "open": 623.7999877929688,
+   "atr": 18.1,
+   "status": "skip: range fell (would be a short)"
+  },
+  {
+   "symbol": "COHANCE",
+   "name": "Cohance Lifesciences Ltd.",
+   "rel_vol": 8.16,
+   "range_high": 585.0,
+   "range_low": 554.4500122070312,
+   "open": 570.0,
+   "atr": 22.52,
+   "status": "skip: range fell (would be a short)"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-09, 09:33 IST\n1) BUY FINCABLES 9 sh, Intraday, SL: trigger 1258.00, limit 1261.80. Once filled: SELL SL-M trigger 1247.80. Close by 3:15 PM IST.\n- HSCL: range fell (would be a short)\n- COHANCE: range fell (would be a short)"
+}
