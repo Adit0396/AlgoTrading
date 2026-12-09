@@ -28,3 +28,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-03,"IBM (International Business Machines Corporation) target; SNDK (Sandisk Corporation) target; TSLA (Tesla, Inc.) target",3,3,0,0,132.36,24.9,72,117
 2026-12-04,BRK.B (Berkshire Hathaway Inc. New) stop; COST (Costco Wholesale Corporation) target; KO (Coca-Cola Company (The)) stop,3,1,2,0,-32.88,-7.98,82,105
 2026-12-07,"AMD (Advanced Micro Devices, Inc.) closed 3:55; ASML (ASML Holding N.V.) target; MRVL (Marvell Technology, Inc.) closed 3:55",3,1,0,2,60.9,52.92,54,91
+2026-12-08,"CRWD (CrowdStrike Holdings, Inc.) closed 3:55; PLTR (Palantir Technologies Inc.) closed 3:55; SNOW (Snowflake Inc.) closed 3:55",3,0,0,3,9.35,62.27,69,123

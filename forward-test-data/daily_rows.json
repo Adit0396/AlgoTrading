@@ -359,6 +359,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    54,
    91
+  ],
+  [
+   "'2026-12-08",
+   "'CRWD (CrowdStrike Holdings, Inc.) closed 3:55; PLTR (Palantir Technologies Inc.) closed 3:55; SNOW (Snowflake Inc.) closed 3:55",
+   3,
+   0,
+   0,
+   3,
+   9.35,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   69,
+   123
   ]
  ]
 }

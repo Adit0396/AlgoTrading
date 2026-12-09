@@ -2115,5 +2115,95 @@
     "title": "If You Invested $1000 in Marvell Technology a Decade Ago, This is How Much It'd Be Worth Now"
    }
   ]
+ },
+ "2026-12-08": {
+  "CRWD": [],
+  "PLTR": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/small-business/articles/mighty-capital-expands-senior-leadership-144800784.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T14:48:00+00:00",
+    "title": "Mighty Capital Expands Senior Leadership Team as Firm Reaches Institutional Inflection Point"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/peter-thiel-bought-122-million-of-palantir-in-november-i-have-bad-news-for-anyone-celebrating?ref=yahoofinance&tlnk=yf-261208-j79prcpq&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T06:11:43+00:00",
+    "title": "Peter Thiel Bought $122 Million of Palantir in November. I Have Bad News for Anyone Celebrating"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T06:09:08+00:00",
+    "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.intellinews.com/ukraines-mdp-seeks-1bn-funding-round-with-palantir-as-potential-lead-investor/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-07T22:36:22+00:00",
+    "title": "Ukraine\u2019s MDP seeks $1bn funding round with Palantir as potential lead investor"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-07T21:30:02+00:00",
+    "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-07T21:24:56+00:00",
+    "title": "Cybersecurity vs quantum computing: which sector offers better value"
+   }
+  ],
+  "SNOW": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/snow-overvalued-12-48x-p-141200375.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T14:12:00+00:00",
+    "title": "SNOW is Overvalued at 12.48X P/S: Buy, Sell or Hold the Stock?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/canaccords-450-target-says-snowflakes-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261208-874prmpj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T13:05:25+00:00",
+    "title": "Canaccord\u2019s $450 Target Says Snowflake\u2019s Selloff Went Too Far"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/ai/articles/yoodli-named-inc-2026-best-110000614.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-08T11:00:00+00:00",
+    "title": "Yoodli Named to Inc.'s 2026 Best in Business List in Best AI Implementation"
+   }
+  ]
  }
 }
