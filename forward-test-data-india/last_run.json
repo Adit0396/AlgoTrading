@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "picks": [
-        "DATAPATTNS",
-        "INFY",
-        "FORCEMOT"
+        "BSE",
+        "SWIGGY",
+        "ETERNAL"
       ],
-      "pnl_inr": 2403.8
+      "pnl_inr": -4512.28
     }
   ],
   "charts_loaded": 495,
