@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "published_min": 573,
+ "published_utc": "2026-12-10T04:02:27",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "HBLENGINE",
+   "name": "HBL Engineering Ltd.",
+   "rel_vol": 16.33,
+   "range_high": 774.0,
+   "range_low": 739.2000122070312,
+   "open": 744.9000244140625,
+   "atr": 17.31,
+   "trigger": 774.0,
+   "limit": 776.35,
+   "stop": 769.65,
+   "qty": 21,
+   "value": 16254,
+   "risk": 91,
+   "status": "order"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "name": "Adani Ports and Special Economic Zone Ltd.",
+   "rel_vol": 10.69,
+   "range_high": 1903.9000244140625,
+   "range_low": 1888.4000244140625,
+   "open": 1901.0,
+   "atr": 39.83,
+   "status": "skip: range fell (would be a short)"
+  },
+  {
+   "symbol": "GRASIM",
+   "name": "Grasim Industries Ltd.",
+   "rel_vol": 10.14,
+   "range_high": 3230.0,
+   "range_low": 3145.10009765625,
+   "open": 3145.10009765625,
+   "atr": 68.16,
+   "trigger": 3230.0,
+   "limit": 3239.7,
+   "stop": 3212.9,
+   "qty": 5,
+   "value": 16150,
+   "risk": 85,
+   "status": "order"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-10, 09:33 IST\n1) BUY HBLENGINE 21 sh, Intraday, SL: trigger 774.00, limit 776.35. Once filled: SELL SL-M trigger 769.65. Close by 3:15 PM IST.\n- ADANIPORTS: range fell (would be a short)\n2) BUY GRASIM 5 sh, Intraday, SL: trigger 3230.00, limit 3239.70. Once filled: SELL SL-M trigger 3212.90. Close by 3:15 PM IST."
+}
