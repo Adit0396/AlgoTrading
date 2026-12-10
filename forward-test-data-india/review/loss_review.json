@@ -1244,5 +1244,42 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-09",
+  "symbol": "BSE",
+  "name": "BSE Ltd.",
+  "outcome": "stop",
+  "exit_time": "14:10",
+  "pnl": -4968.9,
+  "wrong": "Already fading (0.8R below its high)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if already fading"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": -1791.0
+ },
+ {
+  "date": "2026-12-09",
+  "symbol": "SWIGGY",
+  "name": "Swiggy Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -2130.58,
+  "wrong": "Chased the breakout (5.11% above the range); Wide stop (risk 7.63% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

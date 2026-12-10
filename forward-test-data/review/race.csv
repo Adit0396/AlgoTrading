@@ -412,4 +412,10 @@ date,strategy,trades,pnl,detail
 2026-12-08,sip,2,-31.02,GDDY short not triggered; ALH long -$14.74; LTH long -$16.28
 2026-12-08,vwap,3,22.66,3 flips; +$22.66
 2026-12-08,momentum,1,-3.0,SPY long -$3.00 (first half hour +0.24%)
-2026-12-08,noise,0,0,stayed inside the noise area
+2026-12-08,noise,0,0.0,stayed inside the noise area
+2026-12-09,v2,3,-62.45,MU -$5.18; SPCX -$8.82; AMD -$48.45
+2026-12-09,learned,3,-62.45,Current rule: MU SPCX AMD
+2026-12-09,sip,2,173.04,MOD long -$28.88; CHWY long +$201.92; NAVN long not triggered
+2026-12-09,vwap,10,-19.12,10 flips; -$19.12
+2026-12-09,momentum,1,50.22,SPY long +$50.22 (first half hour +0.36%)
+2026-12-09,noise,2,-51.39,SPY long -$13.26; SPY short -$38.13

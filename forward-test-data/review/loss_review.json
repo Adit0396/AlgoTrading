@@ -1112,5 +1112,81 @@
   ],
   "best": "Exit at 12:00",
   "best_pnl": 0.65
+ },
+ {
+  "date": "2026-12-09",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "outcome": "stop",
+  "exit_time": "15:20",
+  "pnl": -48.45,
+  "wrong": "Chased the breakout (0.57% above the range); Wide stop (risk 2.24% of price); Fresh breakout (broke out at 10:10); Ordinary volume (0.7x usual volume)",
+  "after": "was up 0.6R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    24.25
+   ],
+   [
+    "Exit at 12:00",
+    6.6
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 24.25
+ },
+ {
+  "date": "2026-12-09",
+  "symbol": "MU",
+  "name": "Micron Technology, Inc.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -5.18,
+  "wrong": "Chased the breakout (2.21% above the range); Wide stop (risk 5.47% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    4.85
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 4.85
+ },
+ {
+  "date": "2026-12-09",
+  "symbol": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -8.82,
+  "wrong": "Chased the breakout (3.67% above the range); Wide stop (risk 4.63% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

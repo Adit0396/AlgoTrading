@@ -414,3 +414,14 @@ date,strategy,trades,pnl,detail
 2026-12-08,vwap,8,498.77,8 flips; +₹498.77
 2026-12-08,momentum,1,-774.63,NIFTYBEES long -₹774.63 (first half hour +0.40%)
 2026-12-08,noise,1,-487.16,NIFTYBEES long -₹487.16
+2026-12-09,v2,3,-4512.28,"BSE -₹4,968.90; SWIGGY -₹2,130.58; ETERNAL +₹2,587.20"
+2026-12-09,learned,3,-4512.28,Current rule: BSE SWIGGY ETERNAL
+2026-12-09,sip,2,-1376.07,"FINCABLES long not triggered; HSCL short +₹652.79; COHANCE short -₹2,028.86"
+2026-12-09,vwap,16,-3813.11,"16 flips; -₹3,813.11"
+2026-12-09,momentum,1,84.43,NIFTYBEES long +₹84.43 (first half hour +0.27%)
+2026-12-09,noise,0,0,stayed inside the noise area
+2026-12-10,v2,3,-14214.8,"ADANIPOWER -₹4,999.12; BDL -₹4,981.68; M&M -₹4,234.00"
+2026-12-10,sip,1,-1051.47,"HBLENGINE long not triggered; ADANIPORTS short -₹1,051.47; GRASIM long not triggered"
+2026-12-10,vwap,2,2871.27,"2 flips; +₹2,871.27"
+2026-12-10,momentum,1,339.57,NIFTYBEES short +₹339.57 (first half hour -0.06%)
+2026-12-10,noise,0,0,stayed inside the noise area
