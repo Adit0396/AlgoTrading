@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:01:26Z",
+ "generated_at": "2026-12-10T09:53:54Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,19 +27,19 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 30,
-  "trades": 90,
+  "sessions": 31,
+  "trades": 93,
   "target": 36,
-  "stop": 31,
-  "flat": 23,
+  "stop": 32,
+  "flat": 25,
   "winners": 43,
-  "win_rate": 0.478,
-  "pnl_usd": 62.27,
-  "return_on_account": 0.0125,
-  "avg_r": 0.025,
-  "predicted_target_first_pct": 29.911,
-  "actual_target_first_pct": 40.0,
-  "predicted_stop_first_pct": 30.62,
+  "win_rate": 0.462,
+  "pnl_usd": -0.18,
+  "return_on_account": -0.0,
+  "avg_r": 0.01,
+  "predicted_target_first_pct": 29.372,
+  "actual_target_first_pct": 38.7,
+  "predicted_stop_first_pct": 30.137,
   "actual_stop_first_pct": 34.4
  },
  "daily": [
@@ -192,6 +192,11 @@
    "date": "2026-12-08",
    "pnl_usd": 9.35,
    "cumulative_usd": 62.27
+  },
+  {
+   "date": "2026-12-09",
+   "pnl_usd": -62.45,
+   "cumulative_usd": -0.18
   }
  ],
  "picks": [
@@ -6082,60 +6087,60 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-08T14:48:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Mighty Capital Expands Senior Leadership Team as Firm Reaches Institutional Inflection Point",
      "link": "https://finance.yahoo.com/small-business/articles/mighty-capital-expands-senior-leadership-144800784.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-08T14:48:00+00:00",
+     "title": "Mighty Capital Expands Senior Leadership Team as Firm Reaches Institutional Inflection Point"
     },
     {
-     "time": "2026-12-08T06:11:43+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Peter Thiel Bought $122 Million of Palantir in November. I Have Bad News for Anyone Celebrating",
      "link": "https://www.tikr.com/blog/peter-thiel-bought-122-million-of-palantir-in-november-i-have-bad-news-for-anyone-celebrating?ref=yahoofinance&tlnk=yf-261208-j79prcpq&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-08T06:11:43+00:00",
+     "title": "Peter Thiel Bought $122 Million of Palantir in November. I Have Bad News for Anyone Celebrating"
     },
     {
-     "time": "2026-12-08T06:09:08+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-08T06:09:08+00:00",
+     "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role"
     },
     {
-     "time": "2026-12-07T22:36:22+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Ukraine\u2019s MDP seeks $1bn funding round with Palantir as potential lead investor",
      "link": "https://www.intellinews.com/ukraines-mdp-seeks-1bn-funding-round-with-palantir-as-potential-lead-investor/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-07T22:36:22+00:00",
+     "title": "Ukraine\u2019s MDP seeks $1bn funding round with Palantir as potential lead investor"
     },
     {
-     "time": "2026-12-07T21:30:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
      "link": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-07T21:30:02+00:00",
+     "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?"
     },
     {
-     "time": "2026-12-07T21:24:56+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Cybersecurity vs quantum computing: which sector offers better value",
      "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-07T21:24:56+00:00",
+     "title": "Cybersecurity vs quantum computing: which sector offers better value"
     }
    ]
   },
@@ -6183,33 +6188,195 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-08T14:12:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "SNOW is Overvalued at 12.48X P/S: Buy, Sell or Hold the Stock?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/snow-overvalued-12-48x-p-141200375.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-08T14:12:00+00:00",
+     "title": "SNOW is Overvalued at 12.48X P/S: Buy, Sell or Hold the Stock?"
     },
     {
-     "time": "2026-12-08T13:05:25+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Canaccord\u2019s $450 Target Says Snowflake\u2019s Selloff Went Too Far",
      "link": "https://www.tikr.com/blog/canaccords-450-target-says-snowflakes-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261208-874prmpj&.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-08T13:05:25+00:00",
+     "title": "Canaccord\u2019s $450 Target Says Snowflake\u2019s Selloff Went Too Far"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://finance.yahoo.com/technology/ai/articles/yoodli-named-inc-2026-best-110000614.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-08T11:00:00+00:00",
+     "title": "Yoodli Named to Inc.'s 2026 Best in Business List in Best AI Implementation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 431.61,
+   "stop": 421.92,
+   "target": 441.3,
+   "risk_per_share": 9.69,
+   "shares": 5.0,
+   "position_usd": 2158.05,
+   "max_loss_usd": 48.45,
+   "tm_target_pct": 35.1,
+   "tm_stop_pct": 41.0,
+   "tm_neither_pct": 23.9,
+   "tm_green_pct": 47.6,
+   "tm_avg_r": -0.056,
+   "hist_fired": 35.0,
+   "hist_target": 9.0,
+   "hist_stop": 14.0,
+   "hist_close": 12.0,
+   "hist_avg_r": -0.052,
+   "verdict": "Close to a coin flip: target first 35.1 % vs stop first 41.0 %.",
+   "actual_outcome": "stop",
+   "exit_time": "15:20",
+   "exit_price": 421.92,
+   "r_multiple": -1.0,
+   "pnl_usd": -48.45,
+   "dollar_volume_to_1015": 2372398550.0,
+   "scan_hits": 136.0,
+   "seed": 19.0,
+   "run_at": "2026-12-10 09:49 UTC",
+   "note": "",
+   "news_before_entry": "3 items (analyst); latest: Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+   "or_high": 429.18,
+   "or_low": 414.67,
+   "breakout_pct": 0.57,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 433.54,
+   "rank": 3.0,
+   "candidates": 90.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-09T15:21:09+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem",
+     "link": "https://www.tikr.com/blog/some-banks-want-out-of-18-billion-oracle-data-center-loans-amd-has-a-50000-gpu-problem?ref=yahoofinance&tlnk=yf-261209-m8j68j4h&.tsrc=rss",
+     "tags": [
+      "analyst"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-09T15:20:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?",
+     "link": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-12-08T11:00:00+00:00",
+     "time": "2026-12-09T14:36:57+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Yoodli Named to Inc.'s 2026 Best in Business List in Best AI Implementation",
-     "link": "https://finance.yahoo.com/technology/ai/articles/yoodli-named-inc-2026-best-110000614.html?.tsrc=rss",
+     "title": "Google\u2019s TPUv7 Beats Nvidia\u2019s GB200 by \u201cMore Than 2.3x\u201d on Performance per Dollar, per SemiAnalysis",
+     "link": "https://www.tikr.com/blog/googles-tpuv7-beats-nvidias-gb200-by-more-than-2-3x-on-performance-per-dollar-per-semianalysis?ref=yahoofinance&tlnk=yf-261209-jh79x76g&.tsrc=rss",
      "tags": [],
      "important": false
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "MU",
+   "name": "Micron Technology, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 727.87,
+   "stop": 688.07,
+   "target": 767.67,
+   "risk_per_share": 39.8,
+   "shares": 1.0,
+   "position_usd": 727.87,
+   "max_loss_usd": 39.8,
+   "tm_target_pct": 3.3,
+   "tm_stop_pct": 3.5,
+   "tm_neither_pct": 93.2,
+   "tm_green_pct": 46.3,
+   "tm_avg_r": -0.034,
+   "hist_fired": 32.0,
+   "hist_target": 12.0,
+   "hist_stop": 13.0,
+   "hist_close": 7.0,
+   "hist_avg_r": -0.033,
+   "verdict": "Close to a coin flip: target first 3.3 % vs stop first 3.5 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 722.69,
+   "r_multiple": -0.13,
+   "pnl_usd": -5.18,
+   "dollar_volume_to_1015": 9714766795.0,
+   "scan_hits": 136.0,
+   "seed": 19.0,
+   "run_at": "2026-12-10 09:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-09 21:32 UTC, after this entry",
+   "or_high": 712.13,
+   "or_low": 664.01,
+   "breakout_pct": 2.21,
+   "breakout_time": "9:55 AM",
+   "breakout_price": 717.18,
+   "rank": 1.0,
+   "candidates": 90.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp.",
+   "entry_time": "10:15 AM",
+   "entry": 138.73,
+   "stop": 132.3,
+   "target": 145.16,
+   "risk_per_share": 6.43,
+   "shares": 7.0,
+   "position_usd": 971.11,
+   "max_loss_usd": 45.01,
+   "tm_target_pct": 2.8,
+   "tm_stop_pct": 3.9,
+   "tm_neither_pct": 93.3,
+   "tm_green_pct": 44.5,
+   "tm_avg_r": -0.055,
+   "hist_fired": 34.0,
+   "hist_target": 10.0,
+   "hist_stop": 16.0,
+   "hist_close": 8.0,
+   "hist_avg_r": -0.144,
+   "verdict": "Leans toward the stop: target first 2.8 % vs stop first 3.9 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 137.47,
+   "r_multiple": -0.2,
+   "pnl_usd": -8.82,
+   "dollar_volume_to_1015": 8216194851.0,
+   "scan_hits": 136.0,
+   "seed": 19.0,
+   "run_at": "2026-12-10 09:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-09 20:30 UTC, after this entry",
+   "or_high": 133.82,
+   "or_low": 130.78,
+   "breakout_pct": 3.67,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 134.05,
+   "rank": 2.0,
+   "candidates": 90.0,
+   "rule": "v3",
+   "news": []
   }
  ]
 }

@@ -2205,5 +2205,40 @@
     "title": "Yoodli Named to Inc.'s 2026 Best in Business List in Best AI Implementation"
    }
   ]
+ },
+ "2026-12-09": {
+  "AMD": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/some-banks-want-out-of-18-billion-oracle-data-center-loans-amd-has-a-50000-gpu-problem?ref=yahoofinance&tlnk=yf-261209-m8j68j4h&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "analyst"
+    ],
+    "time": "2026-12-09T15:21:09+00:00",
+    "title": "Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/09/amd-is-down-32-from-its-record-where-is-the-ai-chip-stock-headed-in-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-09T15:20:02+00:00",
+    "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/googles-tpuv7-beats-nvidias-gb200-by-more-than-2-3x-on-performance-per-dollar-per-semianalysis?ref=yahoofinance&tlnk=yf-261209-jh79x76g&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-09T14:36:57+00:00",
+    "title": "Google\u2019s TPUv7 Beats Nvidia\u2019s GB200 by \u201cMore Than 2.3x\u201d on Performance per Dollar, per SemiAnalysis"
+   }
+  ],
+  "MU": [],
+  "SPCX": []
  }
 }

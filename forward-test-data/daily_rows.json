@@ -371,6 +371,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    69,
    123
+  ],
+  [
+   "'2026-12-09",
+   "'AMD (Advanced Micro Devices, Inc.) stop; MU (Micron Technology, Inc.) closed 3:55; SPCX (Space Exploration Technologies Corp.) closed 3:55",
+   3,
+   0,
+   1,
+   2,
+   -62.45,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   90,
+   136
   ]
  ]
 }
