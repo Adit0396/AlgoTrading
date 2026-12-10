@@ -5,3 +5,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-08,BEML,BEML Ltd.,10.36,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-08,BHARATFORG,Bharat Forge Ltd.,21.27,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-08,FORTIS,Fortis Healthcare Ltd.,12.9,order,09:33,916.35,919.1,910.65,17,,,,,not triggered,,,,,not triggered,0.0
+2026-12-09,COHANCE,Cohance Lifesciences Ltd.,8.16,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-09,FINCABLES,Finolex Cables Ltd.,17.86,order,09:33,1258.0,1261.8,1247.8,9,,,,,not triggered,,,,,not triggered,0.0
+2026-12-09,HSCL,Himadri Speciality Chemical Ltd.,11.37,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
