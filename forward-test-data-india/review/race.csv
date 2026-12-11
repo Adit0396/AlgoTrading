@@ -419,9 +419,15 @@ date,strategy,trades,pnl,detail
 2026-12-09,sip,2,-1376.07,"FINCABLES long not triggered; HSCL short +₹652.79; COHANCE short -₹2,028.86"
 2026-12-09,vwap,16,-3813.11,"16 flips; -₹3,813.11"
 2026-12-09,momentum,1,84.43,NIFTYBEES long +₹84.43 (first half hour +0.27%)
-2026-12-09,noise,0,0,stayed inside the noise area
+2026-12-09,noise,0,0.0,stayed inside the noise area
 2026-12-10,v2,3,-14214.8,"ADANIPOWER -₹4,999.12; BDL -₹4,981.68; M&M -₹4,234.00"
+2026-12-10,learned,3,-14214.8,Current rule: ADANIPOWER BDL M&M
 2026-12-10,sip,1,-1051.47,"HBLENGINE long not triggered; ADANIPORTS short -₹1,051.47; GRASIM long not triggered"
 2026-12-10,vwap,2,2871.27,"2 flips; +₹2,871.27"
 2026-12-10,momentum,1,339.57,NIFTYBEES short +₹339.57 (first half hour -0.06%)
-2026-12-10,noise,0,0,stayed inside the noise area
+2026-12-10,noise,0,0.0,stayed inside the noise area
+2026-12-11,v2,3,4166.48,"SWIGGY +₹4,995.96; RELIANCE -₹3,786.88; BSE +₹2,957.40"
+2026-12-11,sip,2,-2825.71,"JSWENERGY long -₹1,396.75; CHENNPETRO long not triggered; CDSL short -₹1,428.96"
+2026-12-11,vwap,4,3423.11,"4 flips; +₹3,423.11"
+2026-12-11,momentum,1,-270.57,NIFTYBEES short -₹270.57 (first half hour -0.21%)
+2026-12-11,noise,1,-844.0,NIFTYBEES long -₹844.00

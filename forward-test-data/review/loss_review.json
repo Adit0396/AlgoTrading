@@ -1188,5 +1188,65 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "AAL",
+  "name": "American Airlines Group, Inc.",
+  "outcome": "stop",
+  "exit_time": "13:05",
+  "pnl": -49.98,
+  "wrong": "Market falling at entry (index -0.27% since the open); Chased the breakout (1.44% above the range); Wide stop (risk 2.66% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": -27.93
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "APP",
+  "name": "Applovin Corporation",
+  "outcome": "stop",
+  "exit_time": "10:35",
+  "pnl": -44.64,
+  "wrong": "Market falling at entry (index -0.27% since the open); Chased the breakout (0.57% above the range); Wide stop (risk 2.47% of price)",
+  "after": "stopped within 20 minutes",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "outcome": "stop",
+  "exit_time": "10:30",
+  "pnl": -49.56,
+  "wrong": "Market falling at entry (index -0.27% since the open); Wide stop (risk 1.66% of price)",
+  "after": "stopped within 15 minutes",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
  }
 ]

@@ -1281,5 +1281,70 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "ADANIPOWER",
+  "name": "Adani Power Ltd.",
+  "outcome": "stop",
+  "exit_time": "14:20",
+  "pnl": -4999.12,
+  "wrong": "Market falling at entry (index -0.07% since the open); Ordinary volume (0.3x usual volume)",
+  "after": "was up 0.6R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2499.56
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 2499.56
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "BDL",
+  "name": "Bharat Dynamics Ltd.",
+  "outcome": "stop",
+  "exit_time": "10:50",
+  "pnl": -4981.68,
+  "wrong": "Market falling at entry (index -0.07% since the open); Chased the breakout (0.58% above the range); Wide stop (risk 2.15% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "CARTRADE",
+  "name": "Cartrade Tech Ltd.",
+  "outcome": "stop",
+  "exit_time": "15:00",
+  "pnl": -4986.8,
+  "wrong": "Market falling at entry (index -0.07% since the open); Chased the breakout (2.19% above the range); Wide stop (risk 3.30% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

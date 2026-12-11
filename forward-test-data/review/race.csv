@@ -419,3 +419,9 @@ date,strategy,trades,pnl,detail
 2026-12-09,vwap,10,-19.12,10 flips; -$19.12
 2026-12-09,momentum,1,50.22,SPY long +$50.22 (first half hour +0.36%)
 2026-12-09,noise,2,-51.39,SPY long -$13.26; SPY short -$38.13
+2026-12-10,v2,3,-144.39,SPCX -$49.77; APP -$44.64; AAL -$49.98
+2026-12-10,learned,3,-144.39,Current rule: SPCX APP AAL
+2026-12-10,sip,2,-23.6,BIRK short -$27.97; SRE long not triggered; SARO long +$4.37
+2026-12-10,vwap,2,117.67,2 flips; +$117.67
+2026-12-10,momentum,1,8.61,SPY short +$8.61 (first half hour -0.36%)
+2026-12-10,noise,1,62.94,SPY short +$62.94
