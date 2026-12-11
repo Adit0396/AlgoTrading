@@ -2240,5 +2240,32 @@
   ],
   "MU": [],
   "SPCX": []
+ },
+ "2026-12-10": {
+  "AAL": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/one-router-9-000-cancellations-130005932.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings",
+     "halt"
+    ],
+    "time": "2026-12-10T13:00:05+00:00",
+    "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/aal/articles/633528/how-low-can-american-airlines-stock-go-2/2026-12-10?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-10T12:15:56+00:00",
+    "title": "How Low Can American Airlines Stock Go?"
+   }
+  ],
+  "APP": [],
+  "SPCX": []
  }
 }

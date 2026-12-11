@@ -30,3 +30,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-07,"AMD (Advanced Micro Devices, Inc.) closed 3:55; ASML (ASML Holding N.V.) target; MRVL (Marvell Technology, Inc.) closed 3:55",3,1,0,2,60.9,52.92,54,91
 2026-12-08,"CRWD (CrowdStrike Holdings, Inc.) closed 3:55; PLTR (Palantir Technologies Inc.) closed 3:55; SNOW (Snowflake Inc.) closed 3:55",3,0,0,3,9.35,62.27,69,123
 2026-12-09,"AMD (Advanced Micro Devices, Inc.) stop; MU (Micron Technology, Inc.) closed 3:55; SPCX (Space Exploration Technologies Corp.) closed 3:55",3,0,1,2,-62.45,-0.18,90,136
+2026-12-10,"AAL (American Airlines Group, Inc.) stop; APP (Applovin Corporation) stop; SPCX (Space Exploration Technologies Corp.) stop",3,0,3,0,-144.18,-144.36,42,69
