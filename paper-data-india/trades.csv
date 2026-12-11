@@ -8,3 +8,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-09,COHANCE,Cohance Lifesciences Ltd.,8.16,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-09,FINCABLES,Finolex Cables Ltd.,17.86,order,09:33,1258.0,1261.8,1247.8,9,,,,,not triggered,,,,,not triggered,0.0
 2026-12-09,HSCL,Himadri Speciality Chemical Ltd.,11.37,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-10,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,10.69,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-10,GRASIM,Grasim Industries Ltd.,10.14,order,09:33,3230.0,3239.7,3212.9,5,,,,,not triggered,,,,,not triggered,0.0
+2026-12-10,HBLENGINE,HBL Engineering Ltd.,16.33,order,09:33,774.0,776.35,769.65,21,,,,,not triggered,,,,,not triggered,0.0
