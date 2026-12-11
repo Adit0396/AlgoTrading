@@ -503,6 +503,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    44,
    81
+  ],
+  [
+   "'2026-12-10",
+   "'ADANIPOWER (Adani Power Ltd.) stop; BDL (Bharat Dynamics Ltd.) stop; CARTRADE (Cartrade Tech Ltd.) stop",
+   3,
+   0,
+   3,
+   0,
+   -14967.6,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   17,
+   48
   ]
  ]
 }
