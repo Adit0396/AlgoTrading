@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-11",
+ "published_min": 573,
+ "published_utc": "2026-12-11T04:02:41",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "JSWENERGY",
+   "name": "JSW Energy Ltd.",
+   "rel_vol": 16.2,
+   "range_high": 485.1499938964844,
+   "range_low": 464.0,
+   "open": 474.95001220703125,
+   "atr": 13.56,
+   "trigger": 485.15,
+   "limit": 486.65,
+   "stop": 481.75,
+   "qty": 29,
+   "value": 14069,
+   "risk": 99,
+   "status": "order"
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "name": "Chennai Petroleum Corporation Ltd.",
+   "rel_vol": 5.76,
+   "range_high": 1236.300048828125,
+   "range_low": 1202.699951171875,
+   "open": 1202.699951171875,
+   "atr": 39.71,
+   "trigger": 1236.4,
+   "limit": 1240.2,
+   "stop": 1226.4,
+   "qty": 10,
+   "value": 12364,
+   "risk": 100,
+   "status": "order"
+  },
+  {
+   "symbol": "CDSL",
+   "name": "Central Depository Services (India) Ltd.",
+   "rel_vol": 4.45,
+   "range_high": 1419.199951171875,
+   "range_low": 1373.9000244140625,
+   "open": 1419.199951171875,
+   "atr": 39.26,
+   "status": "skip: range fell (would be a short)"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-11, 09:33 IST\n1) BUY JSWENERGY 29 sh, Intraday, SL: trigger 485.15, limit 486.65. Once filled: SELL SL-M trigger 481.75. Close by 3:15 PM IST.\n2) BUY CHENNPETRO 10 sh, Intraday, SL: trigger 1236.40, limit 1240.20. Once filled: SELL SL-M trigger 1226.40. Close by 3:15 PM IST.\n- CDSL: range fell (would be a short)"
+}
