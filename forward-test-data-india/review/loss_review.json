@@ -1346,5 +1346,22 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-11",
+  "symbol": "RELIANCE",
+  "name": "Reliance Industries Ltd.",
+  "outcome": "stop",
+  "exit_time": "10:55",
+  "pnl": -3786.88,
+  "wrong": "nothing flagged at entry",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
  }
 ]

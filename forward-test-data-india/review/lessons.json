@@ -4,8 +4,8 @@
  "first": "2026-08-10",
  "last": "2026-12-11",
  "rebuild_match": [
-  122,
-  123
+  125,
+  126
  ],
  "learned_rule": "Current rule",
  "learned_exit": "base",
@@ -1548,5 +1548,5 @@
    ]
   }
  },
- "generated_at": "2026-12-11 11:07 UTC"
+ "generated_at": "2026-12-12 11:26 UTC"
 }

@@ -425,3 +425,9 @@ date,strategy,trades,pnl,detail
 2026-12-10,vwap,2,117.67,2 flips; +$117.67
 2026-12-10,momentum,1,8.61,SPY short +$8.61 (first half hour -0.36%)
 2026-12-10,noise,1,62.94,SPY short +$62.94
+2026-12-11,v2,3,141.42,SPCX +$49.92; AMD +$46.42; INTC +$45.08
+2026-12-11,learned,3,141.42,Current rule: SPCX AMD INTC
+2026-12-11,sip,3,-40.38,SARO long +$24.08; RH short -$43.64; GME long -$20.82
+2026-12-11,vwap,6,-38.85,6 flips; -$38.85
+2026-12-11,momentum,1,0.84,SPY short +$0.84 (first half hour -0.14%)
+2026-12-11,noise,1,0.98,SPY long +$0.98
