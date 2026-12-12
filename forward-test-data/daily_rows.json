@@ -395,6 +395,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    42,
    69
+  ],
+  [
+   "'2026-12-11",
+   "'AMD (Advanced Micro Devices, Inc.) target; INTC (Intel Corporation) target; SPCX (Space Exploration Technologies Corp.) target",
+   3,
+   3,
+   0,
+   0,
+   141.42,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   89,
+   124
   ]
  ]
 }

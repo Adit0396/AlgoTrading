@@ -2267,5 +2267,115 @@
   ],
   "APP": [],
   "SPCX": []
+ },
+ "2026-12-11": {
+  "AMD": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T15:24:34+00:00",
+    "title": "2 key reasons AI stocks are getting hammered"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/11/nvidia-is-down-17-this-week-and-testing-new-lows-as-ai-fears-spread-overseas-wheres-the-floor/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "macro"
+    ],
+    "time": "2026-12-11T15:17:56+00:00",
+    "title": "NVIDIA Is Down 17% This Week and Testing New Lows as AI Fears Spread Overseas. Where\u2019s the Floor?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.thestreet.com/investing/stocks/why-amd-biggest-ai-customers-could-become-a-problem?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T15:17:00+00:00",
+    "title": "Why AMD's biggest AI customers could become a problem"
+   }
+  ],
+  "INTC": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/mrvl/articles/634065/how-far-can-marvell-stock-fall-in-a-year/2026-12-11?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T15:16:11+00:00",
+    "title": "How Far Can Marvell Stock Fall In A Year?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T15:07:03+00:00",
+    "title": "Bill Gates Criticizes \u2018Unusual\u2019 Trump Push to Reinstate Huang"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T14:59:41+00:00",
+    "title": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-edge-computing-presents-137-145400675.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "capital"
+    ],
+    "time": "2026-12-11T14:54:00+00:00",
+    "title": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/ai-software-rewrites-cut-dram-use-up-to-90-in-some-services-says-an-amazon-exec-bad-news-for-micron?ref=yahoofinance&tlnk=yf-261211-qf227qfj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T14:52:34+00:00",
+    "title": "AI Software Rewrites Cut DRAM Use \u201cUp to 90%\u201d in Some Services, Says an Amazon Exec. Bad News for Micron"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T14:15:57+00:00",
+    "title": "Nvidia stock pops as chip sector attempts to rebound"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/technology/articles/tsmcs-64b-capex-bet-growth-133500608.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T13:35:00+00:00",
+    "title": "TSMC's $64B CapEx Bet: Growth Catalyst or Margin Risk?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/soxx/articles/634233/soxx-etf-fell-hard-what-happened-after-past-drops/2026-12-11?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-11T13:32:05+00:00",
+    "title": "SOXX ETF Fell Hard. What Happened After Past Drops?"
+   }
+  ],
+  "SPCX": []
  }
 }

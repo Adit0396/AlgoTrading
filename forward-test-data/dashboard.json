@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:01:36Z",
+ "generated_at": "2026-12-12T11:20:41Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 32,
-  "trades": 96,
-  "target": 36,
+  "sessions": 33,
+  "trades": 99,
+  "target": 39,
   "stop": 35,
   "flat": 25,
-  "winners": 43,
-  "win_rate": 0.448,
-  "pnl_usd": -144.36,
-  "return_on_account": -0.0289,
-  "avg_r": -0.021,
-  "predicted_target_first_pct": 29.27,
-  "actual_target_first_pct": 37.5,
-  "predicted_stop_first_pct": 30.098,
-  "actual_stop_first_pct": 36.5
+  "winners": 46,
+  "win_rate": 0.465,
+  "pnl_usd": -2.94,
+  "return_on_account": -0.0006,
+  "avg_r": 0.01,
+  "predicted_target_first_pct": 29.726,
+  "actual_target_first_pct": 39.4,
+  "predicted_stop_first_pct": 30.845,
+  "actual_stop_first_pct": 35.4
  },
  "daily": [
   {
@@ -202,6 +202,11 @@
    "date": "2026-12-10",
    "pnl_usd": -144.18,
    "cumulative_usd": -144.36
+  },
+  {
+   "date": "2026-12-11",
+   "pnl_usd": 141.42,
+   "cumulative_usd": -2.94
   }
  ],
  "picks": [
@@ -6427,25 +6432,25 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-10T13:00:05+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M",
      "link": "https://finance.yahoo.com/markets/stocks/articles/one-router-9-000-cancellations-130005932.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings",
       "halt"
      ],
-     "important": false
+     "time": "2026-12-10T13:00:05+00:00",
+     "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M"
     },
     {
-     "time": "2026-12-10T12:15:56+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How Low Can American Airlines Stock Go?",
      "link": "https://www.trefis.com/stock/aal/articles/633528/how-low-can-american-airlines-stock-go-2/2026-12-10?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-10T12:15:56+00:00",
+     "title": "How Low Can American Airlines Stock Go?"
     }
    ]
   },
@@ -6534,6 +6539,243 @@
    "breakout_price": 141.84,
    "rank": 1.0,
    "candidates": 42.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-11",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 410.33,
+   "stop": 406.11,
+   "target": 414.55,
+   "risk_per_share": 4.22,
+   "shares": 11.0,
+   "position_usd": 4513.63,
+   "max_loss_usd": 46.42,
+   "tm_target_pct": 43.4,
+   "tm_stop_pct": 56.6,
+   "tm_neither_pct": 0.0,
+   "tm_green_pct": 43.4,
+   "tm_avg_r": -0.132,
+   "hist_fired": 34.0,
+   "hist_target": 8.0,
+   "hist_stop": 14.0,
+   "hist_close": 12.0,
+   "hist_avg_r": -0.083,
+   "verdict": "Leans toward the stop: target first 43.4 % vs stop first 56.6 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:25",
+   "exit_price": 414.55,
+   "r_multiple": 1.0,
+   "pnl_usd": 46.42,
+   "dollar_volume_to_1015": 1820846689.0,
+   "scan_hits": 124.0,
+   "seed": 19.0,
+   "run_at": "2026-12-12 11:16 UTC",
+   "note": "",
+   "news_before_entry": "3 items (macro); latest: 2 key reasons AI stocks are getting hammered",
+   "or_high": 409.51,
+   "or_low": 402.71,
+   "breakout_pct": 0.2,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 409.98,
+   "rank": 2.0,
+   "candidates": 89.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-11T15:24:34+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "2 key reasons AI stocks are getting hammered",
+     "link": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T15:17:56+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "NVIDIA Is Down 17% This Week and Testing New Lows as AI Fears Spread Overseas. Where\u2019s the Floor?",
+     "link": "https://247wallst.com/investing/2026/12/11/nvidia-is-down-17-this-week-and-testing-new-lows-as-ai-fears-spread-overseas-wheres-the-floor/?.tsrc=rss",
+     "tags": [
+      "macro"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T15:17:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Why AMD's biggest AI customers could become a problem",
+     "link": "https://www.thestreet.com/investing/stocks/why-amd-biggest-ai-customers-could-become-a-problem?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "symbol": "INTC",
+   "name": "Intel Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 53.86,
+   "stop": 53.37,
+   "target": 54.35,
+   "risk_per_share": 0.49,
+   "shares": 92.0,
+   "position_usd": 4955.12,
+   "max_loss_usd": 45.08,
+   "tm_target_pct": 44.5,
+   "tm_stop_pct": 55.5,
+   "tm_neither_pct": 0.0,
+   "tm_green_pct": 44.5,
+   "tm_avg_r": -0.11,
+   "hist_fired": 31.0,
+   "hist_target": 11.0,
+   "hist_stop": 14.0,
+   "hist_close": 6.0,
+   "hist_avg_r": -0.128,
+   "verdict": "Leans toward the stop: target first 44.5 % vs stop first 55.5 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:25",
+   "exit_price": 54.35,
+   "r_multiple": 1.0,
+   "pnl_usd": 45.08,
+   "dollar_volume_to_1015": 880760857.0,
+   "scan_hits": 124.0,
+   "seed": 19.0,
+   "run_at": "2026-12-12 11:16 UTC",
+   "note": "",
+   "news_before_entry": "13 items (capital, people); latest: How Far Can Marvell Stock Fall In A Year?",
+   "or_high": 53.84,
+   "or_low": 52.9,
+   "breakout_pct": 0.04,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 53.94,
+   "rank": 3.0,
+   "candidates": 89.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-11T15:16:11+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "How Far Can Marvell Stock Fall In A Year?",
+     "link": "https://www.trefis.com/stock/mrvl/articles/634065/how-far-can-marvell-stock-fall-in-a-year/2026-12-11?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T15:07:03+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Bill Gates Criticizes \u2018Unusual\u2019 Trump Push to Reinstate Huang",
+     "link": "https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T14:59:41+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too",
+     "link": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T14:54:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share",
+     "link": "https://finance.yahoo.com/technology/ai/articles/ai-edge-computing-presents-137-145400675.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T14:52:34+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "AI Software Rewrites Cut DRAM Use \u201cUp to 90%\u201d in Some Services, Says an Amazon Exec. Bad News for Micron",
+     "link": "https://www.tikr.com/blog/ai-software-rewrites-cut-dram-use-up-to-90-in-some-services-says-an-amazon-exec-bad-news-for-micron?ref=yahoofinance&tlnk=yf-261211-qf227qfj&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T14:15:57+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Nvidia stock pops as chip sector attempts to rebound",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T13:35:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "TSMC's $64B CapEx Bet: Growth Catalyst or Margin Risk?",
+     "link": "https://finance.yahoo.com/technology/articles/tsmcs-64b-capex-bet-growth-133500608.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-11T13:32:05+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "SOXX ETF Fell Hard. What Happened After Past Drops?",
+     "link": "https://www.trefis.com/stock/soxx/articles/634233/soxx-etf-fell-hard-what-happened-after-past-drops/2026-12-11?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp.",
+   "entry_time": "10:15 AM",
+   "entry": 140.01,
+   "stop": 138.09,
+   "target": 141.93,
+   "risk_per_share": 1.92,
+   "shares": 26.0,
+   "position_usd": 3640.26,
+   "max_loss_usd": 49.92,
+   "tm_target_pct": 43.7,
+   "tm_stop_pct": 49.9,
+   "tm_neither_pct": 6.3,
+   "tm_green_pct": 47.0,
+   "tm_avg_r": -0.06,
+   "hist_fired": 34.0,
+   "hist_target": 11.0,
+   "hist_stop": 16.0,
+   "hist_close": 7.0,
+   "hist_avg_r": -0.121,
+   "verdict": "Close to a coin flip: target first 43.7 % vs stop first 49.9 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:50",
+   "exit_price": 141.93,
+   "r_multiple": 1.0,
+   "pnl_usd": 49.92,
+   "dollar_volume_to_1015": 2879723365.0,
+   "scan_hits": 124.0,
+   "seed": 19.0,
+   "run_at": "2026-12-12 11:16 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-11 18:20 UTC, after this entry",
+   "or_high": 139.59,
+   "or_low": 136.6,
+   "breakout_pct": 0.3,
+   "breakout_time": "10:05 AM",
+   "breakout_price": 139.73,
+   "rank": 1.0,
+   "candidates": 89.0,
    "rule": "v3",
    "news": []
   }
