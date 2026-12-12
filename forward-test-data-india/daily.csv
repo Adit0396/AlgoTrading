@@ -41,3 +41,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-08,DATAPATTNS (Data Patterns (India) Ltd.) closed 3:15; FORCEMOT (Force Motors Ltd.) closed 3:15; INFY (Infosys Ltd.) target,3,1,0,2,2403.8,41452.54,45,74
 2026-12-09,BSE (BSE Ltd.) stop; ETERNAL (Eternal Ltd.) closed 3:15; SWIGGY (Swiggy Ltd.) closed 3:15,3,0,1,2,-4512.28,36940.26,44,81
 2026-12-10,ADANIPOWER (Adani Power Ltd.) stop; BDL (Bharat Dynamics Ltd.) stop; CARTRADE (Cartrade Tech Ltd.) stop,3,0,3,0,-14967.6,21972.66,17,48
+2026-12-11,BSE (BSE Ltd.) target; RELIANCE (Reliance Industries Ltd.) stop; SWIGGY (Swiggy Ltd.) target,3,2,1,0,4166.48,26139.14,52,89

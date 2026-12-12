@@ -515,6 +515,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    17,
    48
+  ],
+  [
+   "'2026-12-11",
+   "'BSE (BSE Ltd.) target; RELIANCE (Reliance Industries Ltd.) stop; SWIGGY (Swiggy Ltd.) target",
+   3,
+   2,
+   1,
+   0,
+   4166.48,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   52,
+   89
   ]
  ]
 }

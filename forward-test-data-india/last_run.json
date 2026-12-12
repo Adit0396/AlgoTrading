@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "picks": [
-        "ADANIPOWER",
-        "BDL",
-        "CARTRADE"
+        "SWIGGY",
+        "RELIANCE",
+        "BSE"
       ],
-      "pnl_inr": -14967.6
+      "pnl_inr": 4166.48
     }
   ],
   "charts_loaded": 495,
