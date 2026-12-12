@@ -1,17 +1,17 @@
 {
- "sessions": 4,
- "orders": 5,
- "filled": 1,
- "not_triggered": 4,
+ "sessions": 5,
+ "orders": 7,
+ "filled": 2,
+ "not_triggered": 5,
  "skipped_late": 2,
  "missed_days": 0,
  "wins": 1,
- "net": 416.86,
- "ideal_net": 416.86,
- "charges": 9.88,
- "account": 10416.86,
- "max_drawdown": 0.0,
- "avg_entry_slip_pct": 0.05,
+ "net": 258.87,
+ "ideal_net": 289.35,
+ "charges": 24.78,
+ "account": 10258.87,
+ "max_drawdown": -157.99,
+ "avg_entry_slip_pct": 0.159,
  "daily": [
   [
    "2026-12-07",
@@ -28,6 +28,10 @@
   [
    "2026-12-10",
    0
+  ],
+  [
+   "2026-12-11",
+   -157.99
   ]
  ]
 }
