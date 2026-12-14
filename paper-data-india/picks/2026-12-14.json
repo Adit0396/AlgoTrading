@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-14",
+ "published_min": 573,
+ "published_utc": "2026-12-14T04:02:29",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "PIIND",
+   "name": "PI Industries Ltd.",
+   "rel_vol": 14.69,
+   "range_high": 1377.0,
+   "range_low": 1313.9000244140625,
+   "open": 1330.0,
+   "atr": 57.51,
+   "trigger": 1377.0,
+   "limit": 1381.2,
+   "stop": 1362.6,
+   "qty": 6,
+   "value": 8262,
+   "risk": 86,
+   "status": "order"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Ltd.",
+   "rel_vol": 12.16,
+   "range_high": 1994.800048828125,
+   "range_low": 1957.300048828125,
+   "open": 1957.300048828125,
+   "atr": 35.13,
+   "trigger": 1994.9,
+   "limit": 2000.9,
+   "stop": 1986.1,
+   "qty": 8,
+   "value": 15959,
+   "risk": 70,
+   "status": "order"
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "name": "Hero MotoCorp Ltd.",
+   "rel_vol": 7.57,
+   "range_high": 5309.5,
+   "range_low": 5129.5,
+   "open": 5309.5,
+   "atr": 146.29,
+   "status": "skip: range fell (would be a short)"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-14, 09:33 IST\n1) BUY PIIND 6 sh, Intraday, SL: trigger 1377.00, limit 1381.20. Once filled: SELL SL-M trigger 1362.60. Close by 3:15 PM IST.\n2) BUY SUNPHARMA 8 sh, Intraday, SL: trigger 1994.90, limit 2000.90. Once filled: SELL SL-M trigger 1986.10. Close by 3:15 PM IST.\n- HEROMOTOCO: range fell (would be a short)"
+}
