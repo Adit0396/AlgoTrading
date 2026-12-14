@@ -14,3 +14,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-11,CDSL,Central Depository Services (India) Ltd.,4.45,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-11,CHENNPETRO,Chennai Petroleum Corporation Ltd.,5.76,order,09:33,1236.4,1240.2,1226.4,10,,,,,not triggered,,,,,not triggered,0.0
 2026-12-11,JSWENERGY,JSW Energy Ltd.,16.2,order,09:33,485.15,486.65,481.75,29,486.44,09:33,481.51,09:46,stop,0.267,-143.09,14.9,-157.99,stop,-127.51
+2026-12-14,HEROMOTOCO,Hero MotoCorp Ltd.,7.57,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-14,PIIND,PI Industries Ltd.,14.69,order,09:33,1377.0,1381.2,1362.6,6,,,,,not triggered,,,,,not triggered,0.0
+2026-12-14,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,12.16,order,09:33,1994.9,2000.9,1986.1,8,,,,,not triggered,,,,,not triggered,0.0
