@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:20:41Z",
+ "generated_at": "2026-12-15T15:34:45Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 33,
-  "trades": 99,
+  "sessions": 34,
+  "trades": 102,
   "target": 39,
-  "stop": 35,
+  "stop": 38,
   "flat": 25,
   "winners": 46,
-  "win_rate": 0.465,
-  "pnl_usd": -2.94,
-  "return_on_account": -0.0006,
-  "avg_r": 0.01,
-  "predicted_target_first_pct": 29.726,
-  "actual_target_first_pct": 39.4,
-  "predicted_stop_first_pct": 30.845,
-  "actual_stop_first_pct": 35.4
+  "win_rate": 0.451,
+  "pnl_usd": -142.6,
+  "return_on_account": -0.0285,
+  "avg_r": -0.02,
+  "predicted_target_first_pct": 29.811,
+  "actual_target_first_pct": 38.2,
+  "predicted_stop_first_pct": 30.995,
+  "actual_stop_first_pct": 37.3
  },
  "daily": [
   {
@@ -207,6 +207,11 @@
    "date": "2026-12-11",
    "pnl_usd": 141.42,
    "cumulative_usd": -2.94
+  },
+  {
+   "date": "2026-12-14",
+   "pnl_usd": -139.66,
+   "cumulative_usd": -142.6
   }
  ],
  "picks": [
@@ -6586,33 +6591,33 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-11T15:24:34+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "2 key reasons AI stocks are getting hammered",
      "link": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T15:24:34+00:00",
+     "title": "2 key reasons AI stocks are getting hammered"
     },
     {
-     "time": "2026-12-11T15:17:56+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "NVIDIA Is Down 17% This Week and Testing New Lows as AI Fears Spread Overseas. Where\u2019s the Floor?",
      "link": "https://247wallst.com/investing/2026/12/11/nvidia-is-down-17-this-week-and-testing-new-lows-as-ai-fears-spread-overseas-wheres-the-floor/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "macro"
      ],
-     "important": false
+     "time": "2026-12-11T15:17:56+00:00",
+     "title": "NVIDIA Is Down 17% This Week and Testing New Lows as AI Fears Spread Overseas. Where\u2019s the Floor?"
     },
     {
-     "time": "2026-12-11T15:17:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Why AMD's biggest AI customers could become a problem",
      "link": "https://www.thestreet.com/investing/stocks/why-amd-biggest-ai-customers-could-become-a-problem?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T15:17:00+00:00",
+     "title": "Why AMD's biggest AI customers could become a problem"
     }
    ]
   },
@@ -6660,78 +6665,78 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-11T15:16:11+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How Far Can Marvell Stock Fall In A Year?",
      "link": "https://www.trefis.com/stock/mrvl/articles/634065/how-far-can-marvell-stock-fall-in-a-year/2026-12-11?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T15:16:11+00:00",
+     "title": "How Far Can Marvell Stock Fall In A Year?"
     },
     {
-     "time": "2026-12-11T15:07:03+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bill Gates Criticizes \u2018Unusual\u2019 Trump Push to Reinstate Huang",
      "link": "https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T15:07:03+00:00",
+     "title": "Bill Gates Criticizes \u2018Unusual\u2019 Trump Push to Reinstate Huang"
     },
     {
-     "time": "2026-12-11T14:59:41+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too",
      "link": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T14:59:41+00:00",
+     "title": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too"
     },
     {
-     "time": "2026-12-11T14:54:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share",
      "link": "https://finance.yahoo.com/technology/ai/articles/ai-edge-computing-presents-137-145400675.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
-     "important": false
+     "time": "2026-12-11T14:54:00+00:00",
+     "title": "AI Edge Computing Presents a $137.7 Billion Global Market Opportunity by 2032 - AWS, Cisco, Intel, IBM, and Huawei Battle for Share"
     },
     {
-     "time": "2026-12-11T14:52:34+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "AI Software Rewrites Cut DRAM Use \u201cUp to 90%\u201d in Some Services, Says an Amazon Exec. Bad News for Micron",
      "link": "https://www.tikr.com/blog/ai-software-rewrites-cut-dram-use-up-to-90-in-some-services-says-an-amazon-exec-bad-news-for-micron?ref=yahoofinance&tlnk=yf-261211-qf227qfj&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T14:52:34+00:00",
+     "title": "AI Software Rewrites Cut DRAM Use \u201cUp to 90%\u201d in Some Services, Says an Amazon Exec. Bad News for Micron"
     },
     {
-     "time": "2026-12-11T14:15:57+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Nvidia stock pops as chip sector attempts to rebound",
      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T14:15:57+00:00",
+     "title": "Nvidia stock pops as chip sector attempts to rebound"
     },
     {
-     "time": "2026-12-11T13:35:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "TSMC's $64B CapEx Bet: Growth Catalyst or Margin Risk?",
      "link": "https://finance.yahoo.com/technology/articles/tsmcs-64b-capex-bet-growth-133500608.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T13:35:00+00:00",
+     "title": "TSMC's $64B CapEx Bet: Growth Catalyst or Margin Risk?"
     },
     {
-     "time": "2026-12-11T13:32:05+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "SOXX ETF Fell Hard. What Happened After Past Drops?",
      "link": "https://www.trefis.com/stock/soxx/articles/634233/soxx-etf-fell-hard-what-happened-after-past-drops/2026-12-11?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-11T13:32:05+00:00",
+     "title": "SOXX ETF Fell Hard. What Happened After Past Drops?"
     }
    ]
   },
@@ -6778,6 +6783,207 @@
    "candidates": 89.0,
    "rule": "v3",
    "news": []
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 434.33,
+   "stop": 423.3,
+   "target": 445.36,
+   "risk_per_share": 11.03,
+   "shares": 4.0,
+   "position_usd": 1737.32,
+   "max_loss_usd": 44.12,
+   "tm_target_pct": 31.9,
+   "tm_stop_pct": 36.3,
+   "tm_neither_pct": 31.8,
+   "tm_green_pct": 47.9,
+   "tm_avg_r": -0.038,
+   "hist_fired": 33.0,
+   "hist_target": 9.0,
+   "hist_stop": 13.0,
+   "hist_close": 11.0,
+   "hist_avg_r": -0.045,
+   "verdict": "Close to a coin flip: target first 31.9 % vs stop first 36.3 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:45",
+   "exit_price": 423.3,
+   "r_multiple": -1.0,
+   "pnl_usd": -44.12,
+   "dollar_volume_to_1015": 2520129507.0,
+   "scan_hits": 104.0,
+   "seed": 19.0,
+   "run_at": "2026-12-15 15:30 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-15 11:58 UTC, after this entry",
+   "or_high": 431.3,
+   "or_low": 415.31,
+   "breakout_pct": 0.7,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 432.81,
+   "rank": 1.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 255.46,
+   "stop": 252.49,
+   "target": 258.43,
+   "risk_per_share": 2.97,
+   "shares": 16.0,
+   "position_usd": 4087.36,
+   "max_loss_usd": 47.52,
+   "tm_target_pct": 32.5,
+   "tm_stop_pct": 38.4,
+   "tm_neither_pct": 29.1,
+   "tm_green_pct": 46.6,
+   "tm_avg_r": -0.063,
+   "hist_fired": 35.0,
+   "hist_target": 9.0,
+   "hist_stop": 22.0,
+   "hist_close": 4.0,
+   "hist_avg_r": -0.367,
+   "verdict": "Close to a coin flip: target first 32.5 % vs stop first 38.4 %.",
+   "actual_outcome": "stop",
+   "exit_time": "12:20",
+   "exit_price": 252.49,
+   "r_multiple": -1.0,
+   "pnl_usd": -47.52,
+   "dollar_volume_to_1015": 1833080569.0,
+   "scan_hits": 104.0,
+   "seed": 19.0,
+   "run_at": "2026-12-15 15:30 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-15 13:42 UTC, after this entry",
+   "or_high": 254.25,
+   "or_low": 250.74,
+   "breakout_pct": 0.48,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 255.2,
+   "rank": 2.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "SHOP",
+   "name": "Shopify Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 166.85,
+   "stop": 163.42,
+   "target": 170.28,
+   "risk_per_share": 3.43,
+   "shares": 14.0,
+   "position_usd": 2335.9,
+   "max_loss_usd": 48.02,
+   "tm_target_pct": 33.2,
+   "tm_stop_pct": 32.7,
+   "tm_neither_pct": 34.1,
+   "tm_green_pct": 49.8,
+   "tm_avg_r": 0.001,
+   "hist_fired": 37.0,
+   "hist_target": 12.0,
+   "hist_stop": 16.0,
+   "hist_close": 9.0,
+   "hist_avg_r": -0.171,
+   "verdict": "Close to a coin flip: target first 33.2 % vs stop first 32.7 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:50",
+   "exit_price": 163.42,
+   "r_multiple": -1.0,
+   "pnl_usd": -48.02,
+   "dollar_volume_to_1015": 688556758.0,
+   "scan_hits": 104.0,
+   "seed": 19.0,
+   "run_at": "2026-12-15 15:30 UTC",
+   "note": "",
+   "news_before_entry": "7 items (earnings, macro); latest: Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First",
+   "or_high": 166.65,
+   "or_low": 160.19,
+   "breakout_pct": 0.12,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 166.79,
+   "rank": 3.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-14T14:47:18+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First",
+     "link": "https://www.tikr.com/blog/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-metas-muse-got-there-first?ref=yahoofinance&tlnk=yf-261214-xjgr5h22&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T14:25:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-wtrg-142500411.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T14:07:08+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "What Sent Shopify (SHOP) Stock Higher?",
+     "link": "https://www.trefis.com/stock/shop/articles/634659/what-sent-shopify-shop-stock-higher/2026-12-14?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T12:07:34+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "What Did Shopify Say Before Its Stock Took Off?",
+     "link": "https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T04:05:48+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+     "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+     "tags": [
+      "earnings",
+      "macro"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T03:46:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+     "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-14T03:02:21+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
   }
  ]
 }

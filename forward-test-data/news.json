@@ -2377,5 +2377,79 @@
    }
   ],
   "SPCX": []
+ },
+ "2026-12-14": {
+  "AMD": [],
+  "AMZN": [],
+  "SHOP": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-metas-muse-got-there-first?ref=yahoofinance&tlnk=yf-261214-xjgr5h22&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-14T14:47:18+00:00",
+    "title": "Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-wtrg-142500411.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-14T14:25:00+00:00",
+    "title": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/shop/articles/634659/what-sent-shopify-shop-stock-higher/2026-12-14?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-14T14:07:08+00:00",
+    "title": "What Sent Shopify (SHOP) Stock Higher?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-14T12:07:34+00:00",
+    "title": "What Did Shopify Say Before Its Stock Took Off?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings",
+     "macro"
+    ],
+    "time": "2026-12-14T04:05:48+00:00",
+    "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead."
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-14T03:46:02+00:00",
+    "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-14T03:02:21+00:00",
+    "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons"
+   }
+  ]
  }
 }

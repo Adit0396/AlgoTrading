@@ -407,6 +407,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    89,
    124
+  ],
+  [
+   "'2026-12-14",
+   "'AMD (Advanced Micro Devices, Inc.) stop; AMZN (Amazon.com, Inc.) stop; SHOP (Shopify Inc.) stop",
+   3,
+   0,
+   3,
+   0,
+   -139.66,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   52,
+   104
   ]
  ]
 }
