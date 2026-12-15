@@ -432,3 +432,14 @@ date,strategy,trades,pnl,detail
 2026-12-11,vwap,4,3423.11,"4 flips; +₹3,423.11"
 2026-12-11,momentum,1,-270.57,NIFTYBEES short -₹270.57 (first half hour -0.21%)
 2026-12-11,noise,1,-844.0,NIFTYBEES long -₹844.00
+2026-12-14,v2,3,-6362.0,"BSE -₹4,936.75; AVANTIFEED -₹627.75; ANGELONE -₹797.50"
+2026-12-14,learned,3,-6362.0,Current rule: BSE AVANTIFEED ANGELONE
+2026-12-14,sip,0,0.0,PIIND long not triggered; SUNPHARMA long not triggered; HEROMOTOCO short not triggered
+2026-12-14,vwap,3,693.61,3 flips; +₹693.61
+2026-12-14,momentum,1,-321.86,NIFTYBEES long -₹321.86 (first half hour +0.03%)
+2026-12-14,noise,0,0,stayed inside the noise area
+2026-12-15,v2,3,3542.03,"WELSPUNLIV -₹4,997.31; SHRIPISTON +₹4,936.40; APLAPOLLO +₹3,602.94"
+2026-12-15,sip,2,-2986.89,"AVANTIFEED short -₹1,631.85; MINDACORP long not triggered; SONACOMS short -₹1,355.04"
+2026-12-15,vwap,3,672.64,3 flips; +₹672.64
+2026-12-15,momentum,1,-253.34,NIFTYBEES long -₹253.34 (first half hour +0.22%)
+2026-12-15,noise,0,0,stayed inside the noise area

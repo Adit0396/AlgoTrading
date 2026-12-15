@@ -431,3 +431,9 @@ date,strategy,trades,pnl,detail
 2026-12-11,vwap,6,-38.85,6 flips; -$38.85
 2026-12-11,momentum,1,0.84,SPY short +$0.84 (first half hour -0.14%)
 2026-12-11,noise,1,0.98,SPY long +$0.98
+2026-12-14,v2,3,-139.8,AMD -$44.12; AMZN -$47.52; SHOP -$48.16
+2026-12-14,learned,3,-139.8,Current rule: AMD AMZN SHOP
+2026-12-14,sip,2,-27.58,BMY short -$15.27; BA short not triggered; AJG short -$12.31
+2026-12-14,vwap,4,79.17,4 flips; +$79.17
+2026-12-14,momentum,1,-23.7,SPY long -$23.70 (first half hour +0.56%)
+2026-12-14,noise,2,-27.02,SPY long -$13.23; SPY short -$13.79

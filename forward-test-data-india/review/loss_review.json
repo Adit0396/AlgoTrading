@@ -1363,5 +1363,76 @@
   "skips": [],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "ANGELONE",
+  "name": "Angel One Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -797.5,
+  "wrong": "Market falling at entry (index -0.30% since the open); Chased the breakout (3.63% above the range); Wide stop (risk 4.44% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Wait 15 minutes",
+    276.8
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes",
+  "best_pnl": 276.8
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "AVANTIFEED",
+  "name": "Avanti Feeds Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -627.75,
+  "wrong": "Market falling at entry (index -0.30% since the open); Chased the breakout (6.36% above the range); Wide stop (risk 7.66% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Exit at 12:00",
+    911.25
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": 911.25
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "BSE",
+  "name": "BSE Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:30",
+  "pnl": -4936.75,
+  "wrong": "Market falling at entry (index -0.30% since the open); Chased the breakout (1.07% above the range); Wide stop (risk 1.83% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": -1334.0
  }
 ]

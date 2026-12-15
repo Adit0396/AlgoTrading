@@ -1248,5 +1248,58 @@
   ],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "outcome": "stop",
+  "exit_time": "11:45",
+  "pnl": -44.12,
+  "wrong": "Chased the breakout (0.70% above the range); Wide stop (risk 2.54% of price); Ordinary volume (1.0x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if ordinary volume"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": -38.06
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "AMZN",
+  "name": "Amazon.com, Inc.",
+  "outcome": "stop",
+  "exit_time": "12:20",
+  "pnl": -47.52,
+  "wrong": "Ordinary volume (0.9x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if ordinary volume"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": -32.8
+ },
+ {
+  "date": "2026-12-14",
+  "symbol": "SHOP",
+  "name": "Shopify Inc.",
+  "outcome": "stop",
+  "exit_time": "11:50",
+  "pnl": -48.02,
+  "wrong": "Wide stop (risk 2.05% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if wide stop"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": -16.73
  }
 ]
