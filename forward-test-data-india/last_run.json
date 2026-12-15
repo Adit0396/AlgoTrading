@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "picks": [
-        "SWIGGY",
-        "RELIANCE",
-        "BSE"
+        "BSE",
+        "AVANTIFEED",
+        "ANGELONE"
       ],
-      "pnl_inr": 4166.48
+      "pnl_inr": -6362.0
     }
   ],
   "charts_loaded": 495,
