@@ -437,3 +437,9 @@ date,strategy,trades,pnl,detail
 2026-12-14,vwap,4,79.17,4 flips; +$79.17
 2026-12-14,momentum,1,-23.7,SPY long -$23.70 (first half hour +0.56%)
 2026-12-14,noise,2,-27.02,SPY long -$13.23; SPY short -$13.79
+2026-12-15,v2,3,97.36,WDC +$49.72; ILMN +$45.90; MNST +$1.74
+2026-12-15,learned,3,97.36,Current rule: WDC ILMN MNST
+2026-12-15,sip,3,-81.43,ABSI long -$49.94; PEG long -$8.94; RLAY long -$22.55
+2026-12-15,vwap,13,-49.54,13 flips; -$49.54
+2026-12-15,momentum,1,-26.04,SPY long -$26.04 (first half hour +0.05%)
+2026-12-15,noise,3,-15.96,SPY short -$14.42; SPY short +$13.16; SPY short -$14.70
