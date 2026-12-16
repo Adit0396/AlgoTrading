@@ -539,6 +539,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    38,
    47
+  ],
+  [
+   "'2026-12-15",
+   "'APLAPOLLO (APL Apollo Tubes Ltd.) target; SHRIPISTON (SPR Auto Technologies Ltd.) target; WELSPUNLIV (Welspun Living Ltd.) stop",
+   3,
+   2,
+   1,
+   0,
+   3542.03,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   15,
+   23
   ]
  ]
 }

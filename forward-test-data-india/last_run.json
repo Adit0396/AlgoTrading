@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "picks": [
-        "BSE",
-        "AVANTIFEED",
-        "ANGELONE"
+        "WELSPUNLIV",
+        "SHRIPISTON",
+        "APLAPOLLO"
       ],
-      "pnl_inr": -6362.0
+      "pnl_inr": 3542.03
     }
   ],
   "charts_loaded": 495,
