@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "published_min": 573,
+ "published_utc": "2026-12-16T04:02:37",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "PATANJALI",
+   "name": "Patanjali Foods Ltd.",
+   "rel_vol": 9.1,
+   "range_high": 341.5,
+   "range_low": 329.20001220703125,
+   "open": 329.5,
+   "atr": 16.63,
+   "trigger": 341.5,
+   "limit": 342.55,
+   "stop": 337.3,
+   "qty": 23,
+   "value": 7854,
+   "risk": 97,
+   "status": "order"
+  },
+  {
+   "symbol": "PFOCUS",
+   "name": "Prime Focus Ltd.",
+   "rel_vol": 8.94,
+   "range_high": 253.80999755859375,
+   "range_low": 240.89999389648438,
+   "open": 241.30999755859375,
+   "atr": 12.26,
+   "trigger": 253.85,
+   "limit": 254.65,
+   "stop": 250.75,
+   "qty": 32,
+   "value": 8123,
+   "risk": 99,
+   "status": "order"
+  },
+  {
+   "symbol": "SYNGENE",
+   "name": "Syngene International Ltd.",
+   "rel_vol": 6.18,
+   "range_high": 444.04998779296875,
+   "range_low": 430.5,
+   "open": 438.0,
+   "atr": 11.88,
+   "status": "skip: range fell (would be a short)"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-16, 09:33 IST\n1) BUY PATANJALI 23 sh, Intraday, SL: trigger 341.50, limit 342.55. Once filled: SELL SL-M trigger 337.30. Close by 3:15 PM IST.\n2) BUY PFOCUS 32 sh, Intraday, SL: trigger 253.85, limit 254.65. Once filled: SELL SL-M trigger 250.75. Close by 3:15 PM IST.\n- SYNGENE: range fell (would be a short)"
+}
