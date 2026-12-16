@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:34:45Z",
+ "generated_at": "2026-12-16T09:37:22Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 34,
-  "trades": 102,
-  "target": 39,
+  "sessions": 35,
+  "trades": 105,
+  "target": 41,
   "stop": 38,
-  "flat": 25,
-  "winners": 46,
-  "win_rate": 0.451,
-  "pnl_usd": -142.6,
-  "return_on_account": -0.0285,
-  "avg_r": -0.02,
-  "predicted_target_first_pct": 29.811,
-  "actual_target_first_pct": 38.2,
-  "predicted_stop_first_pct": 30.995,
-  "actual_stop_first_pct": 37.3
+  "flat": 26,
+  "winners": 49,
+  "win_rate": 0.467,
+  "pnl_usd": -45.24,
+  "return_on_account": -0.009,
+  "avg_r": 0.0,
+  "predicted_target_first_pct": 29.843,
+  "actual_target_first_pct": 39.0,
+  "predicted_stop_first_pct": 31.122,
+  "actual_stop_first_pct": 36.2
  },
  "daily": [
   {
@@ -212,6 +212,11 @@
    "date": "2026-12-14",
    "pnl_usd": -139.66,
    "cumulative_usd": -142.6
+  },
+  {
+   "date": "2026-12-15",
+   "pnl_usd": 97.36,
+   "cumulative_usd": -45.24
   }
  ],
  "picks": [
@@ -6916,71 +6921,331 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-14T14:47:18+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First",
      "link": "https://www.tikr.com/blog/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-metas-muse-got-there-first?ref=yahoofinance&tlnk=yf-261214-xjgr5h22&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-14T14:47:18+00:00",
+     "title": "Musk: Asking Grok Bot First \u201cWill Save You Thousands of Dollars.\u201d Meta\u2019s Muse Got There First"
     },
     {
-     "time": "2026-12-14T14:25:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus",
      "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-wtrg-142500411.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-14T14:25:00+00:00",
+     "title": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.trefis.com/stock/shop/articles/634659/what-sent-shopify-shop-stock-higher/2026-12-14?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "earnings"
+     ],
+     "time": "2026-12-14T14:07:08+00:00",
+     "title": "What Sent Shopify (SHOP) Stock Higher?"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-14T12:07:34+00:00",
+     "title": "What Did Shopify Say Before Its Stock Took Off?"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "earnings",
+      "macro"
+     ],
+     "time": "2026-12-14T04:05:48+00:00",
+     "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead."
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-14T03:46:02+00:00",
+     "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-14T03:02:21+00:00",
+     "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ILMN",
+   "name": "Illumina, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 208.07,
+   "stop": 202.97,
+   "target": 213.17,
+   "risk_per_share": 5.1,
+   "shares": 9.0,
+   "position_usd": 1872.63,
+   "max_loss_usd": 45.9,
+   "tm_target_pct": 29.5,
+   "tm_stop_pct": 29.4,
+   "tm_neither_pct": 41.0,
+   "tm_green_pct": 49.7,
+   "tm_avg_r": -0.001,
+   "hist_fired": 30.0,
+   "hist_target": 13.0,
+   "hist_stop": 4.0,
+   "hist_close": 13.0,
+   "hist_avg_r": 0.23,
+   "verdict": "Close to a coin flip: target first 29.5 % vs stop first 29.4 %.",
+   "actual_outcome": "target",
+   "exit_time": "11:25",
+   "exit_price": 213.17,
+   "r_multiple": 1.0,
+   "pnl_usd": 45.9,
+   "dollar_volume_to_1015": 71159916.0,
+   "scan_hits": 92.0,
+   "seed": 19.0,
+   "run_at": "2026-12-16 09:32 UTC",
+   "note": "",
+   "news_before_entry": "3 items (capital, earnings, regulatory); latest: How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors",
+   "or_high": 205.26,
+   "or_low": 200.69,
+   "breakout_pct": 1.37,
+   "breakout_time": "9:55 AM",
+   "breakout_price": 205.28,
+   "rank": 2.0,
+   "candidates": 19.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-15T14:10:43+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors",
+     "link": "https://finance.yahoo.com/healthcare/articles/fda-cancer-test-approval-impact-141043175.html?.tsrc=rss",
+     "tags": [
+      "regulatory"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-15T14:04:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Biochips Market Forecast to Grow from $20.85 Billion (2026) to $37.93 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Agilent & 27 Other Key Players",
+     "link": "https://finance.yahoo.com/healthcare/articles/biochips-market-forecast-grow-20-140400521.html?.tsrc=rss",
+     "tags": [
+      "earnings",
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-15T10:49:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Diatech partners with Illumina to expand international sequencing reach",
+     "link": "https://www.hospitalmanagement.net/news/diatech-illumina-international-sequencing-reach/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MNST",
+   "name": "Monster Beverage Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 43.51,
+   "stop": 42.94,
+   "target": 44.08,
+   "risk_per_share": 0.57,
+   "shares": 87.0,
+   "position_usd": 3785.37,
+   "max_loss_usd": 49.59,
+   "tm_target_pct": 20.4,
+   "tm_stop_pct": 20.2,
+   "tm_neither_pct": 59.4,
+   "tm_green_pct": 49.3,
+   "tm_avg_r": -0.005,
+   "hist_fired": 33.0,
+   "hist_target": 15.0,
+   "hist_stop": 13.0,
+   "hist_close": 5.0,
+   "hist_avg_r": 0.047,
+   "verdict": "Close to a coin flip: target first 20.4 % vs stop first 20.2 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 43.53,
+   "r_multiple": 0.04,
+   "pnl_usd": 1.74,
+   "dollar_volume_to_1015": 59099592.0,
+   "scan_hits": 92.0,
+   "seed": 19.0,
+   "run_at": "2026-12-16 09:32 UTC",
+   "note": "",
+   "news_before_entry": "3 items (capital); latest: Can PepsiCo's International Business Offset U.S. Market Challenges?",
+   "or_high": 43.15,
+   "or_low": 42.74,
+   "breakout_pct": 0.83,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 43.46,
+   "rank": 3.0,
+   "candidates": 19.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-15T15:15:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Can PepsiCo's International Business Offset U.S. Market Challenges?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-international-business-offset-u-151500680.html?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-15T12:20:59+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Celsius Is Still Down 25% in 2026. Goldman Sachs Just Put It on Its Conviction List. Time to Buy?",
+     "link": "https://www.tikr.com/blog/celsius-is-still-down-23-in-2026-goldman-sachs-just-put-it-on-its-conviction-list-time-to-buy?ref=yahoofinance&tlnk=yf-261215-6v8vgh73&.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-12-14T14:07:08+00:00",
+     "time": "2026-12-15T00:10:00+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "What Sent Shopify (SHOP) Stock Higher?",
-     "link": "https://www.trefis.com/stock/shop/articles/634659/what-sent-shopify-shop-stock-higher/2026-12-14?.tsrc=rss",
+     "title": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/?.tsrc=rss",
+     "tags": [
+      "capital"
+     ],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "WDC",
+   "name": "Western Digital Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 324.99,
+   "stop": 320.47,
+   "target": 329.51,
+   "risk_per_share": 4.52,
+   "shares": 11.0,
+   "position_usd": 3574.89,
+   "max_loss_usd": 49.72,
+   "tm_target_pct": 42.8,
+   "tm_stop_pct": 56.3,
+   "tm_neither_pct": 0.9,
+   "tm_green_pct": 43.2,
+   "tm_avg_r": -0.135,
+   "hist_fired": 36.0,
+   "hist_target": 14.0,
+   "hist_stop": 11.0,
+   "hist_close": 11.0,
+   "hist_avg_r": 0.072,
+   "verdict": "Leans toward the stop: target first 42.8 % vs stop first 56.3 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:30",
+   "exit_price": 329.51,
+   "r_multiple": 1.0,
+   "pnl_usd": 49.72,
+   "dollar_volume_to_1015": 530410721.0,
+   "scan_hits": 92.0,
+   "seed": 19.0,
+   "run_at": "2026-12-16 09:32 UTC",
+   "note": "",
+   "news_before_entry": "6 items (earnings, people); latest: Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
+   "or_high": 324.44,
+   "or_low": 316.5,
+   "breakout_pct": 0.17,
+   "breakout_time": "9:55 AM",
+   "breakout_price": 325.72,
+   "rank": 1.0,
+   "candidates": 19.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-15T15:25:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss",
      "tags": [
       "earnings"
      ],
      "important": false
     },
     {
-     "time": "2026-12-14T12:07:34+00:00",
+     "time": "2026-12-15T14:16:49+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "What Did Shopify Say Before Its Stock Took Off?",
-     "link": "https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss",
-     "tags": [],
-     "important": false
-    },
-    {
-     "time": "2026-12-14T04:05:48+00:00",
-     "source": "Yahoo Finance",
-     "kind": "headline",
-     "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
-     "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html?.tsrc=rss",
      "tags": [
-      "earnings",
-      "macro"
+      "earnings"
      ],
      "important": false
     },
     {
-     "time": "2026-12-14T03:46:02+00:00",
+     "time": "2026-12-15T12:58:14+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
-     "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
+     "title": "Is Western Digital Stock Outperforming the Dow?",
+     "link": "https://www.barchart.com/story/news/9288449/is-western-digital-stock-outperforming-the-dow?.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-12-14T03:02:21+00:00",
+     "time": "2026-12-15T12:51:18+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+     "title": "91% Upside for Western Digital? Morgan Stanley Thinks So, and Here\u2019s How",
+     "link": "https://www.tikr.com/blog/91-upside-for-western-digital-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-vfjrx5fj&.tsrc=rss",
      "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-15T12:46:49+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Western Digital Customers Want Deals \u201cAll the Way Up to Calendar Year 2031.\u201d Finally, Some Visibility",
+     "link": "https://www.tikr.com/blog/western-digital-customers-want-deals-all-the-way-up-to-calendar-year-2031-finally-some-visibility?ref=yahoofinance&tlnk=yf-261215-m5wq65rq&.tsrc=rss",
+     "tags": [
+      "people"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-15T11:58:23+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "What Changed For Western Digital Stock, And What Did Not?",
+     "link": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
      "important": false
     }
    ]

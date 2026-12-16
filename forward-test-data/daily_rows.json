@@ -419,6 +419,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    52,
    104
+  ],
+  [
+   "'2026-12-15",
+   "'ILMN (Illumina, Inc.) target; MNST (Monster Beverage Corporation) closed 3:55; WDC (Western Digital Corporation) target",
+   3,
+   2,
+   0,
+   1,
+   97.36,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   19,
+   92
   ]
  ]
 }
