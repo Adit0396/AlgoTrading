@@ -20,3 +20,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-15,AVANTIFEED,Avanti Feeds Ltd.,64.52,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-15,MINDACORP,Minda Corporation Ltd.,15.4,order,09:33,812.7,815.15,806.8,16,,,,,not triggered,,,,,not triggered,0.0
 2026-12-15,SONACOMS,Sona BLW Precision Forgings Ltd.,6.04,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-16,PATANJALI,Patanjali Foods Ltd.,9.1,order,09:33,341.5,342.55,337.3,23,,,,,not triggered,,,,,not triggered,0.0
+2026-12-16,PFOCUS,Prime Focus Ltd.,8.94,order,09:33,253.85,254.65,250.75,32,253.98,09:36,250.62,09:46,stop,0.05,-107.27,8.57,-115.84,stop,-115.84
+2026-12-16,SYNGENE,Syngene International Ltd.,6.18,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
