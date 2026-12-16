@@ -17,3 +17,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-14,HEROMOTOCO,Hero MotoCorp Ltd.,7.57,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-14,PIIND,PI Industries Ltd.,14.69,order,09:33,1377.0,1381.2,1362.6,6,,,,,not triggered,,,,,not triggered,0.0
 2026-12-14,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,12.16,order,09:33,1994.9,2000.9,1986.1,8,,,,,not triggered,,,,,not triggered,0.0
+2026-12-15,AVANTIFEED,Avanti Feeds Ltd.,64.52,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-15,MINDACORP,Minda Corporation Ltd.,15.4,order,09:33,812.7,815.15,806.8,16,,,,,not triggered,,,,,not triggered,0.0
+2026-12-15,SONACOMS,Sona BLW Precision Forgings Ltd.,6.04,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
