@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:37:22Z",
+ "generated_at": "2026-12-17T01:55:52Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 35,
-  "trades": 105,
+  "sessions": 36,
+  "trades": 108,
   "target": 41,
-  "stop": 38,
+  "stop": 41,
   "flat": 26,
   "winners": 49,
-  "win_rate": 0.467,
-  "pnl_usd": -45.24,
-  "return_on_account": -0.009,
-  "avg_r": 0.0,
-  "predicted_target_first_pct": 29.843,
-  "actual_target_first_pct": 39.0,
-  "predicted_stop_first_pct": 31.122,
-  "actual_stop_first_pct": 36.2
+  "win_rate": 0.454,
+  "pnl_usd": -189.39,
+  "return_on_account": -0.0379,
+  "avg_r": -0.028,
+  "predicted_target_first_pct": 30.134,
+  "actual_target_first_pct": 38.0,
+  "predicted_stop_first_pct": 31.667,
+  "actual_stop_first_pct": 38.0
  },
  "daily": [
   {
@@ -217,6 +217,11 @@
    "date": "2026-12-15",
    "pnl_usd": 97.36,
    "cumulative_usd": -45.24
+  },
+  {
+   "date": "2026-12-16",
+   "pnl_usd": -144.15,
+   "cumulative_usd": -189.39
   }
  ],
  "picks": [
@@ -7034,36 +7039,36 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-15T14:10:43+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors",
      "link": "https://finance.yahoo.com/healthcare/articles/fda-cancer-test-approval-impact-141043175.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "regulatory"
      ],
-     "important": false
+     "time": "2026-12-15T14:10:43+00:00",
+     "title": "How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors"
     },
     {
-     "time": "2026-12-15T14:04:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Biochips Market Forecast to Grow from $20.85 Billion (2026) to $37.93 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Agilent & 27 Other Key Players",
      "link": "https://finance.yahoo.com/healthcare/articles/biochips-market-forecast-grow-20-140400521.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings",
       "capital"
      ],
-     "important": false
+     "time": "2026-12-15T14:04:00+00:00",
+     "title": "Biochips Market Forecast to Grow from $20.85 Billion (2026) to $37.93 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Agilent & 27 Other Key Players"
     },
     {
-     "time": "2026-12-15T10:49:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Diatech partners with Illumina to expand international sequencing reach",
      "link": "https://www.hospitalmanagement.net/news/diatech-illumina-international-sequencing-reach/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-15T10:49:00+00:00",
+     "title": "Diatech partners with Illumina to expand international sequencing reach"
     }
    ]
   },
@@ -7111,35 +7116,35 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-15T15:15:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Can PepsiCo's International Business Offset U.S. Market Challenges?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/pepsicos-international-business-offset-u-151500680.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
-     "important": false
+     "time": "2026-12-15T15:15:00+00:00",
+     "title": "Can PepsiCo's International Business Offset U.S. Market Challenges?"
     },
     {
-     "time": "2026-12-15T12:20:59+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Celsius Is Still Down 25% in 2026. Goldman Sachs Just Put It on Its Conviction List. Time to Buy?",
      "link": "https://www.tikr.com/blog/celsius-is-still-down-23-in-2026-goldman-sachs-just-put-it-on-its-conviction-list-time-to-buy?ref=yahoofinance&tlnk=yf-261215-6v8vgh73&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-15T12:20:59+00:00",
+     "title": "Celsius Is Still Down 25% in 2026. Goldman Sachs Just Put It on Its Conviction List. Time to Buy?"
     },
     {
-     "time": "2026-12-15T00:10:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?",
      "link": "https://www.fool.com/coverage/better-buy/2026/12/14/coca-cola-vs-mcdonald-s-which-is-the-better-dividend-stock-to-own-in-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "capital"
      ],
-     "important": false
+     "time": "2026-12-15T00:10:00+00:00",
+     "title": "Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?"
     }
    ]
   },
@@ -7187,68 +7192,278 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-15T15:25:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-15T15:25:00+00:00",
+     "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
     },
     {
-     "time": "2026-12-15T14:16:49+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
      "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "earnings"
+     ],
+     "time": "2026-12-15T14:16:49+00:00",
+     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.barchart.com/story/news/9288449/is-western-digital-stock-outperforming-the-dow?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-15T12:58:14+00:00",
+     "title": "Is Western Digital Stock Outperforming the Dow?"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.tikr.com/blog/91-upside-for-western-digital-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-vfjrx5fj&.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-15T12:51:18+00:00",
+     "title": "91% Upside for Western Digital? Morgan Stanley Thinks So, and Here\u2019s How"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.tikr.com/blog/western-digital-customers-want-deals-all-the-way-up-to-calendar-year-2031-finally-some-visibility?ref=yahoofinance&tlnk=yf-261215-m5wq65rq&.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "people"
+     ],
+     "time": "2026-12-15T12:46:49+00:00",
+     "title": "Western Digital Customers Want Deals \u201cAll the Way Up to Calendar Year 2031.\u201d Finally, Some Visibility"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "earnings"
+     ],
+     "time": "2026-12-15T11:58:23+00:00",
+     "title": "What Changed For Western Digital Stock, And What Did Not?"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "BE",
+   "name": "Bloom Energy Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 190.42,
+   "stop": 186.17,
+   "target": 194.67,
+   "risk_per_share": 4.25,
+   "shares": 11.0,
+   "position_usd": 2094.62,
+   "max_loss_usd": 46.75,
+   "tm_target_pct": 39.8,
+   "tm_stop_pct": 54.5,
+   "tm_neither_pct": 5.7,
+   "tm_green_pct": 42.4,
+   "tm_avg_r": -0.15,
+   "hist_fired": 33.0,
+   "hist_target": 12.0,
+   "hist_stop": 13.0,
+   "hist_close": 8.0,
+   "hist_avg_r": -0.066,
+   "verdict": "Leans toward the stop: target first 39.8 % vs stop first 54.5 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:10",
+   "exit_price": 186.17,
+   "r_multiple": -1.0,
+   "pnl_usd": -46.75,
+   "dollar_volume_to_1015": 686489662.0,
+   "scan_hits": 112.0,
+   "seed": 19.0,
+   "run_at": "2026-12-17 01:49 UTC",
+   "note": "",
+   "news_before_entry": "3 items (earnings, people); latest: Bloom Energy Has 1.2 GW Riding on Oracle\u2019s \u201cFully Funded\u201d AI Build-Out",
+   "or_high": 189.63,
+   "or_low": 182.71,
+   "breakout_pct": 0.42,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 190.35,
+   "rank": 3.0,
+   "candidates": 84.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-16T13:42:24+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Bloom Energy Has 1.2 GW Riding on Oracle\u2019s \u201cFully Funded\u201d AI Build-Out",
+     "link": "https://www.tikr.com/blog/bloom-energy-has-1-2-gw-riding-on-oracles-fully-funded-ai-build-out?ref=yahoofinance&tlnk=yf-261216-vfwg27gj&.tsrc=rss",
      "tags": [
       "earnings"
      ],
      "important": false
     },
     {
-     "time": "2026-12-15T12:58:14+00:00",
+     "time": "2026-12-16T12:14:08+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Is Western Digital Stock Outperforming the Dow?",
-     "link": "https://www.barchart.com/story/news/9288449/is-western-digital-stock-outperforming-the-dow?.tsrc=rss",
+     "title": "Are Bloom Energy Stock's Early Signs Still There?",
+     "link": "https://www.trefis.com/stock/be/articles/635261/are-bloom-energy-stock-s-early-signs-still-there/2026-12-16?.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-12-15T12:51:18+00:00",
+     "time": "2026-12-16T11:42:50+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "91% Upside for Western Digital? Morgan Stanley Thinks So, and Here\u2019s How",
-     "link": "https://www.tikr.com/blog/91-upside-for-western-digital-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-vfjrx5fj&.tsrc=rss",
-     "tags": [],
-     "important": false
-    },
-    {
-     "time": "2026-12-15T12:46:49+00:00",
-     "source": "Yahoo Finance",
-     "kind": "headline",
-     "title": "Western Digital Customers Want Deals \u201cAll the Way Up to Calendar Year 2031.\u201d Finally, Some Visibility",
-     "link": "https://www.tikr.com/blog/western-digital-customers-want-deals-all-the-way-up-to-calendar-year-2031-finally-some-visibility?ref=yahoofinance&tlnk=yf-261215-m5wq65rq&.tsrc=rss",
+     "title": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock",
+     "link": "https://www.tikr.com/blog/ge-vernova-is-41-below-its-july-high-its-chairman-just-bought-1-million-of-stock?ref=yahoofinance&tlnk=yf-261216-2qgx7mgj&.tsrc=rss",
      "tags": [
       "people"
      ],
      "important": false
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "CRWV",
+   "name": "CoreWeave, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 45.25,
+   "stop": 44.39,
+   "target": 46.11,
+   "risk_per_share": 0.86,
+   "shares": 58.0,
+   "position_usd": 2624.5,
+   "max_loss_usd": 49.88,
+   "tm_target_pct": 48.9,
+   "tm_stop_pct": 50.0,
+   "tm_neither_pct": 1.1,
+   "tm_green_pct": 49.5,
+   "tm_avg_r": -0.011,
+   "hist_fired": 30.0,
+   "hist_target": 8.0,
+   "hist_stop": 13.0,
+   "hist_close": 9.0,
+   "hist_avg_r": -0.177,
+   "verdict": "Close to a coin flip: target first 48.9 % vs stop first 50.0 %.",
+   "actual_outcome": "stop",
+   "exit_time": "10:30",
+   "exit_price": 44.39,
+   "r_multiple": -1.0,
+   "pnl_usd": -49.88,
+   "dollar_volume_to_1015": 821380042.0,
+   "scan_hits": 112.0,
+   "seed": 19.0,
+   "run_at": "2026-12-17 01:49 UTC",
+   "note": "",
+   "news_before_entry": "5 items; latest: Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading",
+   "or_high": 45.24,
+   "or_low": 43.55,
+   "breakout_pct": 0.02,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 45.25,
+   "rank": 2.0,
+   "candidates": 84.0,
+   "rule": "v3",
+   "news": [
     {
-     "time": "2026-12-15T11:58:23+00:00",
+     "time": "2026-12-16T14:37:09+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "What Changed For Western Digital Stock, And What Did Not?",
-     "link": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15?.tsrc=rss",
-     "tags": [
-      "earnings"
-     ],
+     "title": "Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading",
+     "link": "https://www.tikr.com/blog/nebius-pushed-its-7-9-billion-arr-target-to-perhaps-in-february-or-march-per-ankur-crawford-neocloud-delays-keep-spreading?ref=yahoofinance&tlnk=yf-261216-cq96xfvc&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-16T14:14:53+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+     "link": "https://www.trefis.com/stock/nvda/articles/635088/nvidia-stock-gave-back-its-31-huang-jump-it-now-waits-64-days-to-get-paid/2026-12-16?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-16T12:24:11+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "CoreWeave\u2019s Debt Is Sinking the Stock, But Its Backlog Could Still Save It",
+     "link": "https://www.barchart.com/story/news/9307719/coreweaves-debt-is-sinking-the-stock-but-its-backlog-could-still-save-it?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-16T09:46:36+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+     "link": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-16T03:57:01+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+     "link": "https://www.fool.com/investing/2026/12/15/coreweave-is-about-to-be-dropped-from-the-nasdaq-100-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
+     "tags": [],
      "important": false
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "SNDK",
+   "name": "Sandisk Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 90.86,
+   "stop": 88.22,
+   "target": 93.5,
+   "risk_per_share": 2.64,
+   "shares": 18.0,
+   "position_usd": 1635.48,
+   "max_loss_usd": 47.52,
+   "tm_target_pct": 31.4,
+   "tm_stop_pct": 46.1,
+   "tm_neither_pct": 22.5,
+   "tm_green_pct": 41.9,
+   "tm_avg_r": -0.158,
+   "hist_fired": 24.0,
+   "hist_target": 11.0,
+   "hist_stop": 8.0,
+   "hist_close": 5.0,
+   "hist_avg_r": 0.157,
+   "verdict": "Leans toward the stop: target first 31.4 % vs stop first 46.1 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:00",
+   "exit_price": 88.22,
+   "r_multiple": -1.0,
+   "pnl_usd": -47.52,
+   "dollar_volume_to_1015": 3269877203.0,
+   "scan_hits": 112.0,
+   "seed": 19.0,
+   "run_at": "2026-12-17 01:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-16 17:45 UTC, after this entry",
+   "or_high": 89.55,
+   "or_low": 86.9,
+   "breakout_pct": 1.46,
+   "breakout_time": "10:05 AM",
+   "breakout_price": 90.18,
+   "rank": 1.0,
+   "candidates": 84.0,
+   "rule": "v3",
+   "news": []
   }
  ]
 }

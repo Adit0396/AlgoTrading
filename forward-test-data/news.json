@@ -2584,5 +2584,88 @@
     "title": "What Changed For Western Digital Stock, And What Did Not?"
    }
   ]
+ },
+ "2026-12-16": {
+  "BE": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/bloom-energy-has-1-2-gw-riding-on-oracles-fully-funded-ai-build-out?ref=yahoofinance&tlnk=yf-261216-vfwg27gj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-16T13:42:24+00:00",
+    "title": "Bloom Energy Has 1.2 GW Riding on Oracle\u2019s \u201cFully Funded\u201d AI Build-Out"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/be/articles/635261/are-bloom-energy-stock-s-early-signs-still-there/2026-12-16?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T12:14:08+00:00",
+    "title": "Are Bloom Energy Stock's Early Signs Still There?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/ge-vernova-is-41-below-its-july-high-its-chairman-just-bought-1-million-of-stock?ref=yahoofinance&tlnk=yf-261216-2qgx7mgj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "people"
+    ],
+    "time": "2026-12-16T11:42:50+00:00",
+    "title": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock"
+   }
+  ],
+  "CRWV": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/nebius-pushed-its-7-9-billion-arr-target-to-perhaps-in-february-or-march-per-ankur-crawford-neocloud-delays-keep-spreading?ref=yahoofinance&tlnk=yf-261216-cq96xfvc&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T14:37:09+00:00",
+    "title": "Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/nvda/articles/635088/nvidia-stock-gave-back-its-31-huang-jump-it-now-waits-64-days-to-get-paid/2026-12-16?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T14:14:53+00:00",
+    "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.barchart.com/story/news/9307719/coreweaves-debt-is-sinking-the-stock-but-its-backlog-could-still-save-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T12:24:11+00:00",
+    "title": "CoreWeave\u2019s Debt Is Sinking the Stock, But Its Backlog Could Still Save It"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T09:46:36+00:00",
+    "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/15/coreweave-is-about-to-be-dropped-from-the-nasdaq-100-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-16T03:57:01+00:00",
+    "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock."
+   }
+  ],
+  "SNDK": []
  }
 }

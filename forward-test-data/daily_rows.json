@@ -431,6 +431,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    19,
    92
+  ],
+  [
+   "'2026-12-16",
+   "'BE (Bloom Energy Corporation) stop; CRWV (CoreWeave, Inc.) stop; SNDK (Sandisk Corporation) stop",
+   3,
+   0,
+   3,
+   0,
+   -144.15,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   84,
+   112
   ]
  ]
 }
