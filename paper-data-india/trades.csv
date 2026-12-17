@@ -23,3 +23,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-16,PATANJALI,Patanjali Foods Ltd.,9.1,order,09:33,341.5,342.55,337.3,23,,,,,not triggered,,,,,not triggered,0.0
 2026-12-16,PFOCUS,Prime Focus Ltd.,8.94,order,09:33,253.85,254.65,250.75,32,253.98,09:36,250.62,09:46,stop,0.05,-107.27,8.57,-115.84,stop,-115.84
 2026-12-16,SYNGENE,Syngene International Ltd.,6.18,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-17,CGPOWER,CG Power and Industrial Solutions Ltd.,5.68,order,09:33,821.95,824.45,817.4,20,822.96,09:33,816.99,10:27,stop,0.123,-119.4,17.42,-136.82,stop,-124.8
+2026-12-17,HONASA,Honasa Consumer Ltd.,54.2,order,09:33,571.0,572.75,566.65,22,,,,,not triggered,,,,,not triggered,0.0
+2026-12-17,PATANJALI,Patanjali Foods Ltd.,6.29,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
