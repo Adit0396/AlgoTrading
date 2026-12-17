@@ -563,6 +563,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    23,
    47
+  ],
+  [
+   "'2026-12-17",
+   "'ABB (ABB India Ltd.) stop; CGPOWER (CG Power and Industrial Solutions Ltd.) stop; SIEMENS (Siemens Ltd.) stop",
+   3,
+   0,
+   3,
+   0,
+   -14794.42,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   12,
+   33
   ]
  ]
 }
