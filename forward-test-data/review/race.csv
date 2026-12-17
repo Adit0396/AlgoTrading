@@ -443,3 +443,9 @@ date,strategy,trades,pnl,detail
 2026-12-15,vwap,13,-49.54,13 flips; -$49.54
 2026-12-15,momentum,1,-26.04,SPY long -$26.04 (first half hour +0.05%)
 2026-12-15,noise,3,-15.96,SPY short -$14.42; SPY short +$13.16; SPY short -$14.70
+2026-12-16,v2,3,-144.26,SNDK -$47.52; CRWV -$49.88; BE -$46.86
+2026-12-16,learned,3,-144.26,Current rule: SNDK CRWV BE
+2026-12-16,sip,2,-38.42,XENE long -$11.56; CRTO short not triggered; NHP long -$26.86
+2026-12-16,vwap,9,4.83,9 flips; +$4.83
+2026-12-16,momentum,1,-14.14,SPY long -$14.14 (first half hour +0.10%)
+2026-12-16,noise,1,1.33,SPY long +$1.33

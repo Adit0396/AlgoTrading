@@ -444,3 +444,9 @@ date,strategy,trades,pnl,detail
 2026-12-15,vwap,3,672.64,3 flips; +₹672.64
 2026-12-15,momentum,1,-253.34,NIFTYBEES long -₹253.34 (first half hour +0.22%)
 2026-12-15,noise,0,0.0,stayed inside the noise area
+2026-12-16,v2,3,-6782.85,"DATAPATTNS +₹1,320.00; TATASTEEL -₹3,133.44; GLENMARK -₹4,969.41"
+2026-12-16,learned,3,-6782.85,Current rule: DATAPATTNS TATASTEEL GLENMARK
+2026-12-16,sip,2,-3794.08,"PATANJALI long not triggered; PFOCUS long -₹2,414.98; SYNGENE short -₹1,379.10"
+2026-12-16,vwap,9,-1036.25,"9 flips; -₹1,036.25"
+2026-12-16,momentum,1,-170.46,NIFTYBEES short -₹170.46 (first half hour -0.65%)
+2026-12-16,noise,2,-1088.25,"NIFTYBEES short -₹1,394.83; NIFTYBEES short +₹306.58"

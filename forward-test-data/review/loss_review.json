@@ -1301,5 +1301,83 @@
   ],
   "best": "Stop at range low",
   "best_pnl": -16.73
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "BE",
+  "name": "Bloom Energy Corporation",
+  "outcome": "stop",
+  "exit_time": "11:10",
+  "pnl": -46.75,
+  "wrong": "Market falling at entry (index -0.05% since the open); Wide stop (risk 2.23% of price); Big gap up (gapped up 5.4%); Fresh breakout (broke out at 10:10); Ordinary volume (0.9x usual volume)",
+  "after": "",
+  "fixes": [
+   [
+    "Stop at range low",
+    7.74
+   ]
+  ],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if wide stop",
+   "skip if big gap up",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": 7.74
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "CRWV",
+  "name": "CoreWeave, Inc.",
+  "outcome": "stop",
+  "exit_time": "10:30",
+  "pnl": -49.88,
+  "wrong": "Market falling at entry (index -0.05% since the open); Wide stop (risk 1.89% of price); Big gap up (gapped up 5.9%); Fresh breakout (broke out at 10:15); Already fading (0.6R below its high)",
+  "after": "stopped within 15 minutes",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if wide stop",
+   "skip if big gap up",
+   "skip if fresh breakout",
+   "skip if already fading"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "SNDK",
+  "name": "Sandisk Corporation",
+  "outcome": "stop",
+  "exit_time": "11:00",
+  "pnl": -47.52,
+  "wrong": "Market falling at entry (index -0.05% since the open); Chased the breakout (1.46% above the range); Wide stop (risk 2.89% of price); Big gap up (gapped up 5.7%)",
+  "after": "",
+  "fixes": [
+   [
+    "Stop at range low",
+    15.96
+   ]
+  ],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": 15.96
  }
 ]

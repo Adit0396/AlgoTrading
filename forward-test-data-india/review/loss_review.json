@@ -1456,5 +1456,41 @@
   ],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "GLENMARK",
+  "name": "Glenmark Pharmaceuticals Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:40",
+  "pnl": -4969.41,
+  "wrong": "Market falling at entry (index -0.15% since the open)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": -100.8
+ },
+ {
+  "date": "2026-12-16",
+  "symbol": "TATASTEEL",
+  "name": "Tata Steel Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -3133.44,
+  "wrong": "Market falling at entry (index -0.15% since the open); Chased the breakout (0.69% above the range); Fresh breakout (broke out at 09:55)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if fresh breakout"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -740.64
  }
 ]
