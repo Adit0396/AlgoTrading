@@ -1492,5 +1492,73 @@
   ],
   "best": "Buy the pullback",
   "best_pnl": -740.64
+ },
+ {
+  "date": "2026-12-17",
+  "symbol": "ABB",
+  "name": "ABB India Ltd.",
+  "outcome": "stop",
+  "exit_time": "10:55",
+  "pnl": -4864.0,
+  "wrong": "Market falling at entry (index -0.48% since the open); Chased the breakout (1.44% above the range); Wide stop (risk 1.97% of price)",
+  "after": "was up 0.6R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2432.0
+   ],
+   [
+    "Buy the pullback",
+    2795.0
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": 2795.0
+ },
+ {
+  "date": "2026-12-17",
+  "symbol": "CGPOWER",
+  "name": "CG Power and Industrial Solutions Ltd.",
+  "outcome": "stop",
+  "exit_time": "12:30",
+  "pnl": -4994.91,
+  "wrong": "Market falling at entry (index -0.48% since the open); Big gap up (gapped up 2.2%); Already fading (0.7R below its high)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if big gap up",
+   "skip if already fading"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-17",
+  "symbol": "SIEMENS",
+  "name": "Siemens Ltd.",
+  "outcome": "stop",
+  "exit_time": "10:25",
+  "pnl": -4935.51,
+  "wrong": "Market falling at entry (index -0.48% since the open); Chased the breakout (2.68% above the range); Wide stop (risk 3.95% of price)",
+  "after": "stopped within 25 minutes",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": -4908.43
  }
 ]

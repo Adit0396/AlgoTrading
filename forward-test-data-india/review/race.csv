@@ -450,3 +450,9 @@ date,strategy,trades,pnl,detail
 2026-12-16,vwap,9,-1036.25,"9 flips; -₹1,036.25"
 2026-12-16,momentum,1,-170.46,NIFTYBEES short -₹170.46 (first half hour -0.65%)
 2026-12-16,noise,2,-1088.25,"NIFTYBEES short -₹1,394.83; NIFTYBEES short +₹306.58"
+2026-12-17,v2,3,-14794.42,"SIEMENS -₹4,935.51; CGPOWER -₹4,994.91; ABB -₹4,864.00"
+2026-12-17,learned,3,-14794.42,Current rule: SIEMENS CGPOWER ABB
+2026-12-17,sip,2,-3844.25,"HONASA long not triggered; PATANJALI short -₹2,743.99; CGPOWER long -₹1,100.26"
+2026-12-17,vwap,7,-2090.69,"7 flips; -₹2,090.69"
+2026-12-17,momentum,1,204.95,NIFTYBEES short +₹204.95 (first half hour -0.67%)
+2026-12-17,noise,0,0,stayed inside the noise area
