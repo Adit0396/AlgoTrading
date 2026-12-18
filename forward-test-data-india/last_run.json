@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "picks": [
-        "SIEMENS",
-        "CGPOWER",
-        "ABB"
+        "BBOX",
+        "INFY",
+        "SUNPHARMA"
       ],
-      "pnl_inr": -14794.42
+      "pnl_inr": 1284.38
     }
   ],
   "charts_loaded": 495,

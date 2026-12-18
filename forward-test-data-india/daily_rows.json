@@ -575,6 +575,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    12,
    33
+  ],
+  [
+   "'2026-12-18",
+   "'BBOX (Black Box Ltd.) closed 3:15; INFY (Infosys Ltd.) closed 3:15; SUNPHARMA (Sun Pharmaceutical Industries Ltd.) target",
+   3,
+   1,
+   0,
+   2,
+   1284.38,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   32,
+   46
   ]
  ]
 }
