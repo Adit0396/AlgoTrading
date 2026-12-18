@@ -443,6 +443,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    84,
    112
+  ],
+  [
+   "'2026-12-17",
+   "'AMD (Advanced Micro Devices, Inc.) target; MRNA (Moderna, Inc.) target; MU (Micron Technology, Inc.) target",
+   3,
+   3,
+   0,
+   0,
+   127.0,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   124,
+   148
   ]
  ]
 }

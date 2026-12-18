@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:55:52Z",
+ "generated_at": "2026-12-18T00:53:42Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 36,
-  "trades": 108,
-  "target": 41,
+  "sessions": 37,
+  "trades": 111,
+  "target": 44,
   "stop": 41,
   "flat": 26,
-  "winners": 49,
-  "win_rate": 0.454,
-  "pnl_usd": -189.39,
-  "return_on_account": -0.0379,
-  "avg_r": -0.028,
-  "predicted_target_first_pct": 30.134,
-  "actual_target_first_pct": 38.0,
-  "predicted_stop_first_pct": 31.667,
-  "actual_stop_first_pct": 38.0
+  "winners": 52,
+  "win_rate": 0.468,
+  "pnl_usd": -62.39,
+  "return_on_account": -0.0125,
+  "avg_r": 0.0,
+  "predicted_target_first_pct": 30.332,
+  "actual_target_first_pct": 39.6,
+  "predicted_stop_first_pct": 31.926,
+  "actual_stop_first_pct": 36.9
  },
  "daily": [
   {
@@ -222,6 +222,11 @@
    "date": "2026-12-16",
    "pnl_usd": -144.15,
    "cumulative_usd": -189.39
+  },
+  {
+   "date": "2026-12-17",
+   "pnl_usd": 127.0,
+   "cumulative_usd": -62.39
   }
  ],
  "picks": [
@@ -7299,35 +7304,35 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-16T13:42:24+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bloom Energy Has 1.2 GW Riding on Oracle\u2019s \u201cFully Funded\u201d AI Build-Out",
      "link": "https://www.tikr.com/blog/bloom-energy-has-1-2-gw-riding-on-oracles-fully-funded-ai-build-out?ref=yahoofinance&tlnk=yf-261216-vfwg27gj&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-16T13:42:24+00:00",
+     "title": "Bloom Energy Has 1.2 GW Riding on Oracle\u2019s \u201cFully Funded\u201d AI Build-Out"
     },
     {
-     "time": "2026-12-16T12:14:08+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Are Bloom Energy Stock's Early Signs Still There?",
      "link": "https://www.trefis.com/stock/be/articles/635261/are-bloom-energy-stock-s-early-signs-still-there/2026-12-16?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T12:14:08+00:00",
+     "title": "Are Bloom Energy Stock's Early Signs Still There?"
     },
     {
-     "time": "2026-12-16T11:42:50+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock",
      "link": "https://www.tikr.com/blog/ge-vernova-is-41-below-its-july-high-its-chairman-just-bought-1-million-of-stock?ref=yahoofinance&tlnk=yf-261216-2qgx7mgj&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "people"
      ],
-     "important": false
+     "time": "2026-12-16T11:42:50+00:00",
+     "title": "GE Vernova Is 41% Below Its July High. Its Chairman Just Bought $1 Million of Stock"
     }
    ]
   },
@@ -7375,49 +7380,49 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-16T14:37:09+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading",
      "link": "https://www.tikr.com/blog/nebius-pushed-its-7-9-billion-arr-target-to-perhaps-in-february-or-march-per-ankur-crawford-neocloud-delays-keep-spreading?ref=yahoofinance&tlnk=yf-261216-cq96xfvc&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T14:37:09+00:00",
+     "title": "Nebius Pushed Its $7-9 Billion ARR Target to \u201cPerhaps in February or March,\u201d per Ankur Crawford. Neocloud Delays Keep Spreading"
     },
     {
-     "time": "2026-12-16T14:14:53+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
      "link": "https://www.trefis.com/stock/nvda/articles/635088/nvidia-stock-gave-back-its-31-huang-jump-it-now-waits-64-days-to-get-paid/2026-12-16?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T14:14:53+00:00",
+     "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid"
     },
     {
-     "time": "2026-12-16T12:24:11+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "CoreWeave\u2019s Debt Is Sinking the Stock, But Its Backlog Could Still Save It",
      "link": "https://www.barchart.com/story/news/9307719/coreweaves-debt-is-sinking-the-stock-but-its-backlog-could-still-save-it?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T12:24:11+00:00",
+     "title": "CoreWeave\u2019s Debt Is Sinking the Stock, But Its Backlog Could Still Save It"
     },
     {
-     "time": "2026-12-16T09:46:36+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
      "link": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T09:46:36+00:00",
+     "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?"
     },
     {
-     "time": "2026-12-16T03:57:01+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
      "link": "https://www.fool.com/investing/2026/12/15/coreweave-is-about-to-be-dropped-from-the-nasdaq-100-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-16T03:57:01+00:00",
+     "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock."
     }
    ]
   },
@@ -7462,6 +7467,138 @@
    "breakout_price": 90.18,
    "rank": 1.0,
    "candidates": 84.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 488.61,
+   "stop": 478.37,
+   "target": 498.85,
+   "risk_per_share": 10.24,
+   "shares": 4.0,
+   "position_usd": 1954.44,
+   "max_loss_usd": 40.96,
+   "tm_target_pct": 39.3,
+   "tm_stop_pct": 45.9,
+   "tm_neither_pct": 14.8,
+   "tm_green_pct": 46.7,
+   "tm_avg_r": -0.066,
+   "hist_fired": 35.0,
+   "hist_target": 10.0,
+   "hist_stop": 14.0,
+   "hist_close": 11.0,
+   "hist_avg_r": -0.063,
+   "verdict": "Close to a coin flip: target first 39.3 % vs stop first 45.9 %.",
+   "actual_outcome": "target",
+   "exit_time": "13:05",
+   "exit_price": 498.85,
+   "r_multiple": 1.0,
+   "pnl_usd": 40.96,
+   "dollar_volume_to_1015": 3585968518.0,
+   "scan_hits": 148.0,
+   "seed": 19.0,
+   "run_at": "2026-12-18 00:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-17 17:47 UTC, after this entry",
+   "or_high": 484.79,
+   "or_low": 471.96,
+   "breakout_pct": 0.79,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 485.43,
+   "rank": 2.0,
+   "candidates": 124.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 263.29,
+   "stop": 251.8,
+   "target": 274.78,
+   "risk_per_share": 11.49,
+   "shares": 4.0,
+   "position_usd": 1053.16,
+   "max_loss_usd": 45.96,
+   "tm_target_pct": 28.3,
+   "tm_stop_pct": 21.5,
+   "tm_neither_pct": 50.2,
+   "tm_green_pct": 55.1,
+   "tm_avg_r": 0.086,
+   "hist_fired": 32.0,
+   "hist_target": 9.0,
+   "hist_stop": 12.0,
+   "hist_close": 11.0,
+   "hist_avg_r": -0.131,
+   "verdict": "Leans toward the target: target first 28.3 % vs stop first 21.5 %.",
+   "actual_outcome": "target",
+   "exit_time": "10:30",
+   "exit_price": 274.78,
+   "r_multiple": 1.0,
+   "pnl_usd": 45.96,
+   "dollar_volume_to_1015": 3486823846.0,
+   "scan_hits": 148.0,
+   "seed": 19.0,
+   "run_at": "2026-12-18 00:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-17 17:13 UTC, after this entry",
+   "or_high": 262.03,
+   "or_low": 241.57,
+   "breakout_pct": 0.48,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 263.15,
+   "rank": 3.0,
+   "candidates": 124.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "MU",
+   "name": "Micron Technology, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 830.39,
+   "stop": 820.37,
+   "target": 840.41,
+   "risk_per_share": 10.02,
+   "shares": 4.0,
+   "position_usd": 3321.56,
+   "max_loss_usd": 40.08,
+   "tm_target_pct": 44.2,
+   "tm_stop_pct": 55.6,
+   "tm_neither_pct": 0.3,
+   "tm_green_pct": 44.3,
+   "tm_avg_r": -0.114,
+   "hist_fired": 32.0,
+   "hist_target": 10.0,
+   "hist_stop": 13.0,
+   "hist_close": 9.0,
+   "hist_avg_r": -0.048,
+   "verdict": "Leans toward the stop: target first 44.2 % vs stop first 55.6 %.",
+   "actual_outcome": "target",
+   "exit_time": "11:55",
+   "exit_price": 840.41,
+   "r_multiple": 1.0,
+   "pnl_usd": 40.08,
+   "dollar_volume_to_1015": 9841334754.0,
+   "scan_hits": 148.0,
+   "seed": 19.0,
+   "run_at": "2026-12-18 00:49 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-17 22:06 UTC, after this entry",
+   "or_high": 829.08,
+   "or_low": 811.67,
+   "breakout_pct": 0.16,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 830.39,
+   "rank": 1.0,
+   "candidates": 124.0,
    "rule": "v3",
    "news": []
   }
