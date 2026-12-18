@@ -26,3 +26,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-17,CGPOWER,CG Power and Industrial Solutions Ltd.,5.68,order,09:33,821.95,824.45,817.4,20,822.96,09:33,816.99,10:27,stop,0.123,-119.4,17.42,-136.82,stop,-124.8
 2026-12-17,HONASA,Honasa Consumer Ltd.,54.2,order,09:33,571.0,572.75,566.65,22,,,,,not triggered,,,,,not triggered,0.0
 2026-12-17,PATANJALI,Patanjali Foods Ltd.,6.29,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-18,BLS,BLS International Services Ltd.,12.91,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-18,BSE,BSE Ltd.,6.78,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-18,PREMIERENE,Premier Energies Ltd.,11.27,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
