@@ -455,6 +455,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    124,
    148
+  ],
+  [
+   "'2026-12-18",
+   "'AMZN (Amazon.com, Inc.) target; MSFT (Microsoft Corporation) target; TSLA (Tesla, Inc.) closed 3:55",
+   3,
+   2,
+   0,
+   1,
+   91.21,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   108,
+   142
   ]
  ]
 }
