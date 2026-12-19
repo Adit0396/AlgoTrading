@@ -1560,5 +1560,45 @@
   ],
   "best": "Stop at range low",
   "best_pnl": -4908.43
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "BBOX",
+  "name": "Black Box Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -2372.5,
+  "wrong": "Market falling at entry (index -0.33% since the open); Chased the breakout (4.62% above the range); Wide stop (risk 6.00% of price); Big gap up (gapped up 3.8%)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "INFY",
+  "name": "Infosys Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -1310.8,
+  "wrong": "Market falling at entry (index -0.33% since the open); Ordinary volume (0.8x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -181.2
  }
 ]

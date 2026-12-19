@@ -455,4 +455,10 @@ date,strategy,trades,pnl,detail
 2026-12-17,sip,2,-3844.25,"HONASA long not triggered; PATANJALI short -₹2,743.99; CGPOWER long -₹1,100.26"
 2026-12-17,vwap,7,-2090.69,"7 flips; -₹2,090.69"
 2026-12-17,momentum,1,204.95,NIFTYBEES short +₹204.95 (first half hour -0.67%)
-2026-12-17,noise,0,0,stayed inside the noise area
+2026-12-17,noise,0,0.0,stayed inside the noise area
+2026-12-18,v2,3,1284.38,"BBOX -₹2,372.50; INFY -₹1,310.80; SUNPHARMA +₹4,967.68"
+2026-12-18,learned,3,1284.38,Current rule: BBOX INFY SUNPHARMA
+2026-12-18,sip,2,20244.16,"BLS short -₹1,800.59; PREMIERENE short +₹22,044.75; BSE short not triggered"
+2026-12-18,vwap,4,1691.49,"4 flips; +₹1,691.49"
+2026-12-18,momentum,1,-646.01,NIFTYBEES short -₹646.01 (first half hour -0.24%)
+2026-12-18,noise,0,0,stayed inside the noise area
