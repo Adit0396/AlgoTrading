@@ -587,6 +587,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    32,
    46
+  ],
+  [
+   "'2026-12-21",
+   "'AZAD (Azad Engineering Ltd.) closed 3:15; BELRISE (Belrise Industries Ltd.) target; SWIGGY (Swiggy Ltd.) stop",
+   3,
+   1,
+   1,
+   1,
+   -2395.1,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   25,
+   34
   ]
  ]
 }

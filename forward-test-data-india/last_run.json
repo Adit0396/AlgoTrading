@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "picks": [
-        "BBOX",
-        "INFY",
-        "SUNPHARMA"
+        "BELRISE",
+        "AZAD",
+        "SWIGGY"
       ],
-      "pnl_inr": 1284.38
+      "pnl_inr": -2395.1
     }
   ],
   "charts_loaded": 495,
