@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-21",
+ "published_min": 573,
+ "published_utc": "2026-12-21T04:02:33",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "ADANIENT",
+   "name": "Adani Enterprises Ltd.",
+   "rel_vol": 50.37,
+   "range_high": 2301.699951171875,
+   "range_low": 2214.60009765625,
+   "open": 2290.0,
+   "atr": 60.43,
+   "status": "skip: range fell (would be a short)"
+  },
+  {
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics Ltd.",
+   "rel_vol": 12.56,
+   "range_high": 5940.0,
+   "range_low": 5711.0,
+   "open": 5756.0,
+   "atr": 125.86,
+   "trigger": 5940.0,
+   "limit": 5958.0,
+   "stop": 5908.5,
+   "qty": 2,
+   "value": 11880,
+   "risk": 63,
+   "status": "order"
+  },
+  {
+   "symbol": "USHAMART",
+   "name": "Usha Martin Ltd.",
+   "rel_vol": 8.87,
+   "range_high": 456.95001220703125,
+   "range_low": 437.25,
+   "open": 437.25,
+   "atr": 12.34,
+   "trigger": 457.0,
+   "limit": 458.4,
+   "stop": 453.9,
+   "qty": 32,
+   "value": 14624,
+   "risk": 99,
+   "status": "order"
+  }
+ ],
+ "alert": "PAPER (practise, don't place) ORB 2026-12-21, 09:33 IST\n- ADANIENT: range fell (would be a short)\n1) BUY HAL 2 sh, Intraday, SL: trigger 5940.00, limit 5958.00. Once filled: SELL SL-M trigger 5908.50. Close by 3:15 PM IST.\n2) BUY USHAMART 32 sh, Intraday, SL: trigger 457.00, limit 458.40. Once filled: SELL SL-M trigger 453.90. Close by 3:15 PM IST."
+}
