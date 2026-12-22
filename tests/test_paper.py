@@ -120,7 +120,20 @@ class Settle(unittest.TestCase):
         self.assertIn("SELL SL-M trigger 98.00", text)
         self.assertIn("BBB: already broke out", text)
         picks["date"] = paper.LIVE_FROM
-        self.assertTrue(paper.alert_text(picks).startswith("LIVE"))
+        live = paper.alert_text(picks)
+        self.assertTrue(live.startswith("LIVE (Rs 1,000 account)"))
+        self.assertIn("BUY AAA 6 sh", live)            # Rs 20 / Rs 3 a share
+        self.assertNotIn("BBB", live)
+
+    def test_live_order_fits_the_small_account(self):
+        picks = {"date": paper.LIVE_FROM, "picks": [
+            {"symbol": "BIG", "status": "order", "trigger": 6000, "limit": 6018, "stop": 5970},   # Rs 30 a share: too far
+            {"symbol": "OK", "status": "order", "trigger": 500, "limit": 501.5, "stop": 496}]}
+        lo = paper.live_order(picks)
+        self.assertEqual((lo["symbol"], lo["qty"], lo["risk"]), ("OK", 5, 20))
+        self.assertLessEqual(lo["value"], 5000)
+        picks["date"] = "2026-12-22"
+        self.assertIsNone(paper.live_order(picks))
 
 
 class Pending(unittest.TestCase):

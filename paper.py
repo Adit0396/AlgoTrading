@@ -54,7 +54,10 @@ TOP = 3
 RANGE_END = 9 * 60 + 30          # the range is 9:15 to 9:30
 FLAT = 15 * 60 + 15              # close by 15:15 (Zerodha squares off at 15:20 for Rs 59 an order)
 LATEST_PUBLISH = 10 * 60 + 30    # picks published after 10:30 are recorded as missed, not traded
-LIVE_FROM = "9999-12-31"         # first live day; until then alerts say "paper: practise, don't place"
+LIVE_FROM = "2026-12-23"         # first live day; until then alerts say "paper: practise, don't place"
+LIVE_CAPITAL = 1000              # the real account, from LIVE_FROM: one order a day, small
+LIVE_RISK = 20                   # rupees lost at the stop (before charges and slippage)
+LIVE_MAX_VALUE = LIVE_CAPITAL * 5  # Zerodha intraday leverage
 FIELDS = ["date", "symbol", "name", "rel_vol", "status", "published", "trigger", "limit", "stop", "qty",
           "entry", "entry_time", "exit", "exit_time", "outcome", "entry_slip_pct", "gross", "charges", "net",
           "ideal_outcome", "ideal_net"]
@@ -259,8 +262,37 @@ def describe(chosen, names, now_min, sp):
     return out
 
 
+def live_order(picks):
+    """The day's one real order for the Rs 1,000 account: the first order with a quantity that fits."""
+    if picks["date"] < LIVE_FROM:
+        return None
+    for p in picks.get("picks", []):
+        if p["status"] != "order":
+            continue
+        dist = p["trigger"] - p["stop"]
+        qty = min(int(LIVE_RISK // dist), int(LIVE_MAX_VALUE // p["limit"])) if dist > 0 else 0
+        if qty > 0:
+            return {"symbol": p["symbol"], "name": p.get("name", ""), "qty": qty, "trigger": p["trigger"],
+                    "limit": p["limit"], "stop": p["stop"], "value": round(qty * p["trigger"]),
+                    "risk": round(qty * dist)}
+    return None
+
+
 def alert_text(picks):
     live = picks["date"] >= LIVE_FROM
+    if live:
+        lo = picks.get("live") if "live" in picks else live_order(picks)
+        lines = ["LIVE (Rs %s account) ORB %s, %s IST" % (format(LIVE_CAPITAL, ","), picks["date"], hhmm(picks["published_min"]))]
+        if lo:
+            lines.append("BUY %s %d sh, Intraday, SL: trigger %.2f, limit %.2f. Once filled: SELL SL-M trigger %.2f. "
+                         "Close by 3:15 PM IST. About Rs %d of stock, Rs %d at risk."
+                         % (lo["symbol"], lo["qty"], lo["trigger"], lo["limit"], lo["stop"], lo["value"], lo["risk"]))
+        else:
+            lines.append("No real order today.")
+        rest = [p["symbol"] for p in picks.get("picks", []) if p["status"] == "order" and (not lo or p["symbol"] != lo["symbol"])]
+        if rest:
+            lines.append("Paper only, don't place: " + ", ".join(rest))
+        return "\n".join(lines)
     head = "%s ORB %s, %s IST" % ("LIVE" if live else "PAPER (practise, don't place)", picks["date"], hhmm(picks["published_min"]))
     lines = [head]
     n = 0
@@ -321,6 +353,7 @@ def picks_mode(repo, today, as_of=None, late=False):
         picks.update(picks=[], note="missed: the job only ran at %s IST" % hhmm(now_min))
     else:
         picks["picks"] = describe(choose(charts, today, names, sp), names, now_min, sp)
+    picks["live"] = live_order(picks)
     text = alert_text(picks) if picks.get("picks") or not picks.get("note") else picks["note"]
     if late and picks.get("note"):
         text = "LATE START %s\n%s" % (hhmm(now_min), text)
