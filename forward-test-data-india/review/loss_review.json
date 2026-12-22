@@ -1600,5 +1600,59 @@
   ],
   "best": "Buy the pullback",
   "best_pnl": -181.2
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "AZAD",
+  "name": "Azad Engineering Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -2570.4,
+  "wrong": "Market falling at entry (index -0.44% since the open); Chased the breakout (1.66% above the range); Wide stop (risk 3.36% of price); Big gap up (gapped up 2.2%)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "SWIGGY",
+  "name": "Swiggy Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:20",
+  "pnl": -4814.22,
+  "wrong": "Market falling at entry (index -0.44% since the open); Fresh breakout (broke out at 09:55); Ordinary volume (0.6x usual volume)",
+  "after": "was up 0.9R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2407.11
+   ],
+   [
+    "Buy the pullback",
+    3444.21
+   ],
+   [
+    "Wait 15 minutes",
+    3862.65
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Wait 15 minutes",
+  "best_pnl": 3862.65
  }
 ]

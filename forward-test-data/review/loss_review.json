@@ -1379,5 +1379,27 @@
   ],
   "best": "Stop at range low",
   "best_pnl": 15.96
+ },
+ {
+  "date": "2026-12-21",
+  "symbol": "MSTR",
+  "name": "Strategy Inc",
+  "outcome": "stop",
+  "exit_time": "13:00",
+  "pnl": -49.78,
+  "wrong": "Market falling at entry (index -0.10% since the open); Chased the breakout (0.54% above the range); Wide stop (risk 2.18% of price); Fresh breakout (broke out at 10:15)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if fresh breakout"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
  }
 ]

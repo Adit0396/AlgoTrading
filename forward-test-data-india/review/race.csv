@@ -461,4 +461,10 @@ date,strategy,trades,pnl,detail
 2026-12-18,sip,2,20244.16,"BLS short -₹1,800.59; PREMIERENE short +₹22,044.75; BSE short not triggered"
 2026-12-18,vwap,4,1691.49,"4 flips; +₹1,691.49"
 2026-12-18,momentum,1,-646.01,NIFTYBEES short -₹646.01 (first half hour -0.24%)
-2026-12-18,noise,0,0,stayed inside the noise area
+2026-12-18,noise,0,0.0,stayed inside the noise area
+2026-12-21,v2,3,-2395.1,"BELRISE +₹4,989.52; AZAD -₹2,570.40; SWIGGY -₹4,814.22"
+2026-12-21,learned,3,-2395.1,Current rule: BELRISE AZAD SWIGGY
+2026-12-21,sip,1,-1057.2,"ADANIENT short not triggered; HAL long -₹1,057.20; USHAMART long not triggered"
+2026-12-21,vwap,9,-2358.5,"9 flips; -₹2,358.50"
+2026-12-21,momentum,1,-85.63,NIFTYBEES short -₹85.63 (first half hour -0.66%)
+2026-12-21,noise,3,-684.71,NIFTYBEES short -₹239.57; NIFTYBEES short -₹359.51; NIFTYBEES short -₹85.63

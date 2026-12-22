@@ -461,3 +461,9 @@ date,strategy,trades,pnl,detail
 2026-12-18,vwap,4,65.34,4 flips; +$65.34
 2026-12-18,momentum,1,-4.5,SPY short -$4.50 (first half hour -0.14%)
 2026-12-18,noise,1,14.58,SPY long +$14.58
+2026-12-21,v2,3,3.82,MSTR -$49.78; NFLX +$9.12; NET +$44.48
+2026-12-21,learned,3,3.82,Current rule: MSTR NFLX NET
+2026-12-21,sip,2,-75.49,MLYS short -$32.97; VKTX short -$42.52; XE long not triggered
+2026-12-21,vwap,7,-27.37,7 flips; -$27.37
+2026-12-21,momentum,1,2.76,SPY long +$2.76 (first half hour +0.31%)
+2026-12-21,noise,0,0,stayed inside the noise area
