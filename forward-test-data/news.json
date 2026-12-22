@@ -2677,5 +2677,136 @@
   "AMZN": [],
   "MSFT": [],
   "TSLA": []
+ },
+ "2026-12-21": {
+  "MSTR": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-extends-bitcoin-buying-streak-145203704.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "deal"
+    ],
+    "time": "2026-12-21T14:52:03+00:00",
+    "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.cryptoprowl.com/releases/strategy-continues-buying-bitcoin-heading-into-years-end-8465?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T14:28:00+00:00",
+    "title": "Strategy Continues Buying Bitcoin Heading Into Year\u2019s End"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T14:23:51+00:00",
+    "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T14:08:54+00:00",
+    "title": "2 Signals That Will Determine Whether PFF\u2019s Income Holds Up in 2027"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T13:27:48+00:00",
+    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/21/what-every-past-bitcoin-bear-market-says-about-the-next-12-months/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T13:05:42+00:00",
+    "title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500921.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T11:55:00+00:00",
+    "title": "YieldMax\u00ae ETFs Announces Distributions on MSST, NVIT, and TEST"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/strategys-triple-flywheel-could-reach-100-trillion-michael-saylor-claims-it-only-works-if-the-stock-trades-above-its-bitcoin?ref=yahoofinance&tlnk=yf-261221-pmqc8mfp&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T06:59:28+00:00",
+    "title": "Strategy\u2019s \u201cTriple-Flywheel\u201d Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin"
+   }
+  ],
+  "NET": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.tikr.com/blog/forget-microsoft-cloudflare-has-more-to-lose-from-openais-tougher-lenders?ref=yahoofinance&tlnk=yf-261221-j3jwgf5v&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T13:50:59+00:00",
+    "title": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders"
+   }
+  ],
+  "NFLX": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "deal"
+    ],
+    "time": "2026-12-21T15:04:00+00:00",
+    "title": "Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/21/bill-ackman-is-headed-for-his-worst-year-in-a-decade/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T14:52:56+00:00",
+    "title": "Bill Ackman Is Headed for His Worst Year in a Decade"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/21/history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-the-next-one-is-jan-21/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-21T13:37:02+00:00",
+    "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21."
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-21T11:42:28+00:00",
+    "title": "Netflix Shares Edge Higher as Barron\u2019s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement"
+   }
+  ]
  }
 }

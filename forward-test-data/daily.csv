@@ -37,3 +37,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-16,"BE (Bloom Energy Corporation) stop; CRWV (CoreWeave, Inc.) stop; SNDK (Sandisk Corporation) stop",3,0,3,0,-144.15,-189.39,84,112
 2026-12-17,"AMD (Advanced Micro Devices, Inc.) target; MRNA (Moderna, Inc.) target; MU (Micron Technology, Inc.) target",3,3,0,0,127.0,-62.39,124,148
 2026-12-18,"AMZN (Amazon.com, Inc.) target; MSFT (Microsoft Corporation) target; TSLA (Tesla, Inc.) closed 3:55",3,2,0,1,91.21,28.82,108,142
+2026-12-21,"MSTR (Strategy Inc) stop; NET (Cloudflare, Inc.) target; NFLX (Netflix, Inc.) closed 3:55",3,1,1,1,3.82,32.64,52,81

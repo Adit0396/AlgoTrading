@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:48:09Z",
+ "generated_at": "2026-12-22T02:49:22Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 38,
-  "trades": 114,
-  "target": 46,
-  "stop": 41,
-  "flat": 27,
-  "winners": 55,
-  "win_rate": 0.482,
-  "pnl_usd": 28.82,
-  "return_on_account": 0.0058,
-  "avg_r": 0.021,
-  "predicted_target_first_pct": 30.385,
-  "actual_target_first_pct": 40.4,
-  "predicted_stop_first_pct": 32.174,
-  "actual_stop_first_pct": 36.0
+  "sessions": 39,
+  "trades": 117,
+  "target": 47,
+  "stop": 42,
+  "flat": 28,
+  "winners": 57,
+  "win_rate": 0.487,
+  "pnl_usd": 32.64,
+  "return_on_account": 0.0065,
+  "avg_r": 0.022,
+  "predicted_target_first_pct": 30.481,
+  "actual_target_first_pct": 40.2,
+  "predicted_stop_first_pct": 32.425,
+  "actual_stop_first_pct": 35.9
  },
  "daily": [
   {
@@ -232,6 +232,11 @@
    "date": "2026-12-18",
    "pnl_usd": 91.21,
    "cumulative_usd": 28.82
+  },
+  {
+   "date": "2026-12-21",
+   "pnl_usd": 3.82,
+   "cumulative_usd": 32.64
   }
  ],
  "picks": [
@@ -7738,6 +7743,264 @@
    "candidates": 108.0,
    "rule": "v3",
    "news": []
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MSTR",
+   "name": "Strategy Inc",
+   "entry_time": "10:15 AM",
+   "entry": 60.02,
+   "stop": 58.71,
+   "target": 61.33,
+   "risk_per_share": 1.31,
+   "shares": 38.0,
+   "position_usd": 2280.76,
+   "max_loss_usd": 49.78,
+   "tm_target_pct": 41.5,
+   "tm_stop_pct": 48.7,
+   "tm_neither_pct": 9.8,
+   "tm_green_pct": 45.9,
+   "tm_avg_r": -0.077,
+   "hist_fired": 32.0,
+   "hist_target": 15.0,
+   "hist_stop": 13.0,
+   "hist_close": 4.0,
+   "hist_avg_r": 0.067,
+   "verdict": "Close to a coin flip: target first 41.5 % vs stop first 48.7 %.",
+   "actual_outcome": "stop",
+   "exit_time": "13:00",
+   "exit_price": 58.71,
+   "r_multiple": -1.0,
+   "pnl_usd": -49.78,
+   "dollar_volume_to_1015": 652377705.0,
+   "scan_hits": 81.0,
+   "seed": 19.0,
+   "run_at": "2026-12-22 02:45 UTC",
+   "note": "",
+   "news_before_entry": "10 items (deal); latest: Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
+   "or_high": 59.7,
+   "or_low": 57.72,
+   "breakout_pct": 0.54,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 60.02,
+   "rank": 1.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-21T14:52:03+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-extends-bitcoin-buying-streak-145203704.html?.tsrc=rss",
+     "tags": [
+      "deal"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T14:28:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Strategy Continues Buying Bitcoin Heading Into Year\u2019s End",
+     "link": "https://www.cryptoprowl.com/releases/strategy-continues-buying-bitcoin-heading-into-years-end-8465?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T14:23:51+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree",
+     "link": "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T14:08:54+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "2 Signals That Will Determine Whether PFF\u2019s Income Holds Up in 2027",
+     "link": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T13:27:48+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+     "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T13:05:42+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
+     "link": "https://247wallst.com/investing/2026/12/21/what-every-past-bitcoin-bear-market-says-about-the-next-12-months/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T11:55:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "YieldMax\u00ae ETFs Announces Distributions on MSST, NVIT, and TEST",
+     "link": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500921.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T06:59:28+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Strategy\u2019s \u201cTriple-Flywheel\u201d Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin",
+     "link": "https://www.tikr.com/blog/strategys-triple-flywheel-could-reach-100-trillion-michael-saylor-claims-it-only-works-if-the-stock-trades-above-its-bitcoin?ref=yahoofinance&tlnk=yf-261221-pmqc8mfp&.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "NET",
+   "name": "Cloudflare, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 388.25,
+   "stop": 382.69,
+   "target": 393.81,
+   "risk_per_share": 5.56,
+   "shares": 8.0,
+   "position_usd": 3106.0,
+   "max_loss_usd": 44.48,
+   "tm_target_pct": 45.8,
+   "tm_stop_pct": 52.3,
+   "tm_neither_pct": 1.9,
+   "tm_green_pct": 46.6,
+   "tm_avg_r": -0.066,
+   "hist_fired": 28.0,
+   "hist_target": 9.0,
+   "hist_stop": 8.0,
+   "hist_close": 11.0,
+   "hist_avg_r": -0.007,
+   "verdict": "Close to a coin flip: target first 45.8 % vs stop first 52.3 %.",
+   "actual_outcome": "target",
+   "exit_time": "12:50",
+   "exit_price": 393.81,
+   "r_multiple": 1.0,
+   "pnl_usd": 44.48,
+   "dollar_volume_to_1015": 324671156.0,
+   "scan_hits": 81.0,
+   "seed": 19.0,
+   "run_at": "2026-12-22 02:45 UTC",
+   "note": "",
+   "news_before_entry": "1 item; latest: Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders",
+   "or_high": 387.54,
+   "or_low": 377.85,
+   "breakout_pct": 0.18,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 388.25,
+   "rank": 3.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-21T13:50:59+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders",
+     "link": "https://www.tikr.com/blog/forget-microsoft-cloudflare-has-more-to-lose-from-openais-tougher-lenders?ref=yahoofinance&tlnk=yf-261221-j3jwgf5v&.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "NFLX",
+   "name": "Netflix, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 62.98,
+   "stop": 61.95,
+   "target": 64.01,
+   "risk_per_share": 1.03,
+   "shares": 48.0,
+   "position_usd": 3023.04,
+   "max_loss_usd": 49.44,
+   "tm_target_pct": 14.8,
+   "tm_stop_pct": 24.1,
+   "tm_neither_pct": 61.0,
+   "tm_green_pct": 43.8,
+   "tm_avg_r": -0.105,
+   "hist_fired": 26.0,
+   "hist_target": 10.0,
+   "hist_stop": 9.0,
+   "hist_close": 7.0,
+   "hist_avg_r": 0.078,
+   "verdict": "Leans toward the stop: target first 14.8 % vs stop first 24.1 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 63.17,
+   "r_multiple": 0.18,
+   "pnl_usd": 9.12,
+   "dollar_volume_to_1015": 498393239.0,
+   "scan_hits": 81.0,
+   "seed": 19.0,
+   "run_at": "2026-12-22 02:45 UTC",
+   "note": "",
+   "news_before_entry": "4 items (deal, earnings); latest: Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester",
+   "or_high": 62.63,
+   "or_low": 61.28,
+   "breakout_pct": 0.56,
+   "breakout_time": "10:00 AM",
+   "breakout_price": 62.85,
+   "rank": 2.0,
+   "candidates": 52.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-21T15:04:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester",
+     "link": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/?.tsrc=rss",
+     "tags": [
+      "deal"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T14:52:56+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Bill Ackman Is Headed for His Worst Year in a Decade",
+     "link": "https://247wallst.com/investing/2026/12/21/bill-ackman-is-headed-for-his-worst-year-in-a-decade/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T13:37:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.",
+     "link": "https://www.fool.com/investing/2026/12/21/history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-the-next-one-is-jan-21/?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-21T11:42:28+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Netflix Shares Edge Higher as Barron\u2019s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement",
+     "link": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
   }
  ]
 }
