@@ -32,3 +32,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-21,ADANIENT,Adani Enterprises Ltd.,50.37,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-21,HAL,Hindustan Aeronautics Ltd.,12.56,order,09:33,5940.0,5958.0,5908.5,2,5958.0,09:33,5905.55,09:35,stop,0.303,-104.91,12.6,-117.51,stop,-87.43
 2026-12-21,USHAMART,Usha Martin Ltd.,8.87,order,09:33,457.0,458.4,453.9,32,,,,,not triggered,,,,,not triggered,0.0
+2026-12-22,IIFL,IIFL Finance Ltd.,17.9,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-22,LAURUSLABS,Laurus Labs Ltd.,6.56,order,09:33,2825.5,2834.0,2806.3,5,2826.91,11:53,2804.9,12:49,stop,0.05,-110.08,14.95,-125.03,stop,-125.03
+2026-12-22,LUPIN,Lupin Ltd.,6.74,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
