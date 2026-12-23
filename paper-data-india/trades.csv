@@ -35,3 +35,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-22,IIFL,IIFL Finance Ltd.,17.9,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-22,LAURUSLABS,Laurus Labs Ltd.,6.56,order,09:33,2825.5,2834.0,2806.3,5,2826.91,11:53,2804.9,12:49,stop,0.05,-110.08,14.95,-125.03,stop,-125.03
 2026-12-22,LUPIN,Lupin Ltd.,6.74,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-23,CGCL,Capri Global Capital Ltd.,19.48,order,09:33,222.8,223.5,219.6,31,222.91,15:03,226.77,15:15,closed 15:15,0.05,119.51,7.42,112.09,closed 15:15,112.09
+2026-12-23,ICICILIFE,ICICI Life Insurance Ltd.,6.91,order,09:33,452.15,453.55,449.25,34,,,,,not triggered,,,,,not triggered,0.0
+2026-12-23,NATCOPHARM,NATCO Pharma Ltd.,7.71,order,09:33,884.7,887.4,879.05,17,885.14,09:37,878.61,09:52,stop,0.05,-111.04,15.92,-126.96,stop,-126.96
