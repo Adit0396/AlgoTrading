@@ -136,6 +136,51 @@ class Settle(unittest.TestCase):
         self.assertIsNone(paper.live_order(picks))
 
 
+def chart(iso, bars):
+    return Settle().chart(iso, bars)
+
+
+class EarlyBreakout(unittest.TestCase):
+    DAY = "2026-12-23"
+
+    def describe(self, fetch, now_min=573):
+        # CGCL on 23 Dec 2026: range high 222.76, trigger 222.80, picks at 9:33
+        five = {i: {"o": 211.31, "h": 222.76, "l": 211.31, "c": 220.87} for i in range(3)}
+        sp = {"range_bars": 3}
+        return paper.describe([(19.48, "CGCL", five, {"atr": 12.7})], {}, now_min, sp, self.DAY, fetch=fetch)[0]
+
+    def live(self, p):
+        return paper.live_order({"date": self.DAY, "picks": [p]})
+
+    def test_breakout_in_the_unfinished_bar_is_skipped(self):
+        bars = {570: b(220.86, 223.34, 220.65, 222.56), 571: b(222.15, 222.29, 220.75, 221), 572: b(220.91, 221.34, 220.06, 220.58)}
+        p = self.describe(lambda s: chart(self.DAY, bars))
+        self.assertEqual(p["status"], "skip: already broke out before the alert")
+        self.assertIsNone(self.live(p))
+
+    def test_no_breakout_is_an_order(self):
+        bars = quiet(221, 555, 573)
+        bars[560] = b(222, 223, 222, 222)           # inside the opening range: not a breakout
+        p = self.describe(lambda s: chart(self.DAY, bars))
+        self.assertEqual(p["status"], "order")
+        self.assertNotIn("unchecked", p)
+        self.assertEqual(self.live(p)["symbol"], "CGCL")
+
+    def test_later_bars_are_ignored(self):
+        bars = quiet(221, 570, 580)
+        bars[575] = b(222, 224, 222, 223)
+        self.assertEqual(self.describe(lambda s: chart(self.DAY, bars))["status"], "order")
+
+    def test_no_real_order_without_current_prices(self):
+        def down(s):
+            raise RuntimeError("no chart")
+        for fetch, now in ((down, 573), (lambda s: chart(self.DAY, quiet(221, 555, 570)), 573),
+                           (lambda s: chart(self.DAY, quiet(221, 570, 572)), 580)):
+            p = self.describe(fetch, now)
+            self.assertEqual(p["status"], "order")   # still a paper order
+            self.assertIsNone(self.live(p))
+
+
 class Pending(unittest.TestCase):
     def test_unsettled_orders_show_without_counting(self):
         import tempfile

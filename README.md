@@ -219,7 +219,8 @@ it never places an order. Each weekday:
    late). It picks the day's top 3 stocks by relative volume and writes the exact orders to
    `paper-data-india/picks/DATE.json`: a stop-loss BUY (Intraday) at the range high with a limit 0.3%
    above, then a SELL SL-M at trigger minus 25% of ATR, closed by 15:15. Sized to lose Rs 100 at the stop.
-   Stocks whose range fell (shorts) or that broke out before the alert are skipped.
+   Stocks whose range fell (shorts) or that broke out before the alert (checked on 1-minute prices) are
+   skipped. If the 1-minute prices are missing, the stock stays a paper order but is never the real one.
 2. **After the close**: `settle` replays each order on 1-minute prices, counting only prices after the
    alert, with fills 0.05% worse (never above the limit) and Zerodha's charges. The same orders placed the
    instant the range closed are scored too, so the cost of the delay shows.

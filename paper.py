@@ -236,7 +236,21 @@ def choose(charts, today, names, sp):
                                    rs.ft.one_per_company, top=TOP, range_bars=sp["range_bars"], vol_bars=sp["vol_bars"])
 
 
-def describe(chosen, names, now_min, sp):
+def broke_out_early(sym, iso, trigger, now_min, fetch):
+    """True/False: did the price reach the trigger between 9:30 and now, on 1-minute bars (the one
+    still forming included)? None if the bars are missing or stop more than 3 minutes ago."""
+    try:
+        bars = minute_bars(fetch(sym), iso)
+    except Exception as e:  # noqa: BLE001
+        print("no 1-minute check for %s: %s" % (sym, e))
+        return None
+    since = [m for m in bars if RANGE_END <= m < now_min]
+    if any(bars[m]["h"] >= trigger for m in since):
+        return True
+    return False if since and max(since) >= now_min - 3 else None
+
+
+def describe(chosen, names, now_min, sp, today, fetch=fetch_minutes):
     out = []
     for rel, sym, D, stats in chosen:
         import strategies as st
@@ -249,25 +263,27 @@ def describe(chosen, names, now_min, sp):
             trigger, limit, stop, qty = order_for(b0, stats["atr"])
             p.update(trigger=trigger, limit=limit, stop=stop, qty=qty, value=round(qty * trigger),
                      risk=round(qty * (trigger - stop)))
-            # 5-minute bar i closes at 9:15 + 5(i+1); only bars closed by the alert count
+            # 5-minute bar i closes at 9:15 + 5(i+1); the minutes since the last closed one need 1-minute bars
             seen = [i for i in sorted(D) if i >= sp["range_bars"] and 9 * 60 + 15 + 5 * (i + 1) <= now_min
                     and D[i]["h"] >= trigger]
             if qty == 0:
                 p["status"] = "skip: share price too high for the account"
-            elif seen:
-                p["status"] = "skip: already broke out before the alert"
             else:
-                p["status"] = "order"
+                early = True if seen else broke_out_early(sym, today, trigger, now_min, fetch)
+                p["status"] = "skip: already broke out before the alert" if early else "order"
+                if early is None:
+                    p["unchecked"] = True       # paper only: live_order never uses it
         out.append(p)
     return out
 
 
 def live_order(picks):
-    """The day's one real order for the Rs 1,000 account: the first order with a quantity that fits."""
+    """The day's one real order for the Rs 1,000 account: the first order with a quantity that fits
+    and a confirmed "hasn't broken out yet"."""
     if picks["date"] < LIVE_FROM:
         return None
     for p in picks.get("picks", []):
-        if p["status"] != "order":
+        if p["status"] != "order" or p.get("unchecked"):
             continue
         dist = p["trigger"] - p["stop"]
         qty = min(int(LIVE_RISK // dist), int(LIVE_MAX_VALUE // p["limit"])) if dist > 0 else 0
@@ -352,7 +368,7 @@ def picks_mode(repo, today, as_of=None, late=False):
     if now_min > LATEST_PUBLISH and not late:
         picks.update(picks=[], note="missed: the job only ran at %s IST" % hhmm(now_min))
     else:
-        picks["picks"] = describe(choose(charts, today, names, sp), names, now_min, sp)
+        picks["picks"] = describe(choose(charts, today, names, sp), names, now_min, sp, today)
     picks["live"] = live_order(picks)
     text = alert_text(picks) if picks.get("picks") or not picks.get("note") else picks["note"]
     if late and picks.get("note"):
