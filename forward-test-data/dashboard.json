@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:49:22Z",
+ "generated_at": "2026-12-23T01:34:27Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 39,
-  "trades": 117,
+  "sessions": 40,
+  "trades": 120,
   "target": 47,
-  "stop": 42,
-  "flat": 28,
+  "stop": 44,
+  "flat": 29,
   "winners": 57,
-  "win_rate": 0.487,
-  "pnl_usd": 32.64,
-  "return_on_account": 0.0065,
-  "avg_r": 0.022,
-  "predicted_target_first_pct": 30.481,
-  "actual_target_first_pct": 40.2,
-  "predicted_stop_first_pct": 32.425,
-  "actual_stop_first_pct": 35.9
+  "win_rate": 0.475,
+  "pnl_usd": -47.5,
+  "return_on_account": -0.0095,
+  "avg_r": 0.003,
+  "predicted_target_first_pct": 30.352,
+  "actual_target_first_pct": 39.2,
+  "predicted_stop_first_pct": 32.441,
+  "actual_stop_first_pct": 36.7
  },
  "daily": [
   {
@@ -237,6 +237,11 @@
    "date": "2026-12-21",
    "pnl_usd": 3.82,
    "cumulative_usd": 32.64
+  },
+  {
+   "date": "2026-12-22",
+   "pnl_usd": -80.14,
+   "cumulative_usd": -47.5
   }
  ],
  "picks": [
@@ -7788,78 +7793,78 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-21T14:52:03+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
      "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-extends-bitcoin-buying-streak-145203704.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "deal"
      ],
-     "important": false
+     "time": "2026-12-21T14:52:03+00:00",
+     "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase"
     },
     {
-     "time": "2026-12-21T14:28:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Strategy Continues Buying Bitcoin Heading Into Year\u2019s End",
      "link": "https://www.cryptoprowl.com/releases/strategy-continues-buying-bitcoin-heading-into-years-end-8465?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T14:28:00+00:00",
+     "title": "Strategy Continues Buying Bitcoin Heading Into Year\u2019s End"
     },
     {
-     "time": "2026-12-21T14:23:51+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree",
      "link": "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T14:23:51+00:00",
+     "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree"
     },
     {
-     "time": "2026-12-21T14:08:54+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "2 Signals That Will Determine Whether PFF\u2019s Income Holds Up in 2027",
      "link": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T14:08:54+00:00",
+     "title": "2 Signals That Will Determine Whether PFF\u2019s Income Holds Up in 2027"
     },
     {
-     "time": "2026-12-21T13:27:48+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T13:27:48+00:00",
+     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
     },
     {
-     "time": "2026-12-21T13:05:42+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
      "link": "https://247wallst.com/investing/2026/12/21/what-every-past-bitcoin-bear-market-says-about-the-next-12-months/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T13:05:42+00:00",
+     "title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months"
     },
     {
-     "time": "2026-12-21T11:55:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "YieldMax\u00ae ETFs Announces Distributions on MSST, NVIT, and TEST",
      "link": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500921.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T11:55:00+00:00",
+     "title": "YieldMax\u00ae ETFs Announces Distributions on MSST, NVIT, and TEST"
     },
     {
-     "time": "2026-12-21T06:59:28+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Strategy\u2019s \u201cTriple-Flywheel\u201d Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin",
      "link": "https://www.tikr.com/blog/strategys-triple-flywheel-could-reach-100-trillion-michael-saylor-claims-it-only-works-if-the-stock-trades-above-its-bitcoin?ref=yahoofinance&tlnk=yf-261221-pmqc8mfp&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T06:59:28+00:00",
+     "title": "Strategy\u2019s \u201cTriple-Flywheel\u201d Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin"
     }
    ]
   },
@@ -7907,13 +7912,13 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-21T13:50:59+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders",
      "link": "https://www.tikr.com/blog/forget-microsoft-cloudflare-has-more-to-lose-from-openais-tougher-lenders?ref=yahoofinance&tlnk=yf-261221-j3jwgf5v&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-21T13:50:59+00:00",
+     "title": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders"
     }
    ]
   },
@@ -7961,43 +7966,280 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-21T15:04:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester",
      "link": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "deal"
      ],
-     "important": false
+     "time": "2026-12-21T15:04:00+00:00",
+     "title": "Netflix\u2019s World Cup deal could shrink viewership, ad revenue: Forrester"
     },
     {
+     "important": false,
+     "kind": "headline",
+     "link": "https://247wallst.com/investing/2026/12/21/bill-ackman-is-headed-for-his-worst-year-in-a-decade/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
      "time": "2026-12-21T14:52:56+00:00",
+     "title": "Bill Ackman Is Headed for His Worst Year in a Decade"
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://www.fool.com/investing/2026/12/21/history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-the-next-one-is-jan-21/?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [
+      "earnings"
+     ],
+     "time": "2026-12-21T13:37:02+00:00",
+     "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21."
+    },
+    {
+     "important": false,
+     "kind": "headline",
+     "link": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "tags": [],
+     "time": "2026-12-21T11:42:28+00:00",
+     "title": "Netflix Shares Edge Higher as Barron\u2019s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "MP",
+   "name": "MP Materials Corp.",
+   "entry_time": "10:15 AM",
+   "entry": 41.2,
+   "stop": 38.59,
+   "target": 43.81,
+   "risk_per_share": 2.61,
+   "shares": 19.0,
+   "position_usd": 782.8,
+   "max_loss_usd": 49.59,
+   "tm_target_pct": 2.0,
+   "tm_stop_pct": 2.7,
+   "tm_neither_pct": 95.3,
+   "tm_green_pct": 44.0,
+   "tm_avg_r": -0.056,
+   "hist_fired": 28.0,
+   "hist_target": 13.0,
+   "hist_stop": 9.0,
+   "hist_close": 6.0,
+   "hist_avg_r": 0.203,
+   "verdict": "Leans toward the stop: target first 2.0 % vs stop first 2.7 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 40.7,
+   "r_multiple": -0.19,
+   "pnl_usd": -9.5,
+   "dollar_volume_to_1015": 345659096.0,
+   "scan_hits": 88.0,
+   "seed": 19.0,
+   "run_at": "2026-12-23 01:29 UTC",
+   "note": "",
+   "news_before_entry": "3 items; latest: MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
+   "or_high": 39.63,
+   "or_low": 37.56,
+   "breakout_pct": 3.96,
+   "breakout_time": "10:00 AM",
+   "breakout_price": 40.03,
+   "rank": 3.0,
+   "candidates": 64.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-22T15:04:16+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Bill Ackman Is Headed for His Worst Year in a Decade",
-     "link": "https://247wallst.com/investing/2026/12/21/bill-ackman-is-headed-for-his-worst-year-in-a-decade/?.tsrc=rss",
+     "title": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
+     "link": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/?.tsrc=rss",
      "tags": [],
      "important": false
     },
     {
-     "time": "2026-12-21T13:37:02+00:00",
+     "time": "2026-12-22T14:57:08+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.",
-     "link": "https://www.fool.com/investing/2026/12/21/history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-the-next-one-is-jan-21/?.tsrc=rss",
+     "title": "Chip stocks slide as surprising winners emerge",
+     "link": "https://finance.yahoo.com/video/chip-stocks-slide-as-surprising-winners-emerge-145708988.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T11:00:21+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
+     "link": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 460.97,
+   "stop": 458.75,
+   "target": 463.19,
+   "risk_per_share": 2.22,
+   "shares": 10.0,
+   "position_usd": 4609.7,
+   "max_loss_usd": 22.2,
+   "tm_target_pct": 43.4,
+   "tm_stop_pct": 56.4,
+   "tm_neither_pct": 0.2,
+   "tm_green_pct": 43.5,
+   "tm_avg_r": -0.13,
+   "hist_fired": 32.0,
+   "hist_target": 9.0,
+   "hist_stop": 9.0,
+   "hist_close": 14.0,
+   "hist_avg_r": -0.061,
+   "verdict": "Leans toward the stop: target first 43.4 % vs stop first 56.4 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:00",
+   "exit_price": 458.75,
+   "r_multiple": -1.0,
+   "pnl_usd": -22.2,
+   "dollar_volume_to_1015": 1280458583.0,
+   "scan_hits": 88.0,
+   "seed": 19.0,
+   "run_at": "2026-12-23 01:29 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-22 17:11 UTC, after this entry",
+   "or_high": 460.68,
+   "or_low": 456.83,
+   "breakout_pct": 0.06,
+   "breakout_time": "10:15 AM",
+   "breakout_price": 460.97,
+   "rank": 1.0,
+   "candidates": 64.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "MSTR",
+   "name": "Strategy Inc",
+   "entry_time": "10:15 AM",
+   "entry": 60.3,
+   "stop": 58.57,
+   "target": 62.03,
+   "risk_per_share": 1.73,
+   "shares": 28.0,
+   "position_usd": 1688.4,
+   "max_loss_usd": 48.44,
+   "tm_target_pct": 31.0,
+   "tm_stop_pct": 40.1,
+   "tm_neither_pct": 28.9,
+   "tm_green_pct": 43.9,
+   "tm_avg_r": -0.105,
+   "hist_fired": 32.0,
+   "hist_target": 15.0,
+   "hist_stop": 12.0,
+   "hist_close": 5.0,
+   "hist_avg_r": 0.086,
+   "verdict": "Leans toward the stop: target first 31.0 % vs stop first 40.1 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:15",
+   "exit_price": 58.57,
+   "r_multiple": -1.0,
+   "pnl_usd": -48.44,
+   "dollar_volume_to_1015": 368679149.0,
+   "scan_hits": 88.0,
+   "seed": 19.0,
+   "run_at": "2026-12-23 01:29 UTC",
+   "note": "",
+   "news_before_entry": "9 items (deal, macro); latest: Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
+   "or_high": 59.22,
+   "or_low": 57.92,
+   "breakout_pct": 1.82,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 59.74,
+   "rank": 2.0,
+   "candidates": 64.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-22T13:43:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-sees-btc-yield-decline-134300091.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T13:30:12+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales",
+     "link": "https://www.trefis.com/stock/hood/articles/637371/robinhood-stock-trades-like-bitcoin-crypto-is-9-of-sales/2026-12-22?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T12:02:03+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Bitmine\u2019s $20 Billion Ethereum Buying Spree Is Over",
+     "link": "https://thewolfden.substack.com/p/bitmines-20-billion-ethereum-buying?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T11:17:22+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/22/will-strategy-keep-spending-more-on-buybacks-than-bitcoin-as-btc-trades-below-50000/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T11:10:17+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
+     "link": "https://www.trefis.com/stock/ant/articles/637284/anthropic-erased-its-index-jump-then-closed-down-4-spacex-fell-22-in-its-first-nasdaq-100/2026-12-22?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T10:17:40+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "MARA Is Down 19% in a Month. What Will It Take to Get MARA Stock Back to $5?",
+     "link": "https://www.tikr.com/blog/mara-stock-price-back-to-5-dollars?ref=yahoofinance&tlnk=yf-261222-9wrmccgg&.tsrc=rss",
      "tags": [
-      "earnings"
+      "macro"
      ],
      "important": false
     },
     {
-     "time": "2026-12-21T11:42:28+00:00",
+     "time": "2026-12-22T09:49:23+00:00",
      "source": "Yahoo Finance",
      "kind": "headline",
-     "title": "Netflix Shares Edge Higher as Barron\u2019s Highlights Valuation and Evercore Assesses FIFA World Cup Rights Agreement",
-     "link": "https://investorshub.advfn.com/market-news/article/42265/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement?.tsrc=rss",
+     "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat",
+     "link": "https://www.ccn.com/news/crypto/michael-saylor-rejects-bitcoin-migration-255b-faces-quantum-threat/?.tsrc=rss",
      "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-22T05:47:52+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring",
+     "link": "https://beincrypto.com/bitmax-sells-bitcoin-treasury-stock-jumps/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "tags": [
+      "deal"
+     ],
      "important": false
     }
    ]

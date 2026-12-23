@@ -479,6 +479,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    52,
    81
+  ],
+  [
+   "'2026-12-22",
+   "'MP (MP Materials Corp.) closed 3:55; MSFT (Microsoft Corporation) stop; MSTR (Strategy Inc) stop",
+   3,
+   0,
+   2,
+   1,
+   -80.14,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   64,
+   88
   ]
  ]
 }
