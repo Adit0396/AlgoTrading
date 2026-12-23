@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-23",
+ "published_min": 573,
+ "published_utc": "2026-12-23T04:02:30",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "CGCL",
+   "name": "Capri Global Capital Ltd.",
+   "rel_vol": 19.48,
+   "range_high": 222.75999450683594,
+   "range_low": 211.30999755859375,
+   "open": 211.30999755859375,
+   "atr": 12.7,
+   "trigger": 222.8,
+   "limit": 223.5,
+   "stop": 219.6,
+   "qty": 31,
+   "value": 6907,
+   "risk": 99,
+   "status": "order"
+  },
+  {
+   "symbol": "NATCOPHARM",
+   "name": "NATCO Pharma Ltd.",
+   "rel_vol": 7.71,
+   "range_high": 884.6500244140625,
+   "range_low": 857.9500122070312,
+   "open": 860.6500244140625,
+   "atr": 22.43,
+   "trigger": 884.7,
+   "limit": 887.4,
+   "stop": 879.05,
+   "qty": 17,
+   "value": 15040,
+   "risk": 96,
+   "status": "order"
+  },
+  {
+   "symbol": "ICICILIFE",
+   "name": "ICICI Life Insurance Ltd.",
+   "rel_vol": 6.91,
+   "range_high": 452.1000061035156,
+   "range_low": 445.0,
+   "open": 446.25,
+   "atr": 11.46,
+   "trigger": 452.15,
+   "limit": 453.55,
+   "stop": 449.25,
+   "qty": 34,
+   "value": 15373,
+   "risk": 99,
+   "status": "order"
+  }
+ ],
+ "live": {
+  "symbol": "CGCL",
+  "name": "Capri Global Capital Ltd.",
+  "qty": 6,
+  "trigger": 222.8,
+  "limit": 223.5,
+  "stop": 219.6,
+  "value": 1337,
+  "risk": 19
+ },
+ "alert": "LIVE (Rs 1,000 account) ORB 2026-12-23, 09:33 IST\nBUY CGCL 6 sh, Intraday, SL: trigger 222.80, limit 223.50. Once filled: SELL SL-M trigger 219.60. Close by 3:15 PM IST. About Rs 1337 of stock, Rs 19 at risk.\nPaper only, don't place: NATCOPHARM, ICICILIFE"
+}
