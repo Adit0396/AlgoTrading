@@ -1401,5 +1401,74 @@
   ],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-22",
+  "symbol": "MP",
+  "name": "MP Materials Corp.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -9.5,
+  "wrong": "Market falling at entry (index -0.27% since the open); Chased the breakout (3.95% above the range); Wide stop (risk 6.32% of price); Big gap up (gapped up 6.8%)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-22",
+  "symbol": "MSFT",
+  "name": "Microsoft Corporation",
+  "outcome": "stop",
+  "exit_time": "11:00",
+  "pnl": -22.2,
+  "wrong": "Market falling at entry (index -0.27% since the open); Fresh breakout (broke out at 10:15); Ordinary volume (0.5x usual volume)",
+  "after": "was up 0.7R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    11.1
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 11.1
+ },
+ {
+  "date": "2026-12-22",
+  "symbol": "MSTR",
+  "name": "Strategy Inc",
+  "outcome": "stop",
+  "exit_time": "11:15",
+  "pnl": -48.44,
+  "wrong": "Market falling at entry (index -0.27% since the open); Chased the breakout (1.83% above the range); Wide stop (risk 2.87% of price); Fresh breakout (broke out at 10:10); Ordinary volume (0.6x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

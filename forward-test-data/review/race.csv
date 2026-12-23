@@ -466,4 +466,10 @@ date,strategy,trades,pnl,detail
 2026-12-21,sip,2,-75.49,MLYS short -$32.97; VKTX short -$42.52; XE long not triggered
 2026-12-21,vwap,7,-27.37,7 flips; -$27.37
 2026-12-21,momentum,1,2.76,SPY long +$2.76 (first half hour +0.31%)
-2026-12-21,noise,0,0,stayed inside the noise area
+2026-12-21,noise,0,0.0,stayed inside the noise area
+2026-12-22,v2,3,-80.42,MSFT -$22.20; MSTR -$48.72; MP -$9.50
+2026-12-22,learned,3,-80.42,Current rule: MSFT MSTR MP
+2026-12-22,sip,2,164.47,DPC short +$149.60; SGI short +$14.87; PCAR short not triggered
+2026-12-22,vwap,10,-27.48,10 flips; -$27.48
+2026-12-22,momentum,1,-6.58,SPY short -$6.58 (first half hour -0.60%)
+2026-12-22,noise,0,0,stayed inside the noise area
