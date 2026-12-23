@@ -611,6 +611,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    7,
    15
+  ],
+  [
+   "'2026-12-23",
+   "'BOSCHLTD (Bosch Ltd.) target; LAURUSLABS (Laurus Labs Ltd.) stop; PFC (Power Finance Corporation Ltd.) stop",
+   3,
+   1,
+   2,
+   0,
+   -4930.81,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   34,
+   57
   ]
  ]
 }
