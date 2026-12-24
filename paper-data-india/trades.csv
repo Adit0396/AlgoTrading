@@ -38,3 +38,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-23,CGCL,Capri Global Capital Ltd.,19.48,order,09:33,222.8,223.5,219.6,31,222.91,15:03,226.77,15:15,closed 15:15,0.05,119.51,7.42,112.09,closed 15:15,112.09
 2026-12-23,ICICILIFE,ICICI Life Insurance Ltd.,6.91,order,09:33,452.15,453.55,449.25,34,,,,,not triggered,,,,,not triggered,0.0
 2026-12-23,NATCOPHARM,NATCO Pharma Ltd.,7.71,order,09:33,884.7,887.4,879.05,17,885.14,09:37,878.61,09:52,stop,0.05,-111.04,15.92,-126.96,stop,-126.96
+2026-12-24,JBMA,JBM Auto Ltd.,87.13,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-24,OLECTRA,Olectra Greentech Ltd.,20.35,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-24,UNITDSPR,United Spirits Ltd.,15.45,order,09:33,1341.0,1345.1,1333.0,12,1341.67,10:16,1332.33,11:44,stop,0.05,-112.04,17.04,-129.08,stop,-129.08
