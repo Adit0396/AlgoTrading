@@ -623,6 +623,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    34,
    57
+  ],
+  [
+   "'2026-12-24",
+   "'CLEAN (Clean Science and Technology Ltd.) target; GMDCLTD (Gujarat Mineral Development Corporation Ltd.) closed 3:15; JUBLINGREA (Jubilant Ingrevia Ltd.) closed 3:15",
+   3,
+   1,
+   0,
+   2,
+   3931.59,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   30,
+   60
   ]
  ]
 }
