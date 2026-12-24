@@ -39,3 +39,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-18,"AMZN (Amazon.com, Inc.) target; MSFT (Microsoft Corporation) target; TSLA (Tesla, Inc.) closed 3:55",3,2,0,1,91.21,28.82,108,142
 2026-12-21,"MSTR (Strategy Inc) stop; NET (Cloudflare, Inc.) target; NFLX (Netflix, Inc.) closed 3:55",3,1,1,1,3.82,32.64,52,81
 2026-12-22,MP (MP Materials Corp.) closed 3:55; MSFT (Microsoft Corporation) stop; MSTR (Strategy Inc) stop,3,0,2,1,-80.14,-47.5,64,88
+2026-12-23,"AVGO (Broadcom Inc.) closed 3:55; MU (Micron Technology, Inc.) stop; SPCX (Space Exploration Technologies Corp.) closed 3:55",3,0,1,2,-52.5,-100.0,51,111

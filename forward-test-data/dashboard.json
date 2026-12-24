@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:34:27Z",
+ "generated_at": "2026-12-24T01:40:07Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 40,
-  "trades": 120,
+  "sessions": 41,
+  "trades": 123,
   "target": 47,
-  "stop": 44,
-  "flat": 29,
-  "winners": 57,
-  "win_rate": 0.475,
-  "pnl_usd": -47.5,
-  "return_on_account": -0.0095,
-  "avg_r": 0.003,
-  "predicted_target_first_pct": 30.352,
-  "actual_target_first_pct": 39.2,
-  "predicted_stop_first_pct": 32.441,
-  "actual_stop_first_pct": 36.7
+  "stop": 45,
+  "flat": 31,
+  "winners": 58,
+  "win_rate": 0.472,
+  "pnl_usd": -100.0,
+  "return_on_account": -0.02,
+  "avg_r": -0.007,
+  "predicted_target_first_pct": 30.311,
+  "actual_target_first_pct": 38.2,
+  "predicted_stop_first_pct": 32.48,
+  "actual_stop_first_pct": 36.6
  },
  "daily": [
   {
@@ -242,6 +242,11 @@
    "date": "2026-12-22",
    "pnl_usd": -80.14,
    "cumulative_usd": -47.5
+  },
+  {
+   "date": "2026-12-23",
+   "pnl_usd": -52.5,
+   "cumulative_usd": -100.0
   }
  ],
  "picks": [
@@ -8051,31 +8056,31 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-22T15:04:16+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
      "link": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T15:04:16+00:00",
+     "title": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?"
     },
     {
-     "time": "2026-12-22T14:57:08+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Chip stocks slide as surprising winners emerge",
      "link": "https://finance.yahoo.com/video/chip-stocks-slide-as-surprising-winners-emerge-145708988.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T14:57:08+00:00",
+     "title": "Chip stocks slide as surprising winners emerge"
     },
     {
-     "time": "2026-12-22T11:00:21+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
      "link": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T11:00:21+00:00",
+     "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades"
     }
    ]
   },
@@ -8167,82 +8172,214 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-22T13:43:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
      "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-sees-btc-yield-decline-134300091.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T13:43:00+00:00",
+     "title": "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?"
     },
     {
-     "time": "2026-12-22T13:30:12+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales",
      "link": "https://www.trefis.com/stock/hood/articles/637371/robinhood-stock-trades-like-bitcoin-crypto-is-9-of-sales/2026-12-22?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T13:30:12+00:00",
+     "title": "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales"
     },
     {
-     "time": "2026-12-22T12:02:03+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Bitmine\u2019s $20 Billion Ethereum Buying Spree Is Over",
      "link": "https://thewolfden.substack.com/p/bitmines-20-billion-ethereum-buying?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T12:02:03+00:00",
+     "title": "Bitmine\u2019s $20 Billion Ethereum Buying Spree Is Over"
     },
     {
-     "time": "2026-12-22T11:17:22+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/22/will-strategy-keep-spending-more-on-buybacks-than-bitcoin-as-btc-trades-below-50000/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T11:17:22+00:00",
+     "title": "Will Strategy Keep Spending More on Buybacks Than Bitcoin as BTC Trades Below $50,000?"
     },
     {
-     "time": "2026-12-22T11:10:17+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
      "link": "https://www.trefis.com/stock/ant/articles/637284/anthropic-erased-its-index-jump-then-closed-down-4-spacex-fell-22-in-its-first-nasdaq-100/2026-12-22?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T11:10:17+00:00",
+     "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%"
     },
     {
-     "time": "2026-12-22T10:17:40+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "MARA Is Down 19% in a Month. What Will It Take to Get MARA Stock Back to $5?",
      "link": "https://www.tikr.com/blog/mara-stock-price-back-to-5-dollars?ref=yahoofinance&tlnk=yf-261222-9wrmccgg&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "macro"
      ],
-     "important": false
+     "time": "2026-12-22T10:17:40+00:00",
+     "title": "MARA Is Down 19% in a Month. What Will It Take to Get MARA Stock Back to $5?"
     },
     {
-     "time": "2026-12-22T09:49:23+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat",
      "link": "https://www.ccn.com/news/crypto/michael-saylor-rejects-bitcoin-migration-255b-faces-quantum-threat/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-22T09:49:23+00:00",
+     "title": "Michael Saylor Rejects Forced Bitcoin Migration as $255B Faces Quantum Threat"
     },
     {
-     "time": "2026-12-22T05:47:52+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring",
      "link": "https://beincrypto.com/bitmax-sells-bitcoin-treasury-stock-jumps/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "deal"
      ],
-     "important": false
+     "time": "2026-12-22T05:47:52+00:00",
+     "title": "Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 397.93,
+   "stop": 389.99,
+   "target": 405.87,
+   "risk_per_share": 7.94,
+   "shares": 6.0,
+   "position_usd": 2387.58,
+   "max_loss_usd": 47.64,
+   "tm_target_pct": 29.2,
+   "tm_stop_pct": 32.5,
+   "tm_neither_pct": 38.4,
+   "tm_green_pct": 47.5,
+   "tm_avg_r": -0.043,
+   "hist_fired": 33.0,
+   "hist_target": 11.0,
+   "hist_stop": 11.0,
+   "hist_close": 11.0,
+   "hist_avg_r": 0.005,
+   "verdict": "Close to a coin flip: target first 29.2 % vs stop first 32.5 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 400.0,
+   "r_multiple": 0.26,
+   "pnl_usd": 12.42,
+   "dollar_volume_to_1015": 1742882571.0,
+   "scan_hits": 111.0,
+   "seed": 19.0,
+   "run_at": "2026-12-24 01:35 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-23 17:38 UTC, after this entry",
+   "or_high": 395.98,
+   "or_low": 384.0,
+   "breakout_pct": 0.49,
+   "breakout_time": "10:00 AM",
+   "breakout_price": 396.62,
+   "rank": 3.0,
+   "candidates": 51.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "MU",
+   "name": "Micron Technology, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 775.05,
+   "stop": 764.49,
+   "target": 785.61,
+   "risk_per_share": 10.56,
+   "shares": 4.0,
+   "position_usd": 3100.2,
+   "max_loss_usd": 42.24,
+   "tm_target_pct": 45.0,
+   "tm_stop_pct": 53.9,
+   "tm_neither_pct": 1.1,
+   "tm_green_pct": 45.5,
+   "tm_avg_r": -0.09,
+   "hist_fired": 33.0,
+   "hist_target": 11.0,
+   "hist_stop": 11.0,
+   "hist_close": 11.0,
+   "hist_avg_r": 0.028,
+   "verdict": "Close to a coin flip: target first 45.0 % vs stop first 53.9 %.",
+   "actual_outcome": "stop",
+   "exit_time": "10:20",
+   "exit_price": 764.49,
+   "r_multiple": -1.0,
+   "pnl_usd": -42.24,
+   "dollar_volume_to_1015": 4817762137.0,
+   "scan_hits": 111.0,
+   "seed": 19.0,
+   "run_at": "2026-12-24 01:35 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-23 17:37 UTC, after this entry",
+   "or_high": 773.35,
+   "or_low": 755.64,
+   "breakout_pct": 0.22,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 776.39,
+   "rank": 2.0,
+   "candidates": 51.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp.",
+   "entry_time": "10:15 AM",
+   "entry": 158.56,
+   "stop": 153.45,
+   "target": 163.67,
+   "risk_per_share": 5.11,
+   "shares": 9.0,
+   "position_usd": 1427.04,
+   "max_loss_usd": 45.99,
+   "tm_target_pct": 11.9,
+   "tm_stop_pct": 15.6,
+   "tm_neither_pct": 72.5,
+   "tm_green_pct": 45.9,
+   "tm_avg_r": -0.054,
+   "hist_fired": 34.0,
+   "hist_target": 10.0,
+   "hist_stop": 15.0,
+   "hist_close": 9.0,
+   "hist_avg_r": -0.107,
+   "verdict": "Leans toward the stop: target first 11.9 % vs stop first 15.6 %.",
+   "actual_outcome": "flat at 3:55",
+   "exit_time": "15:55",
+   "exit_price": 156.04,
+   "r_multiple": -0.49,
+   "pnl_usd": -22.68,
+   "dollar_volume_to_1015": 11097908103.0,
+   "scan_hits": 111.0,
+   "seed": 19.0,
+   "run_at": "2026-12-24 01:35 UTC",
+   "note": "",
+   "news_before_entry": "no headlines found: Yahoo's feed now starts at 2026-12-23 19:41 UTC, after this entry",
+   "or_high": 154.88,
+   "or_low": 152.02,
+   "breakout_pct": 2.38,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 156.02,
+   "rank": 1.0,
+   "candidates": 51.0,
+   "rule": "v3",
+   "news": []
   }
  ]
 }
