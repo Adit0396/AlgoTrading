@@ -1706,5 +1706,45 @@
   ],
   "best": "Stop at range low",
   "best_pnl": -2445.3
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "LAURUSLABS",
+  "name": "Laurus Labs Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:10",
+  "pnl": -4904.55,
+  "wrong": "nothing flagged at entry",
+  "after": "was up 0.5R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2453.14
+   ]
+  ],
+  "avoided": [],
+  "skips": [],
+  "best": "Target 0.5R",
+  "best_pnl": 2453.14
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "PFC",
+  "name": "Power Finance Corporation Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:25",
+  "pnl": -4996.26,
+  "wrong": "Chased the breakout (1.02% above the range); Wide stop (risk 2.36% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
  }
 ]

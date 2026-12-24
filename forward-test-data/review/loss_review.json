@@ -1470,5 +1470,45 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "MU",
+  "name": "Micron Technology, Inc.",
+  "outcome": "stop",
+  "exit_time": "10:20",
+  "pnl": -42.24,
+  "wrong": "Ordinary volume (0.5x usual volume)",
+  "after": "stopped within 5 minutes",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if ordinary volume"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-23",
+  "symbol": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -22.68,
+  "wrong": "Chased the breakout (2.38% above the range); Wide stop (risk 3.22% of price); Big gap up (gapped up 2.4%)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]
