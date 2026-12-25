@@ -503,6 +503,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    51,
    111
+  ],
+  [
+   "'2026-12-24",
+   "'AAPL (Apple Inc.) not scored; AMD (Advanced Micro Devices, Inc.) stop; NVDA (NVIDIA Corporation) stop",
+   2,
+   0,
+   2,
+   0,
+   -98.01,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   118,
+   140
   ]
  ]
 }
