@@ -1,15 +1,5 @@
 {
-  "days": [
-    {
-      "date": "2026-12-24",
-      "picks": [
-        "JUBLINGREA",
-        "GMDCLTD",
-        "CLEAN"
-      ],
-      "pnl_inr": 3931.59
-    }
-  ],
+  "days": [],
   "charts_loaded": 495,
   "charts_failed": 1
 }
