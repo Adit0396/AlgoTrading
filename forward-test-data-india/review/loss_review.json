@@ -1746,5 +1746,62 @@
   ],
   "best": "Wait 15 minutes (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "GMDCLTD",
+  "name": "Gujarat Mineral Development Corporation Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -51.45,
+  "wrong": "Market falling at entry (index -0.41% since the open); Chased the breakout (6.63% above the range); Wide stop (risk 7.27% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2493.12
+   ],
+   [
+    "Exit at 12:00",
+    1492.05
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 2493.12
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "JUBLINGREA",
+  "name": "Jubilant Ingrevia Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -1004.15,
+  "wrong": "Market falling at entry (index -0.41% since the open); Chased the breakout (3.42% above the range); Wide stop (risk 4.97% of price); Big gap up (gapped up 10.0%)",
+  "after": "",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2497.54
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if big gap up"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 2497.54
  }
 ]

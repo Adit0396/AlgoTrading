@@ -1510,5 +1510,37 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "outcome": "stop",
+  "exit_time": "12:35",
+  "pnl": -48.33,
+  "wrong": "Ordinary volume (0.5x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if ordinary volume"
+  ],
+  "best": "Exit at 12:00",
+  "best_pnl": -33.75
+ },
+ {
+  "date": "2026-12-24",
+  "symbol": "NVDA",
+  "name": "NVIDIA Corporation",
+  "outcome": "stop",
+  "exit_time": "13:00",
+  "pnl": -49.68,
+  "wrong": "nothing flagged at entry",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [],
+  "best": "Exit at 12:00",
+  "best_pnl": -13.5
  }
 ]

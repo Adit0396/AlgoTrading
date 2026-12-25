@@ -479,4 +479,10 @@ date,strategy,trades,pnl,detail
 2026-12-23,sip,2,7978.09,"CGCL long +₹9,245.30; NATCOPHARM long -₹1,267.21; ICICILIFE long not triggered"
 2026-12-23,vwap,9,-2911.82,"9 flips; -₹2,911.82"
 2026-12-23,momentum,1,498.81,NIFTYBEES short +₹498.81 (first half hour -0.21%)
-2026-12-23,noise,0,0,stayed inside the noise area
+2026-12-23,noise,0,0.0,stayed inside the noise area
+2026-12-24,v2,3,3931.59,"JUBLINGREA -₹1,004.15; GMDCLTD -₹51.45; CLEAN +₹4,987.19"
+2026-12-24,learned,3,3931.59,Current rule: JUBLINGREA GMDCLTD CLEAN
+2026-12-24,sip,3,-4890.96,"JBMA short -₹1,856.03; OLECTRA short -₹1,849.31; UNITDSPR long -₹1,185.62"
+2026-12-24,vwap,4,2326.65,"4 flips; +₹2,326.65"
+2026-12-24,momentum,1,346.42,NIFTYBEES short +₹346.42 (first half hour -0.10%)
+2026-12-24,noise,2,1071.36,"NIFTYBEES short -₹328.32; NIFTYBEES short +₹1,399.68"
