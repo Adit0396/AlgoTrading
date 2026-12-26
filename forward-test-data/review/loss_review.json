@@ -1518,7 +1518,7 @@
   "outcome": "stop",
   "exit_time": "12:35",
   "pnl": -48.33,
-  "wrong": "Ordinary volume (0.5x usual volume)",
+  "wrong": "Ordinary volume (0.6x usual volume)",
   "after": "",
   "fixes": [],
   "avoided": [],
@@ -1535,11 +1535,13 @@
   "outcome": "stop",
   "exit_time": "13:00",
   "pnl": -49.68,
-  "wrong": "nothing flagged at entry",
+  "wrong": "Ordinary volume (0.9x usual volume)",
   "after": "",
   "fixes": [],
   "avoided": [],
-  "skips": [],
+  "skips": [
+   "skip if ordinary volume"
+  ],
   "best": "Exit at 12:00",
   "best_pnl": -13.5
  }
