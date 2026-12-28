@@ -1,5 +1,15 @@
 {
-  "days": [],
+  "days": [
+    {
+      "date": "2026-12-28",
+      "picks": [
+        "INOXWIND",
+        "GABRIEL",
+        "ITC"
+      ],
+      "pnl_inr": -940.97
+    }
+  ],
   "charts_loaded": 495,
   "charts_failed": 1
 }

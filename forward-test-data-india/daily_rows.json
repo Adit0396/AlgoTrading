@@ -635,6 +635,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    30,
    60
+  ],
+  [
+   "'2026-12-28",
+   "'GABRIEL (Gabriel India Ltd.) closed 3:15; INOXWIND (Inox Wind Ltd.) closed 3:15; ITC (ITC Ltd.) target",
+   3,
+   1,
+   0,
+   2,
+   -940.97,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   7,
+   30
   ]
  ]
 }
