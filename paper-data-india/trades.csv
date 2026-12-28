@@ -41,3 +41,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-24,JBMA,JBM Auto Ltd.,87.13,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-24,OLECTRA,Olectra Greentech Ltd.,20.35,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-24,UNITDSPR,United Spirits Ltd.,15.45,order,09:33,1341.0,1345.1,1333.0,12,1341.67,10:16,1332.33,11:44,stop,0.05,-112.04,17.04,-129.08,stop,-129.08
+2026-12-28,JUBLFOOD,Jubilant Foodworks Ltd.,20.61,order,09:33,413.8,415.05,410.65,31,414.01,11:14,410.44,13:24,stop,0.05,-110.43,13.57,-124.0,stop,-124.0
+2026-12-28,OLECTRA,Olectra Greentech Ltd.,44.84,skip: already broke out before the alert,09:33,,,,,,,,,,,,,,,
+2026-12-28,TENNIND,Tenneco Clean Air India Ltd.,11.5,order,09:33,473.65,475.1,469.65,25,474.24,10:18,469.42,10:30,stop,0.124,-120.55,12.52,-133.07,stop,-133.07
