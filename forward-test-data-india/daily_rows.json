@@ -647,6 +647,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    7,
    30
+  ],
+  [
+   "'2026-12-29",
+   "'BOSCHLTD (Bosch Ltd.) stop; HSCL (Himadri Speciality Chemical Ltd.) stop; ICICIBANK (ICICI Bank Ltd.) stop",
+   3,
+   0,
+   3,
+   0,
+   -11561.33,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   65,
+   92
   ]
  ]
 }
