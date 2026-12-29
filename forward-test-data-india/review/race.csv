@@ -486,3 +486,9 @@ date,strategy,trades,pnl,detail
 2026-12-24,vwap,4,2326.65,"4 flips; +₹2,326.65"
 2026-12-24,momentum,1,346.42,NIFTYBEES short +₹346.42 (first half hour -0.10%)
 2026-12-24,noise,2,1071.36,"NIFTYBEES short -₹328.32; NIFTYBEES short +₹1,399.68"
+2026-12-28,v2,3,-940.97,"INOXWIND -₹1,302.77; GABRIEL -₹1,255.80; ITC +₹1,617.60"
+2026-12-28,learned,3,-940.97,Current rule: INOXWIND GABRIEL ITC
+2026-12-28,sip,3,-5058.94,"OLECTRA long -₹1,878.71; JUBLFOOD long -₹1,506.55; TENNIND long -₹1,673.68"
+2026-12-28,vwap,14,-2219.73,"14 flips; -₹2,219.73"
+2026-12-28,momentum,1,-501.95,NIFTYBEES short -₹501.95 (first half hour -0.13%)
+2026-12-28,noise,0,0,stayed inside the noise area

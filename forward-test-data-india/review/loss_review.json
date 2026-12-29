@@ -1803,5 +1803,52 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 2497.54
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "GABRIEL",
+  "name": "Gabriel India Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -1255.8,
+  "wrong": "Market falling at entry (index -0.39% since the open); Chased the breakout (2.48% above the range); Wide stop (risk 3.70% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "INOXWIND",
+  "name": "Inox Wind Ltd.",
+  "outcome": "flat at 3:15",
+  "exit_time": "15:15",
+  "pnl": -1302.77,
+  "wrong": "Market falling at entry (index -0.39% since the open); Chased the breakout (0.90% above the range); Wide stop (risk 2.57% of price)",
+  "after": "",
+  "fixes": [
+   [
+    "Target 0.5R",
+    2499.91
+   ]
+  ],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 2499.91
  }
 ]

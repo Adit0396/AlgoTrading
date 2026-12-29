@@ -479,3 +479,9 @@ date,strategy,trades,pnl,detail
 2026-12-23,vwap,7,24.1,7 flips; +$24.10
 2026-12-23,momentum,1,8.16,SPY long +$8.16 (first half hour +0.34%)
 2026-12-23,noise,1,-12.9,SPY long -$12.90
+2026-12-28,v2,3,37.09,MU -$3.60; NVDA +$48.62; SNDK -$7.93
+2026-12-28,learned,3,37.09,Current rule: MU NVDA SNDK
+2026-12-28,sip,3,-90.39,BEP long -$16.09; SHAK short -$24.37; USAR short -$49.93
+2026-12-28,vwap,11,-16.47,11 flips; -$16.47
+2026-12-28,momentum,1,-0.54,SPY short -$0.54 (first half hour -0.54%)
+2026-12-28,noise,0,0,stayed inside the noise area

@@ -1544,5 +1544,54 @@
   ],
   "best": "Exit at 12:00",
   "best_pnl": -13.5
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "MU",
+  "name": "Micron Technology, Inc.",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -3.6,
+  "wrong": "Chased the breakout (1.03% above the range); Wide stop (risk 1.90% of price); Ordinary volume (0.7x usual volume)",
+  "after": "",
+  "fixes": [
+   [
+    "Buy the pullback",
+    39.54
+   ],
+   [
+    "Wait 15 minutes",
+    3.4
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": 39.54
+ },
+ {
+  "date": "2026-12-28",
+  "symbol": "SNDK",
+  "name": "Sandisk Corporation",
+  "outcome": "flat at 3:55",
+  "exit_time": "15:55",
+  "pnl": -7.93,
+  "wrong": "Chased the breakout (3.48% above the range); Wide stop (risk 4.36% of price); Ordinary volume (0.9x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]
