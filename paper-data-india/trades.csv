@@ -44,3 +44,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-28,JUBLFOOD,Jubilant Foodworks Ltd.,20.61,order,09:33,413.8,415.05,410.65,31,414.01,11:14,410.44,13:24,stop,0.05,-110.43,13.57,-124.0,stop,-124.0
 2026-12-28,OLECTRA,Olectra Greentech Ltd.,44.84,skip: already broke out before the alert,09:33,,,,,,,,,,,,,,,
 2026-12-28,TENNIND,Tenneco Clean Air India Ltd.,11.5,order,09:33,473.65,475.1,469.65,25,474.24,10:18,469.42,10:30,stop,0.124,-120.55,12.52,-133.07,stop,-133.07
+2026-12-29,IIFL,IIFL Finance Ltd.,4.12,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-29,TATACONSUM,Tata Consumer Products Ltd.,12.59,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2026-12-29,TENNIND,Tenneco Clean Air India Ltd.,4.29,order,09:33,520.75,522.35,515.75,20,,,,,not triggered,,,,,not triggered,0.0
