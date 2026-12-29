@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-29",
+ "published_min": 573,
+ "published_utc": "2026-12-29T04:02:29",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "TATACONSUM",
+   "name": "Tata Consumer Products Ltd.",
+   "rel_vol": 12.59,
+   "range_high": 1088.5999755859375,
+   "range_low": 1064.5,
+   "open": 1082.699951171875,
+   "atr": 24.4,
+   "status": "skip: range fell (would be a short)"
+  },
+  {
+   "symbol": "TENNIND",
+   "name": "Tenneco Clean Air India Ltd.",
+   "rel_vol": 4.29,
+   "range_high": 520.75,
+   "range_low": 508.04998779296875,
+   "open": 508.04998779296875,
+   "atr": 19.92,
+   "trigger": 520.75,
+   "limit": 522.35,
+   "stop": 515.75,
+   "qty": 20,
+   "value": 10415,
+   "risk": 100,
+   "status": "order"
+  },
+  {
+   "symbol": "IIFL",
+   "name": "IIFL Finance Ltd.",
+   "rel_vol": 4.12,
+   "range_high": 500.3999938964844,
+   "range_low": 485.54998779296875,
+   "open": 496.04998779296875,
+   "atr": 23.42,
+   "status": "skip: range fell (would be a short)"
+  }
+ ],
+ "live": {
+  "symbol": "TENNIND",
+  "name": "Tenneco Clean Air India Ltd.",
+  "qty": 4,
+  "trigger": 520.75,
+  "limit": 522.35,
+  "stop": 515.75,
+  "value": 2083,
+  "risk": 20
+ },
+ "alert": "LIVE (Rs 1,000 account) ORB 2026-12-29, 09:33 IST\nBUY TENNIND 4 sh, Intraday, SL: trigger 520.75, limit 522.35. Once filled: SELL SL-M trigger 515.75. Close by 3:15 PM IST. About Rs 2083 of stock, Rs 20 at risk."
+}
