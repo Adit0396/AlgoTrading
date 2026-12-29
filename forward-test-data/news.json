@@ -3053,5 +3053,76 @@
    }
   ],
   "NVDA": []
+ },
+ "2026-12-28": {
+  "MU": [],
+  "NVDA": [],
+  "SNDK": [
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-slide-pentagon-removes-144108446.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T14:41:08+00:00",
+    "title": "Memory stocks slide as Pentagon removes China\u2019s CXMT from Section 1260H list"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T14:27:15+00:00",
+    "title": "How Moderna stock soared 750% to become the S&P 500's top performer"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://247wallst.com/investing/2026/12/28/sandisk-is-down-39-since-october-and-bnp-says-flash-has-further-to-fall/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [
+     "earnings"
+    ],
+    "time": "2026-12-28T13:52:48+00:00",
+    "title": "Sandisk Is Down 39% Since October, and BNP Says Flash Has Further to Fall"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-sandisk-stock-132122529.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T13:21:22+00:00",
+    "title": "Wells Fargo Cuts Sandisk Stock Target to $100 Despite $88.9 Billion Backlog"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.trefis.com/stock/sndk/articles/638923/sandisk-sndk-stock-s-fall-bargain-or-warning/2026-12-28?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T12:52:13+00:00",
+    "title": "Sandisk (SNDK) Stock's Fall: Bargain Or Warning?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/28/dell-is-the-3rd-best-performing-s-and-p-500-stock-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T12:50:02+00:00",
+    "title": "Dell Is the 3rd Best-Performing S&P 500 Stock in 2026. Can It Repeat in 2027?"
+   },
+   {
+    "important": false,
+    "kind": "headline",
+    "link": "https://www.fool.com/investing/2026/12/28/is-sandisk-too-late-to-buy-after-its-195-run-in-2026/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "tags": [],
+    "time": "2026-12-28T12:20:02+00:00",
+    "title": "Is Sandisk Too Late to Buy After Its 195% Run in 2026?"
+   }
+  ]
  }
 }
