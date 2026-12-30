@@ -1518,7 +1518,7 @@
   "outcome": "stop",
   "exit_time": "12:35",
   "pnl": -48.33,
-  "wrong": "Ordinary volume (0.6x usual volume)",
+  "wrong": "Ordinary volume (0.5x usual volume)",
   "after": "",
   "fixes": [],
   "avoided": [],
@@ -1593,5 +1593,24 @@
   ],
   "best": "Buy the pullback (no trade)",
   "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "META",
+  "name": "Meta Platforms, Inc.",
+  "outcome": "stop",
+  "exit_time": "11:00",
+  "pnl": -13.98,
+  "wrong": "Market falling at entry (index -0.10% since the open); Fresh breakout (broke out at 10:15); Ordinary volume (0.3x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -12.66
  }
 ]

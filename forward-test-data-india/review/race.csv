@@ -491,4 +491,10 @@ date,strategy,trades,pnl,detail
 2026-12-28,sip,3,-5058.94,"OLECTRA long -₹1,878.71; JUBLFOOD long -₹1,506.55; TENNIND long -₹1,673.68"
 2026-12-28,vwap,14,-2219.73,"14 flips; -₹2,219.73"
 2026-12-28,momentum,1,-501.95,NIFTYBEES short -₹501.95 (first half hour -0.13%)
-2026-12-28,noise,0,0,stayed inside the noise area
+2026-12-28,noise,0,0.0,stayed inside the noise area
+2026-12-29,v2,3,-11561.33,"HSCL -₹4,981.08; BOSCHLTD -₹5,000.00; ICICIBANK -₹1,580.25"
+2026-12-29,learned,3,-11561.33,Current rule: HSCL BOSCHLTD ICICIBANK
+2026-12-29,sip,1,-2409.7,"TATACONSUM short not triggered; TENNIND long not triggered; IIFL short -₹2,409.70"
+2026-12-29,vwap,5,3026.77,"5 flips; +₹3,026.77"
+2026-12-29,momentum,1,679.02,NIFTYBEES long +₹679.02 (first half hour +0.13%)
+2026-12-29,noise,1,920.08,NIFTYBEES short +₹920.08

@@ -1850,5 +1850,66 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 2499.91
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "BOSCHLTD",
+  "name": "Bosch Ltd.",
+  "outcome": "stop",
+  "exit_time": "13:45",
+  "pnl": -5000.0,
+  "wrong": "Chased the breakout (0.71% above the range); Wide stop (risk 2.19% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "HSCL",
+  "name": "Himadri Speciality Chemical Ltd.",
+  "outcome": "stop",
+  "exit_time": "10:45",
+  "pnl": -4981.08,
+  "wrong": "Chased the breakout (3.03% above the range); Wide stop (risk 4.15% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": -4981.08
+ },
+ {
+  "date": "2026-12-29",
+  "symbol": "ICICIBANK",
+  "name": "ICICI Bank Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:25",
+  "pnl": -1580.25,
+  "wrong": "Already fading (0.5R below its high); Ordinary volume (0.8x usual volume)",
+  "after": "was up 0.5R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    788.62
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if already fading",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 788.62
  }
 ]
