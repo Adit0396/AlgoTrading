@@ -1,0 +1,1271 @@
+date,market,strategy,trades,gross_pct,cost_pct,net_pct,detail
+2026-10-23,in,hold,0,-0.6489,0.0,-0.6489,close to close
+2026-10-23,in,momentum,1,0.035,0.0733,-0.0383,long
+2026-10-23,in,noise,1,-0.3773,0.0733,-0.4506,short back inside
+2026-10-23,in,orb,1,0.7332,0.0733,0.6599,short close
+2026-10-23,in,vwap,8,0.3399,0.5868,-0.2469,8 flips
+2026-10-23,us,hold,0,-0.5327,0.0,-0.5327,close to close
+2026-10-23,us,momentum,1,0.0776,0.05,0.0276,short
+2026-10-23,us,noise,0,0,0.0,0.0,stayed inside
+2026-10-23,us,orb,1,-0.2359,0.05,-0.2859,long stop
+2026-10-23,us,vwap,7,-0.1499,0.35,-0.4999,7 flips
+2026-10-26,in,hold,0,0.8475,0.0,0.8475,close to close
+2026-10-26,in,momentum,1,-0.0077,0.0733,-0.0811,short
+2026-10-26,in,noise,3,-0.3317,0.22,-0.5518,"long back inside, long back inside, long closed at bell"
+2026-10-26,in,orb,1,0.7183,0.0733,0.645,long close
+2026-10-26,in,vwap,8,0.2621,0.5868,-0.3247,8 flips
+2026-10-26,jp,hold,0,-0.7193,0.0,-0.7193,close to close
+2026-10-26,jp,momentum,1,-0.2614,0.18,-0.4414,long
+2026-10-26,jp,noise,0,0,0.0,0.0,stayed inside
+2026-10-26,jp,orb,1,-0.9623,0.18,-1.1423,long stop
+2026-10-26,jp,vwap,12,-0.9198,2.16,-3.0798,12 flips
+2026-10-26,uk,hold,0,0.8851,0.0,0.8851,close to close
+2026-10-26,uk,momentum,1,0.0859,0.14,-0.0541,long
+2026-10-26,uk,noise,0,0,0.0,0.0,stayed inside
+2026-10-26,uk,orb,1,0.2102,0.14,0.0702,long close
+2026-10-26,uk,vwap,19,-0.7533,2.66,-3.4133,19 flips
+2026-10-26,us,hold,0,0.6994,0.0,0.6994,close to close
+2026-10-26,us,momentum,1,-0.0235,0.05,-0.0735,long
+2026-10-26,us,noise,2,0.0118,0.1,-0.0882,"long back inside, long closed at bell"
+2026-10-26,us,orb,1,0.0726,0.05,0.0226,long close
+2026-10-26,us,vwap,12,-0.4724,0.6,-1.0724,12 flips
+2026-10-27,hk,hold,0,-0.9213,0.0,-0.9213,close to close
+2026-10-27,hk,momentum,1,0.0,0.19,-0.19,short
+2026-10-27,hk,noise,3,-0.1682,0.57,-0.7382,"short back inside, short back inside, short closed at bell"
+2026-10-27,hk,orb,1,0.5882,0.19,0.3982,short close
+2026-10-27,hk,vwap,8,-0.2494,1.52,-1.7694,8 flips
+2026-10-27,in,hold,0,0.0077,0.0,0.0077,close to close
+2026-10-27,in,momentum,1,-0.077,0.0733,-0.1504,long
+2026-10-27,in,noise,0,0,0.0,0.0,stayed inside
+2026-10-27,in,orb,1,-0.4812,0.0733,-0.5546,long stop
+2026-10-27,in,vwap,16,-0.2233,1.1736,-1.3969,16 flips
+2026-10-27,jp,hold,0,1.5261,0.0,1.5261,close to close
+2026-10-27,jp,momentum,1,-0.0607,0.18,-0.2407,long
+2026-10-27,jp,noise,1,-0.4077,0.18,-0.5877,long back inside
+2026-10-27,jp,orb,1,-0.545,0.18,-0.725,long stop
+2026-10-27,jp,vwap,17,-2.1215,3.06,-5.1815,17 flips
+2026-10-27,uk,hold,0,-0.7248,0.0,-0.7248,close to close
+2026-10-27,uk,momentum,1,0.0384,0.14,-0.1016,short
+2026-10-27,uk,noise,1,-0.1475,0.14,-0.2875,short back inside
+2026-10-27,uk,orb,1,-0.0192,0.14,-0.1592,long close
+2026-10-27,uk,vwap,10,-0.3771,1.4,-1.7771,10 flips
+2026-10-27,us,hold,0,0.5874,0.0,0.5874,close to close
+2026-10-27,us,momentum,1,-0.0558,0.05,-0.1058,long
+2026-10-27,us,noise,1,-0.1622,0.05,-0.2122,long back inside
+2026-10-27,us,orb,1,-0.261,0.05,-0.311,short stop
+2026-10-27,us,vwap,3,-0.0028,0.15,-0.1528,3 flips
+2026-10-28,hk,hold,0,0.5072,0.0,0.5072,close to close
+2026-10-28,hk,momentum,1,-0.084,0.19,-0.274,long
+2026-10-28,hk,noise,0,0,0.0,0.0,stayed inside
+2026-10-28,hk,orb,1,-0.2517,0.19,-0.4417,long close
+2026-10-28,hk,vwap,11,-0.6739,2.09,-2.7639,11 flips
+2026-10-28,in,hold,0,0.0308,0.0,0.0308,close to close
+2026-10-28,in,momentum,1,-0.0386,0.0733,-0.1119,short
+2026-10-28,in,noise,0,0,0.0,0.0,stayed inside
+2026-10-28,in,orb,1,-0.5096,0.0733,-0.583,short stop
+2026-10-28,in,vwap,6,0.7801,0.4401,0.34,6 flips
+2026-10-28,jp,hold,0,1.2451,0.0,1.2451,close to close
+2026-10-28,jp,momentum,1,-0.03,0.18,-0.21,long
+2026-10-28,jp,noise,0,0,0.0,0.0,stayed inside
+2026-10-28,jp,orb,1,-0.5109,0.18,-0.6909,short stop
+2026-10-28,jp,vwap,16,-1.4692,2.88,-4.3492,16 flips
+2026-10-28,uk,hold,0,-0.0384,0.0,-0.0384,close to close
+2026-10-28,uk,momentum,1,0.0192,0.14,-0.1208,short
+2026-10-28,uk,noise,1,-0.1543,0.14,-0.2943,short back inside
+2026-10-28,uk,orb,1,-0.2657,0.14,-0.4057,short stop
+2026-10-28,uk,vwap,15,-0.1059,2.1,-2.2059,15 flips
+2026-10-28,us,hold,0,0.3417,0.0,0.3417,close to close
+2026-10-28,us,momentum,1,0.2024,0.05,0.1524,long
+2026-10-28,us,noise,0,0,0.0,0.0,stayed inside
+2026-10-28,us,orb,1,-0.2572,0.05,-0.3072,short stop
+2026-10-28,us,vwap,15,-0.4956,0.75,-1.2456,15 flips
+2026-10-29,hk,hold,0,-0.6728,0.0,-0.6728,close to close
+2026-10-29,hk,momentum,1,-0.3376,0.19,-0.5276,long
+2026-10-29,hk,noise,0,0,0.0,0.0,stayed inside
+2026-10-29,hk,orb,1,-0.0847,0.19,-0.2747,short close
+2026-10-29,hk,vwap,14,-0.8397,2.66,-3.4997,14 flips
+2026-10-29,in,hold,0,0.7322,0.0,0.7322,close to close
+2026-10-29,in,momentum,1,-0.1375,0.0733,-0.2109,long
+2026-10-29,in,noise,2,-0.2404,0.1467,-0.3871,"long back inside, long closed at bell"
+2026-10-29,in,orb,1,0.6159,0.0733,0.5425,long close
+2026-10-29,in,vwap,3,0.5309,0.22,0.3108,3 flips
+2026-10-29,jp,hold,0,0.8248,0.0,0.8248,close to close
+2026-10-29,jp,momentum,1,-0.0595,0.18,-0.2395,long
+2026-10-29,jp,noise,1,-0.4302,0.18,-0.6102,long back inside
+2026-10-29,jp,orb,1,-0.6398,0.18,-0.8198,long stop
+2026-10-29,jp,vwap,7,-0.7015,1.26,-1.9615,7 flips
+2026-10-29,uk,hold,0,0.2883,0.0,0.2883,close to close
+2026-10-29,uk,momentum,1,0.0,0.14,-0.14,long
+2026-10-29,uk,noise,3,-0.4865,0.42,-0.9065,"long back inside, long back inside, long back inside"
+2026-10-29,uk,orb,1,-0.2485,0.14,-0.3885,long close
+2026-10-29,uk,vwap,17,-1.0295,2.38,-3.4095,17 flips
+2026-10-29,us,hold,0,-0.3651,0.0,-0.3651,close to close
+2026-10-29,us,momentum,1,-0.1705,0.05,-0.2205,short
+2026-10-29,us,noise,0,0,0.0,0.0,stayed inside
+2026-10-29,us,orb,1,-0.3247,0.05,-0.3747,long stop
+2026-10-29,us,vwap,14,-0.8097,0.7,-1.5097,14 flips
+2026-10-30,hk,hold,0,-0.8467,0.0,-0.8467,close to close
+2026-10-30,hk,momentum,1,0.0853,0.19,-0.1047,short
+2026-10-30,hk,noise,0,0,0.0,0.0,stayed inside
+2026-10-30,hk,orb,1,0.4288,0.19,0.2388,long close
+2026-10-30,hk,vwap,5,0.6917,0.95,-0.2583,5 flips
+2026-10-30,in,hold,0,0.57,0.0,0.57,close to close
+2026-10-30,in,momentum,1,0.0571,0.0733,-0.0163,long
+2026-10-30,in,noise,0,0,0.0,0.0,stayed inside
+2026-10-30,in,orb,1,-0.4018,0.0733,-0.4752,short stop
+2026-10-30,in,vwap,8,0.2596,0.5868,-0.3272,8 flips
+2026-10-30,jp,hold,0,-2.3204,0.0,-2.3204,close to close
+2026-10-30,jp,momentum,1,-0.0152,0.18,-0.1952,short
+2026-10-30,jp,noise,2,0.0913,0.36,-0.2687,"short back inside, short closed at bell"
+2026-10-30,jp,orb,1,0.8006,0.18,0.6206,short close
+2026-10-30,jp,vwap,7,-0.5278,1.26,-1.7878,7 flips
+2026-10-30,uk,hold,0,0.115,0.0,0.115,close to close
+2026-10-30,uk,momentum,1,0.115,0.14,-0.025,long
+2026-10-30,uk,noise,0,0,0.0,0.0,stayed inside
+2026-10-30,uk,orb,1,0.0354,0.14,-0.1046,short close
+2026-10-30,uk,vwap,15,-0.9427,2.1,-3.0427,15 flips
+2026-10-30,us,hold,0,-1.7959,0.0,-1.7959,close to close
+2026-10-30,us,momentum,1,-0.3786,0.05,-0.4286,short
+2026-10-30,us,noise,2,0.1396,0.1,0.0396,"short back inside, short closed at bell"
+2026-10-30,us,orb,1,0.3797,0.05,0.3297,short close
+2026-10-30,us,vwap,10,-0.0813,0.5,-0.5813,10 flips
+2026-11-02,hk,hold,0,0.3416,0.0,0.3416,close to close
+2026-11-02,hk,momentum,1,-0.085,0.19,-0.275,long
+2026-11-02,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-02,hk,orb,1,-1.0161,0.19,-1.2061,long stop
+2026-11-02,hk,vwap,8,-0.5955,1.52,-2.1155,8 flips
+2026-11-02,in,hold,0,1.2781,0.0,1.2781,close to close
+2026-11-02,in,momentum,1,0.2145,0.0733,0.1412,long
+2026-11-02,in,noise,1,0.0527,0.0733,-0.0206,long back inside
+2026-11-02,in,orb,1,-0.2787,0.0733,-0.3521,long stop
+2026-11-02,in,vwap,10,-0.143,0.7335,-0.8765,10 flips
+2026-11-02,jp,hold,0,-0.0305,0.0,-0.0305,close to close
+2026-11-02,jp,momentum,1,-0.2734,0.18,-0.4534,long
+2026-11-02,jp,noise,1,-0.3776,0.18,-0.5576,long back inside
+2026-11-02,jp,orb,1,-0.1976,0.18,-0.3776,long close
+2026-11-02,jp,vwap,10,-0.321,1.8,-2.121,10 flips
+2026-11-02,uk,hold,0,0.2488,0.0,0.2488,close to close
+2026-11-02,uk,momentum,1,-0.0382,0.14,-0.1782,short
+2026-11-02,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-02,uk,orb,1,0.4219,0.14,0.2819,long close
+2026-11-02,uk,vwap,8,0.3537,1.12,-0.7663,8 flips
+2026-11-02,us,hold,0,-0.4724,0.0,-0.4724,close to close
+2026-11-02,us,momentum,1,-0.2811,0.05,-0.3311,long
+2026-11-02,us,noise,1,0.071,0.05,0.021,long back inside
+2026-11-02,us,orb,1,-0.2104,0.05,-0.2604,long stop
+2026-11-02,us,vwap,4,1.3067,0.2,1.1067,4 flips
+2026-11-03,hk,hold,0,0.5106,0.0,0.5106,close to close
+2026-11-03,hk,momentum,1,0.0,0.19,-0.19,long
+2026-11-03,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-03,hk,orb,1,-0.1691,0.19,-0.3591,long close
+2026-11-03,hk,vwap,6,-0.2542,1.14,-1.3942,6 flips
+2026-11-03,in,hold,0,1.5023,0.0,1.5023,close to close
+2026-11-03,in,momentum,1,0.126,0.0733,0.0526,long
+2026-11-03,in,noise,1,0.4647,0.0733,0.3913,long closed at bell
+2026-11-03,in,orb,1,0.3751,0.0733,0.3018,long close
+2026-11-03,in,vwap,1,0.6705,0.0733,0.5972,1 flips
+2026-11-03,uk,hold,0,-1.0693,0.0,-1.0693,close to close
+2026-11-03,uk,momentum,1,0.2119,0.14,0.0719,short
+2026-11-03,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-03,uk,orb,1,-0.3847,0.14,-0.5247,short stop
+2026-11-03,uk,vwap,12,-0.1183,1.68,-1.7983,12 flips
+2026-11-03,us,hold,0,0.3018,0.0,0.3018,close to close
+2026-11-03,us,momentum,1,-0.0106,0.05,-0.0606,long
+2026-11-03,us,noise,3,-0.0566,0.15,-0.2066,"long back inside, long back inside, long back inside"
+2026-11-03,us,orb,1,-0.0093,0.05,-0.0593,long close
+2026-11-03,us,vwap,6,-0.016,0.3,-0.316,6 flips
+2026-11-04,hk,hold,0,1.5241,0.0,1.5241,close to close
+2026-11-04,hk,momentum,1,0.0833,0.19,-0.1067,short
+2026-11-04,hk,noise,1,0.7563,0.19,0.5663,long closed at bell
+2026-11-04,hk,orb,1,-0.5106,0.19,-0.7006,short stop
+2026-11-04,hk,vwap,7,1.3582,1.33,0.0282,7 flips
+2026-11-04,in,hold,0,0.9436,0.0,0.9436,close to close
+2026-11-04,in,momentum,1,0.044,0.0733,-0.0293,long
+2026-11-04,in,noise,2,-0.2863,0.1467,-0.433,"long back inside, long closed at bell"
+2026-11-04,in,orb,1,0.0037,0.0733,-0.0697,long close
+2026-11-04,in,vwap,7,0.1036,0.5134,-0.4098,7 flips
+2026-11-04,jp,hold,0,-1.5689,0.0,-1.5689,close to close
+2026-11-04,jp,momentum,1,-0.186,0.18,-0.366,short
+2026-11-04,jp,noise,4,0.2836,0.72,-0.4364,"short back inside, short back inside, short back inside, short closed at bell"
+2026-11-04,jp,orb,1,0.3085,0.18,0.1285,short close
+2026-11-04,jp,vwap,2,4.6031,0.36,4.2431,2 flips
+2026-11-04,uk,hold,0,1.7159,0.0,1.7159,close to close
+2026-11-04,uk,momentum,1,0.1374,0.14,-0.0026,short
+2026-11-04,uk,noise,1,1.4808,0.14,1.3408,long closed at bell
+2026-11-04,uk,orb,1,1.4418,0.14,1.3018,long close
+2026-11-04,uk,vwap,2,1.7214,0.28,1.4414,2 flips
+2026-11-04,us,hold,0,1.6331,0.0,1.6331,close to close
+2026-11-04,us,momentum,1,-0.1524,0.05,-0.2024,long
+2026-11-04,us,noise,2,-0.6486,0.1,-0.7486,"long back inside, long closed at bell"
+2026-11-04,us,orb,1,-0.168,0.05,-0.218,long close
+2026-11-04,us,vwap,9,-1.1314,0.45,-1.5814,9 flips
+2026-11-05,au,hold,0,2.5187,0.0,2.5187,close to close
+2026-11-05,au,momentum,1,0.1855,0.19,-0.0045,long
+2026-11-05,au,noise,3,-0.1129,0.57,-0.6829,"long back inside, long back inside, long closed at bell"
+2026-11-05,au,orb,1,-0.2734,0.19,-0.4634,long stop
+2026-11-05,au,vwap,7,0.261,1.33,-1.069,7 flips
+2026-11-05,hk,hold,0,4.0033,0.0,4.0033,close to close
+2026-11-05,hk,momentum,1,0.2412,0.19,0.0512,long
+2026-11-05,hk,noise,1,0.9717,0.19,0.7817,long closed at bell
+2026-11-05,hk,orb,1,0.89,0.19,0.7,long close
+2026-11-05,hk,vwap,1,1.8791,0.19,1.6891,1 flips
+2026-11-05,in,hold,0,2.4047,0.0,2.4047,close to close
+2026-11-05,in,momentum,1,-0.1037,0.0733,-0.177,long
+2026-11-05,in,noise,2,-0.1221,0.1467,-0.2688,"long back inside, long closed at bell"
+2026-11-05,in,orb,1,0.5616,0.0733,0.4882,long close
+2026-11-05,in,vwap,11,-0.0116,0.8068,-0.8184,11 flips
+2026-11-05,jp,hold,0,-1.3928,0.0,-1.3928,close to close
+2026-11-05,jp,momentum,1,0.5206,0.18,0.3406,long
+2026-11-05,jp,noise,1,0.1097,0.18,-0.0703,short closed at bell
+2026-11-05,jp,orb,1,1.7122,0.18,1.5322,short close
+2026-11-05,jp,vwap,4,1.6631,0.72,0.9431,4 flips
+2026-11-05,uk,hold,0,-0.5104,0.0,-0.5104,close to close
+2026-11-05,uk,momentum,1,-0.2473,0.14,-0.3873,long
+2026-11-05,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-05,uk,orb,1,1.3843,0.14,1.2443,short close
+2026-11-05,uk,vwap,13,0.6434,1.82,-1.1766,13 flips
+2026-11-05,us,hold,0,-4.3822,0.0,-4.3822,close to close
+2026-11-05,us,momentum,1,0.2829,0.05,0.2329,short
+2026-11-05,us,noise,1,2.7847,0.05,2.7347,short closed at bell
+2026-11-05,us,orb,1,3.02,0.05,2.97,short close
+2026-11-05,us,vwap,1,3.819,0.05,3.769,1 flips
+2026-11-06,au,hold,0,-0.5802,0.0,-0.5802,close to close
+2026-11-06,au,momentum,1,-0.0994,0.19,-0.2894,short
+2026-11-06,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-06,au,orb,1,0.3614,0.19,0.1714,long close
+2026-11-06,au,vwap,9,0.0025,1.71,-1.7075,9 flips
+2026-11-06,hk,hold,0,-1.2831,0.0,-1.2831,close to close
+2026-11-06,hk,momentum,1,-0.2443,0.19,-0.4343,short
+2026-11-06,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-06,hk,orb,1,-0.2431,0.19,-0.4331,long close
+2026-11-06,hk,vwap,6,-0.1622,1.14,-1.3022,6 flips
+2026-11-06,in,hold,0,1.754,0.0,1.754,close to close
+2026-11-06,in,momentum,1,0.2928,0.0733,0.2195,long
+2026-11-06,in,noise,1,1.1781,0.0733,1.1048,long closed at bell
+2026-11-06,in,orb,1,1.6594,0.0733,1.5861,long close
+2026-11-06,in,vwap,8,0.9311,0.5868,0.3443,8 flips
+2026-11-06,jp,hold,0,-6.199,0.0,-6.199,close to close
+2026-11-06,jp,momentum,1,0.1337,0.18,-0.0463,short
+2026-11-06,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-06,jp,orb,1,-1.2189,0.18,-1.3989,long stop
+2026-11-06,jp,vwap,14,-3.781,2.52,-6.301,14 flips
+2026-11-06,uk,hold,0,-0.9155,0.0,-0.9155,close to close
+2026-11-06,uk,momentum,1,-0.0963,0.14,-0.2363,short
+2026-11-06,uk,noise,3,-0.4861,0.42,-0.9061,"short back inside, short back inside, short back inside"
+2026-11-06,uk,orb,1,-0.4244,0.14,-0.5644,long stop
+2026-11-06,uk,vwap,8,0.6255,1.12,-0.4945,8 flips
+2026-11-06,us,hold,0,0.3015,0.0,0.3015,close to close
+2026-11-06,us,momentum,1,-0.3564,0.05,-0.4064,long
+2026-11-06,us,noise,1,-0.4767,0.05,-0.5267,long back inside
+2026-11-06,us,orb,1,-0.7035,0.05,-0.7535,long close
+2026-11-06,us,vwap,12,-0.7879,0.6,-1.3879,12 flips
+2026-11-09,au,hold,0,0.4843,0.0,0.4843,close to close
+2026-11-09,au,momentum,1,-0.0371,0.19,-0.2271,short
+2026-11-09,au,noise,1,-0.0124,0.19,-0.2024,short back inside
+2026-11-09,au,orb,1,-0.2355,0.19,-0.4255,short stop
+2026-11-09,au,vwap,5,0.657,0.95,-0.293,5 flips
+2026-11-09,hk,hold,0,-0.2437,0.0,-0.2437,close to close
+2026-11-09,hk,momentum,1,-0.2437,0.19,-0.4337,long
+2026-11-09,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-09,hk,orb,1,0.4055,0.19,0.2155,short close
+2026-11-09,hk,vwap,5,0.4039,0.95,-0.5461,5 flips
+2026-11-09,in,hold,0,0.2638,0.0,0.2638,close to close
+2026-11-09,in,momentum,1,0.0105,0.0733,-0.0628,short
+2026-11-09,in,noise,0,0,0.0,0.0,stayed inside
+2026-11-09,in,orb,1,-0.7417,0.0733,-0.815,short stop
+2026-11-09,in,vwap,14,-0.542,1.0269,-1.5688,14 flips
+2026-11-09,jp,hold,0,2.4092,0.0,2.4092,close to close
+2026-11-09,jp,momentum,1,-0.0327,0.18,-0.2127,long
+2026-11-09,jp,noise,3,0.4802,0.54,-0.0598,"long back inside, long back inside, long closed at bell"
+2026-11-09,jp,orb,1,0.1309,0.18,-0.0491,long close
+2026-11-09,jp,vwap,6,0.2233,1.08,-0.8567,6 flips
+2026-11-09,uk,hold,0,1.0202,0.0,1.0202,close to close
+2026-11-09,uk,momentum,1,-0.0191,0.14,-0.1591,long
+2026-11-09,uk,noise,1,0.5942,0.14,0.4542,long closed at bell
+2026-11-09,uk,orb,1,0.6714,0.14,0.5314,long close
+2026-11-09,uk,vwap,7,0.3176,0.98,-0.6624,7 flips
+2026-11-09,us,hold,0,2.3486,0.0,2.3486,close to close
+2026-11-09,us,momentum,1,-0.3403,0.05,-0.3903,long
+2026-11-09,us,noise,1,0.6526,0.05,0.6026,long closed at bell
+2026-11-09,us,orb,1,0.7422,0.05,0.6922,long close
+2026-11-09,us,vwap,1,1.243,0.05,1.193,1 flips
+2026-11-10,au,hold,0,1.0999,0.0,1.0999,close to close
+2026-11-10,au,momentum,1,-0.1221,0.19,-0.3121,long
+2026-11-10,au,noise,1,0.0,0.19,-0.19,long closed at bell
+2026-11-10,au,orb,1,0.3311,0.19,0.1411,long close
+2026-11-10,au,vwap,2,0.2206,0.38,-0.1594,2 flips
+2026-11-10,hk,hold,0,0.3257,0.0,0.3257,close to close
+2026-11-10,hk,momentum,1,-0.1621,0.19,-0.3521,long
+2026-11-10,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-10,hk,orb,1,-0.0812,0.19,-0.2712,short close
+2026-11-10,hk,vwap,11,-0.5671,2.09,-2.6571,11 flips
+2026-11-10,jp,hold,0,2.7937,0.0,2.7937,close to close
+2026-11-10,jp,momentum,1,-0.3958,0.18,-0.5758,long
+2026-11-10,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-10,jp,orb,1,-0.6521,0.18,-0.8321,short stop
+2026-11-10,jp,vwap,6,-0.2854,1.08,-1.3654,6 flips
+2026-11-10,uk,hold,0,-0.0572,0.0,-0.0572,close to close
+2026-11-10,uk,momentum,1,-0.1143,0.14,-0.2543,long
+2026-11-10,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-10,uk,orb,1,0.6252,0.14,0.4852,short close
+2026-11-10,uk,vwap,6,0.5929,0.84,-0.2471,6 flips
+2026-11-10,us,hold,0,-0.3548,0.0,-0.3548,close to close
+2026-11-10,us,momentum,1,-0.0721,0.05,-0.1221,short
+2026-11-10,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-10,us,orb,1,-0.4928,0.05,-0.5428,long stop
+2026-11-10,us,vwap,7,-0.316,0.35,-0.666,7 flips
+2026-11-11,au,hold,0,0.11,0.0,0.11,close to close
+2026-11-11,au,momentum,1,0.0244,0.19,-0.1656,short
+2026-11-11,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-11,au,orb,1,0.1957,0.19,0.0057,long close
+2026-11-11,au,vwap,5,0.1223,0.95,-0.8277,5 flips
+2026-11-11,hk,hold,0,-0.8929,0.0,-0.8929,close to close
+2026-11-11,hk,momentum,1,0.1635,0.19,-0.0265,short
+2026-11-11,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-11,hk,orb,1,-0.5705,0.19,-0.7605,long stop
+2026-11-11,hk,vwap,7,-0.5719,1.33,-1.9019,7 flips
+2026-11-11,in,hold,0,0.614,0.0,0.614,close to close
+2026-11-11,in,momentum,1,-0.0279,0.0733,-0.1012,long
+2026-11-11,in,noise,1,-0.2763,0.0733,-0.3496,long back inside
+2026-11-11,in,orb,1,-0.4528,0.0733,-0.5261,long stop
+2026-11-11,in,vwap,7,0.0768,0.5134,-0.4366,7 flips
+2026-11-11,jp,hold,0,1.4622,0.0,1.4622,close to close
+2026-11-11,jp,momentum,1,-0.0626,0.18,-0.2426,long
+2026-11-11,jp,noise,2,-0.6119,0.36,-0.9719,"long back inside, long closed at bell"
+2026-11-11,jp,orb,1,1.1407,0.18,0.9607,long close
+2026-11-11,jp,vwap,4,0.8398,0.72,0.1198,4 flips
+2026-11-11,uk,hold,0,0.5338,0.0,0.5338,close to close
+2026-11-11,uk,momentum,1,0.2662,0.14,0.1262,long
+2026-11-11,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-11,uk,orb,1,-0.1139,0.14,-0.2539,short close
+2026-11-11,uk,vwap,13,-0.3991,1.82,-2.2191,13 flips
+2026-11-11,us,hold,0,1.3134,0.0,1.3134,close to close
+2026-11-11,us,momentum,1,-0.046,0.05,-0.096,long
+2026-11-11,us,noise,1,-0.0066,0.05,-0.0566,long back inside
+2026-11-11,us,orb,1,-0.3323,0.05,-0.3823,short stop
+2026-11-11,us,vwap,2,0.3991,0.1,0.2991,2 flips
+2026-11-12,au,hold,0,0.0733,0.0,0.0733,close to close
+2026-11-12,au,momentum,1,0.0366,0.19,-0.1534,short
+2026-11-12,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-12,au,orb,1,-0.2572,0.19,-0.4472,short stop
+2026-11-12,au,vwap,16,-0.8564,3.04,-3.8964,16 flips
+2026-11-12,hk,hold,0,-1.3104,0.0,-1.3104,close to close
+2026-11-12,hk,momentum,1,0.1657,0.19,-0.0243,short
+2026-11-12,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-12,hk,orb,1,-0.5804,0.19,-0.7704,short stop
+2026-11-12,hk,vwap,10,-0.5792,1.9,-2.4792,10 flips
+2026-11-12,in,hold,0,0.5091,0.0,0.5091,close to close
+2026-11-12,in,momentum,1,0.0938,0.0733,0.0204,long
+2026-11-12,in,noise,1,-0.2043,0.0733,-0.2776,long back inside
+2026-11-12,in,orb,1,-0.2181,0.0733,-0.2915,long close
+2026-11-12,in,vwap,3,0.2184,0.22,-0.0016,3 flips
+2026-11-12,jp,hold,0,-0.7675,0.0,-0.7675,close to close
+2026-11-12,jp,momentum,1,0.1739,0.18,-0.0061,long
+2026-11-12,jp,noise,1,-0.2532,0.18,-0.4332,short closed at bell
+2026-11-12,jp,orb,1,-1.2121,0.18,-1.3921,long stop
+2026-11-12,jp,vwap,9,-0.1251,1.62,-1.7451,9 flips
+2026-11-12,uk,hold,0,0.5689,0.0,0.5689,close to close
+2026-11-12,uk,momentum,1,0.0878,0.14,-0.0522,long
+2026-11-12,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-12,uk,orb,1,-0.0996,0.14,-0.2396,short close
+2026-11-12,uk,vwap,15,-0.5601,2.1,-2.6601,15 flips
+2026-11-12,us,hold,0,-0.3422,0.0,-0.3422,close to close
+2026-11-12,us,momentum,1,0.0145,0.05,-0.0355,short
+2026-11-12,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-12,us,orb,1,-0.1108,0.05,-0.1608,long close
+2026-11-12,us,vwap,6,0.0584,0.3,-0.2416,6 flips
+2026-11-13,hk,hold,0,-1.4938,0.0,-1.4938,close to close
+2026-11-13,hk,momentum,1,0.0842,0.19,-0.1058,short
+2026-11-13,hk,noise,1,0.4195,0.19,0.2295,short closed at bell
+2026-11-13,hk,orb,1,0.6695,0.19,0.4795,short close
+2026-11-13,hk,vwap,7,0.5839,1.33,-0.7461,7 flips
+2026-11-13,in,hold,0,-0.5482,0.0,-0.5482,close to close
+2026-11-13,in,momentum,1,0.0209,0.0733,-0.0524,short
+2026-11-13,in,noise,0,0,0.0,0.0,stayed inside
+2026-11-13,in,orb,1,-0.3901,0.0733,-0.4634,long stop
+2026-11-13,in,vwap,2,0.4883,0.1467,0.3416,2 flips
+2026-11-13,jp,hold,0,0.5525,0.0,0.5525,close to close
+2026-11-13,jp,momentum,1,0.0157,0.18,-0.1643,long
+2026-11-13,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-13,jp,orb,1,-0.5902,0.18,-0.7702,long stop
+2026-11-13,jp,vwap,9,-1.2268,1.62,-2.8468,9 flips
+2026-11-13,uk,hold,0,0.396,0.0,0.396,close to close
+2026-11-13,uk,momentum,1,-0.1128,0.14,-0.2528,short
+2026-11-13,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-13,uk,orb,1,0.4149,0.14,0.2749,long close
+2026-11-13,uk,vwap,13,-0.3654,1.82,-2.1854,13 flips
+2026-11-13,us,hold,0,-0.3883,0.0,-0.3883,close to close
+2026-11-13,us,momentum,1,-0.178,0.05,-0.228,short
+2026-11-13,us,noise,1,-0.2986,0.05,-0.3486,short back inside
+2026-11-13,us,orb,1,0.1522,0.05,0.1022,short close
+2026-11-13,us,vwap,2,0.9765,0.1,0.8765,2 flips
+2026-11-16,au,hold,0,-0.9883,0.0,-0.9883,close to close
+2026-11-16,au,momentum,1,0.0862,0.19,-0.1038,short
+2026-11-16,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-16,au,orb,1,-0.2587,0.19,-0.4487,short stop
+2026-11-16,au,vwap,20,-1.1563,3.8,-4.9563,20 flips
+2026-11-16,hk,hold,0,0.5897,0.0,0.5897,close to close
+2026-11-16,hk,momentum,1,0.0838,0.19,-0.1062,long
+2026-11-16,hk,noise,1,-0.2504,0.19,-0.4404,long back inside
+2026-11-16,hk,orb,1,-0.3339,0.19,-0.5239,long close
+2026-11-16,hk,vwap,2,0.4187,0.38,0.0387,2 flips
+2026-11-16,in,hold,0,0.4745,0.0,0.4745,close to close
+2026-11-16,in,momentum,1,0.2088,0.0733,0.1354,long
+2026-11-16,in,noise,0,0,0.0,0.0,stayed inside
+2026-11-16,in,orb,1,-0.3952,0.0733,-0.4685,long stop
+2026-11-16,in,vwap,12,-0.1945,0.8802,-1.0747,12 flips
+2026-11-16,jp,hold,0,-2.3391,0.0,-2.3391,close to close
+2026-11-16,jp,momentum,1,0.0321,0.18,-0.1479,short
+2026-11-16,jp,noise,1,1.7064,0.18,1.5264,short closed at bell
+2026-11-16,jp,orb,1,1.4729,0.18,1.2929,short close
+2026-11-16,jp,vwap,5,0.2755,0.9,-0.6245,5 flips
+2026-11-16,uk,hold,0,-0.1691,0.0,-0.1691,close to close
+2026-11-16,uk,momentum,1,0.1878,0.14,0.0478,short
+2026-11-16,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-16,uk,orb,1,-0.2066,0.14,-0.3466,short stop
+2026-11-16,uk,vwap,10,0.2981,1.4,-1.1019,10 flips
+2026-11-16,us,hold,0,-1.8827,0.0,-1.8827,close to close
+2026-11-16,us,momentum,1,-0.0987,0.05,-0.1487,short
+2026-11-16,us,noise,2,0.4359,0.1,0.3359,"short back inside, short closed at bell"
+2026-11-16,us,orb,1,0.8647,0.05,0.8147,short close
+2026-11-16,us,vwap,7,0.4308,0.35,0.0808,7 flips
+2026-11-17,au,hold,0,-1.8238,0.0,-1.8238,close to close
+2026-11-17,au,momentum,1,0.0878,0.19,-0.1022,short
+2026-11-17,au,noise,1,0.4374,0.19,0.2474,short closed at bell
+2026-11-17,au,orb,1,0.3502,0.19,0.1602,short close
+2026-11-17,au,vwap,5,0.3623,0.95,-0.5877,5 flips
+2026-11-17,hk,hold,0,-0.8375,0.0,-0.8375,close to close
+2026-11-17,hk,momentum,1,-0.0845,0.19,-0.2745,short
+2026-11-17,hk,noise,1,-0.3398,0.19,-0.5298,short back inside
+2026-11-17,hk,orb,1,0.0,0.19,-0.19,long close
+2026-11-17,hk,vwap,6,-0.5092,1.14,-1.6492,6 flips
+2026-11-17,in,hold,0,0.441,0.0,0.441,close to close
+2026-11-17,in,momentum,1,-0.114,0.0733,-0.1873,long
+2026-11-17,in,noise,2,0.0829,0.1467,-0.0638,"long back inside, long back inside"
+2026-11-17,in,orb,1,0.0623,0.0733,-0.0111,long close
+2026-11-17,in,vwap,7,-0.1518,0.5134,-0.6652,7 flips
+2026-11-17,jp,hold,0,-1.2377,0.0,-1.2377,close to close
+2026-11-17,jp,momentum,1,0.1787,0.18,-0.0013,short
+2026-11-17,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-17,jp,orb,0,0,0.0,0.0,no breakout
+2026-11-17,jp,vwap,12,-2.1777,2.16,-4.3377,12 flips
+2026-11-17,uk,hold,0,-1.825,0.0,-1.825,close to close
+2026-11-17,uk,momentum,1,0.1894,0.14,0.0494,short
+2026-11-17,uk,noise,1,0.7607,0.14,0.6207,short closed at bell
+2026-11-17,uk,orb,1,0.9623,0.14,0.8223,short close
+2026-11-17,uk,vwap,12,0.2941,1.68,-1.3859,12 flips
+2026-11-17,us,hold,0,-1.0337,0.0,-1.0337,close to close
+2026-11-17,us,momentum,1,-0.3137,0.05,-0.3637,short
+2026-11-17,us,noise,3,-0.7014,0.15,-0.8514,"short back inside, short back inside, short closed at bell"
+2026-11-17,us,orb,1,0.6053,0.05,0.5553,short close
+2026-11-17,us,vwap,11,-0.712,0.55,-1.262,11 flips
+2026-11-18,hk,hold,0,-1.098,0.0,-1.098,close to close
+2026-11-18,hk,momentum,1,-0.0855,0.19,-0.2755,short
+2026-11-18,hk,noise,2,-0.2568,0.38,-0.6368,"short back inside, short back inside"
+2026-11-18,hk,orb,1,0.1705,0.19,-0.0195,short close
+2026-11-18,hk,vwap,6,-0.3398,1.14,-1.4798,6 flips
+2026-11-18,in,hold,0,-0.4771,0.0,-0.4771,close to close
+2026-11-18,in,momentum,1,-0.0556,0.0733,-0.129,short
+2026-11-18,in,noise,1,-0.0314,0.0733,-0.1047,short back inside
+2026-11-18,in,orb,1,0.0555,0.0733,-0.0178,short close
+2026-11-18,in,vwap,10,-0.5931,0.7335,-1.3266,10 flips
+2026-11-18,jp,hold,0,0.3255,0.0,0.3255,close to close
+2026-11-18,jp,momentum,1,0.0974,0.18,-0.0826,long
+2026-11-18,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-18,jp,orb,1,0.0324,0.18,-0.1476,short close
+2026-11-18,jp,vwap,8,0.1267,1.44,-1.3133,8 flips
+2026-11-18,uk,hold,0,-1.3223,0.0,-1.3223,close to close
+2026-11-18,uk,momentum,1,0.097,0.14,-0.043,short
+2026-11-18,uk,noise,1,0.5024,0.14,0.3624,short closed at bell
+2026-11-18,uk,orb,1,-0.2393,0.14,-0.3793,long stop
+2026-11-18,uk,vwap,9,0.6379,1.26,-0.6221,9 flips
+2026-11-18,us,hold,0,-0.2833,0.0,-0.2833,close to close
+2026-11-18,us,momentum,1,0.0575,0.05,0.0075,long
+2026-11-18,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-18,us,orb,1,-0.0802,0.05,-0.1302,short close
+2026-11-18,us,vwap,10,-0.9524,0.5,-1.4524,10 flips
+2026-11-19,au,hold,0,-1.8074,0.0,-1.8074,close to close
+2026-11-19,au,momentum,1,0.0,0.19,-0.19,short
+2026-11-19,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-19,au,orb,1,-0.1786,0.19,-0.3686,long close
+2026-11-19,au,vwap,7,-0.7421,1.33,-2.0721,7 flips
+2026-11-19,hk,hold,0,-1.9641,0.0,-1.9641,close to close
+2026-11-19,hk,momentum,1,0.087,0.19,-0.103,short
+2026-11-19,hk,noise,1,0.4337,0.19,0.2437,short closed at bell
+2026-11-19,hk,orb,1,0.1739,0.19,-0.0161,short close
+2026-11-19,hk,vwap,4,0.1738,0.76,-0.5862,4 flips
+2026-11-19,in,hold,0,1.0108,0.0,1.0108,close to close
+2026-11-19,in,momentum,1,-0.1377,0.0733,-0.2111,short
+2026-11-19,in,noise,1,0.515,0.0733,0.4417,long closed at bell
+2026-11-19,in,orb,1,0.9792,0.0733,0.9059,long close
+2026-11-19,in,vwap,3,1.0594,0.22,0.8393,3 flips
+2026-11-19,jp,hold,0,0.6327,0.0,0.6327,close to close
+2026-11-19,jp,momentum,1,0.4534,0.18,0.2734,long
+2026-11-19,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-19,jp,orb,1,-0.6667,0.18,-0.8467,short stop
+2026-11-19,jp,vwap,8,0.1131,1.44,-1.3269,8 flips
+2026-11-19,uk,hold,0,-0.8157,0.0,-0.8157,close to close
+2026-11-19,uk,momentum,1,0.048,0.14,-0.092,short
+2026-11-19,uk,noise,3,-0.0301,0.42,-0.4501,"short back inside, short back inside, short closed at bell"
+2026-11-19,uk,orb,1,0.7386,0.14,0.5986,short close
+2026-11-19,uk,vwap,10,0.0109,1.4,-1.3891,10 flips
+2026-11-19,us,hold,0,-1.9916,0.0,-1.9916,close to close
+2026-11-19,us,momentum,1,-0.1395,0.05,-0.1895,long
+2026-11-19,us,noise,2,0.6489,0.1,0.5489,"short back inside, short closed at bell"
+2026-11-19,us,orb,1,2.5009,0.05,2.4509,short close
+2026-11-19,us,vwap,4,1.897,0.2,1.697,4 flips
+2026-11-20,au,hold,0,-1.5212,0.0,-1.5212,close to close
+2026-11-20,au,momentum,1,-0.0649,0.19,-0.2549,short
+2026-11-20,au,noise,3,-0.4017,0.57,-0.9717,"short back inside, short back inside, short closed at bell"
+2026-11-20,au,orb,1,0.1943,0.19,0.0043,short close
+2026-11-20,au,vwap,3,0.3748,0.57,-0.1952,3 flips
+2026-11-20,hk,hold,0,-1.8293,0.0,-1.8293,close to close
+2026-11-20,hk,momentum,1,-0.3562,0.19,-0.5462,short
+2026-11-20,hk,noise,3,-0.7119,0.57,-1.2819,"short back inside, short back inside, short closed at bell"
+2026-11-20,hk,orb,1,0.0,0.19,-0.19,short close
+2026-11-20,hk,vwap,5,0.2662,0.95,-0.6838,5 flips
+2026-11-20,in,hold,0,1.1761,0.0,1.1761,close to close
+2026-11-20,in,momentum,1,-0.1395,0.0733,-0.2129,short
+2026-11-20,in,noise,1,0.6672,0.0733,0.5938,long closed at bell
+2026-11-20,in,orb,1,1.2596,0.0733,1.1863,long close
+2026-11-20,in,vwap,4,0.9287,0.2934,0.6353,4 flips
+2026-11-20,jp,hold,0,-4.9815,0.0,-4.9815,close to close
+2026-11-20,jp,momentum,1,0.1186,0.18,-0.0614,short
+2026-11-20,jp,noise,1,1.0077,0.18,0.8277,short closed at bell
+2026-11-20,jp,orb,1,1.2068,0.18,1.0268,short close
+2026-11-20,jp,vwap,4,1.14,0.72,0.42,4 flips
+2026-11-20,uk,hold,0,-0.9595,0.0,-0.9595,close to close
+2026-11-20,uk,momentum,1,0.0,0.14,-0.14,short
+2026-11-20,uk,noise,2,-0.7599,0.28,-1.0399,"short back inside, short back inside"
+2026-11-20,uk,orb,1,-0.3748,0.14,-0.5148,short stop
+2026-11-20,uk,vwap,12,-0.4162,1.68,-2.0962,12 flips
+2026-11-20,us,hold,0,-3.4745,0.0,-3.4745,close to close
+2026-11-20,us,momentum,1,-0.2512,0.05,-0.3012,long
+2026-11-20,us,noise,1,2.0889,0.05,2.0389,short closed at bell
+2026-11-20,us,orb,1,-0.5005,0.05,-0.5505,long stop
+2026-11-20,us,vwap,5,2.8389,0.25,2.5889,5 flips
+2026-11-23,au,hold,0,-0.2596,0.0,-0.2596,close to close
+2026-11-23,au,momentum,1,0.039,0.19,-0.151,short
+2026-11-23,au,noise,0,0,0.0,0.0,stayed inside
+2026-11-23,au,orb,1,-0.013,0.19,-0.203,long close
+2026-11-23,au,vwap,10,-0.547,1.9,-2.447,10 flips
+2026-11-23,hk,hold,0,-0.3549,0.0,-0.3549,close to close
+2026-11-23,hk,momentum,1,0.089,0.19,-0.101,short
+2026-11-23,hk,noise,1,-0.8101,0.19,-1.0001,short back inside
+2026-11-23,hk,orb,1,-0.813,0.19,-1.003,short stop
+2026-11-23,hk,vwap,6,-0.0011,1.14,-1.1411,6 flips
+2026-11-23,in,hold,0,-1.6042,0.0,-1.6042,close to close
+2026-11-23,in,momentum,1,0.0794,0.0733,0.006,short
+2026-11-23,in,noise,1,1.1912,0.0733,1.1178,short closed at bell
+2026-11-23,in,orb,1,0.7202,0.0733,0.6468,short close
+2026-11-23,in,vwap,1,1.4703,0.0733,1.3969,1 flips
+2026-11-23,uk,hold,0,1.2128,0.0,1.2128,close to close
+2026-11-23,uk,momentum,1,0.0655,0.14,-0.0745,long
+2026-11-23,uk,noise,2,0.9284,0.28,0.6484,"long back inside, long closed at bell"
+2026-11-23,uk,orb,1,0.9932,0.14,0.8532,long close
+2026-11-23,uk,vwap,12,-0.2941,1.68,-1.9741,12 flips
+2026-11-23,us,hold,0,4.5563,0.0,4.5563,close to close
+2026-11-23,us,momentum,1,-0.2967,0.05,-0.3467,long
+2026-11-23,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-23,us,orb,1,-0.5411,0.05,-0.5911,long close
+2026-11-23,us,vwap,11,-2.1519,0.55,-2.7019,11 flips
+2026-11-24,au,hold,0,1.6528,0.0,1.6528,close to close
+2026-11-24,au,momentum,1,-0.0512,0.19,-0.2412,long
+2026-11-24,au,noise,1,-0.3066,0.19,-0.4966,long back inside
+2026-11-24,au,orb,1,0.141,0.19,-0.049,long close
+2026-11-24,au,vwap,9,-0.1794,1.71,-1.8894,9 flips
+2026-11-24,hk,hold,0,-0.6233,0.0,-0.6233,close to close
+2026-11-24,hk,momentum,1,-0.2681,0.19,-0.4581,long
+2026-11-24,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-24,hk,orb,1,1.1515,0.19,0.9615,short close
+2026-11-24,hk,vwap,2,1.4981,0.38,1.1181,2 flips
+2026-11-24,jp,hold,0,3.4951,0.0,3.4951,close to close
+2026-11-24,jp,momentum,1,-0.2616,0.18,-0.4416,long
+2026-11-24,jp,noise,1,-1.1218,0.18,-1.3018,long back inside
+2026-11-24,jp,orb,1,0.3125,0.18,0.1325,long close
+2026-11-24,jp,vwap,5,-0.3809,0.9,-1.2809,5 flips
+2026-11-24,uk,hold,0,-0.1239,0.0,-0.1239,close to close
+2026-11-24,uk,momentum,1,-0.1371,0.14,-0.2771,short
+2026-11-24,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-24,uk,orb,1,-0.2538,0.14,-0.3938,long stop
+2026-11-24,uk,vwap,22,-1.8032,3.08,-4.8832,22 flips
+2026-11-24,us,hold,0,-0.4984,0.0,-0.4984,close to close
+2026-11-24,us,momentum,1,-0.3869,0.05,-0.4369,short
+2026-11-24,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-24,us,orb,1,0.1031,0.05,0.0531,long close
+2026-11-24,us,vwap,13,-1.1389,0.65,-1.7889,13 flips
+2026-11-25,au,hold,0,-0.2304,0.0,-0.2304,close to close
+2026-11-25,au,momentum,1,-0.0899,0.19,-0.2799,short
+2026-11-25,au,noise,4,-0.3728,0.76,-1.1328,"short back inside, short back inside, short back inside, short back inside"
+2026-11-25,au,orb,1,-0.0385,0.19,-0.2285,short close
+2026-11-25,au,vwap,6,0.1543,1.14,-0.9857,6 flips
+2026-11-25,hk,hold,0,-0.9857,0.0,-0.9857,close to close
+2026-11-25,hk,momentum,1,0.0,0.19,-0.19,long
+2026-11-25,hk,noise,2,-0.0839,0.38,-0.4639,"long back inside, short closed at bell"
+2026-11-25,hk,orb,1,-1.0601,0.19,-1.2501,long stop
+2026-11-25,hk,vwap,4,1.3322,0.76,0.5722,4 flips
+2026-11-25,in,hold,0,1.5786,0.0,1.5786,close to close
+2026-11-25,in,momentum,1,0.1601,0.0733,0.0867,long
+2026-11-25,in,noise,1,-0.214,0.0733,-0.2873,long back inside
+2026-11-25,in,orb,1,-0.3709,0.0733,-0.4442,long stop
+2026-11-25,in,vwap,8,-0.0409,0.5868,-0.6277,8 flips
+2026-11-25,jp,hold,0,-2.4098,0.0,-2.4098,close to close
+2026-11-25,jp,momentum,1,-0.202,0.18,-0.382,short
+2026-11-25,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-25,jp,orb,1,-0.6536,0.18,-0.8336,long stop
+2026-11-25,jp,vwap,14,-2.287,2.52,-4.807,14 flips
+2026-11-25,uk,hold,0,-0.3325,0.0,-0.3325,close to close
+2026-11-25,uk,momentum,1,-0.1245,0.14,-0.2645,long
+2026-11-25,uk,noise,1,-0.0457,0.14,-0.1857,long back inside
+2026-11-25,uk,orb,1,-0.4273,0.14,-0.5673,long stop
+2026-11-25,uk,vwap,6,0.4878,0.84,-0.3522,6 flips
+2026-11-25,us,hold,0,-0.2894,0.0,-0.2894,close to close
+2026-11-25,us,momentum,1,-0.1775,0.05,-0.2275,short
+2026-11-25,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-25,us,orb,1,1.7765,0.05,1.7265,long close
+2026-11-25,us,vwap,8,0.9735,0.4,0.5735,8 flips
+2026-11-26,au,hold,0,0.8341,0.0,0.8341,close to close
+2026-11-26,au,momentum,1,0.0,0.19,-0.19,long
+2026-11-26,au,noise,1,0.3832,0.19,0.1932,long closed at bell
+2026-11-26,au,orb,1,0.5245,0.19,0.3345,long close
+2026-11-26,au,vwap,3,0.5508,0.57,-0.0192,3 flips
+2026-11-26,hk,hold,0,1.3575,0.0,1.3575,close to close
+2026-11-26,hk,momentum,1,-0.1783,0.19,-0.3683,long
+2026-11-26,hk,noise,1,-0.4437,0.19,-0.6337,long back inside
+2026-11-26,hk,orb,1,-0.7105,0.19,-0.9005,long stop
+2026-11-26,hk,vwap,11,-1.0713,2.09,-3.1613,11 flips
+2026-11-26,in,hold,0,0.4285,0.0,0.4285,close to close
+2026-11-26,in,momentum,1,-0.0508,0.0733,-0.1242,short
+2026-11-26,in,noise,1,-0.2875,0.0733,-0.3608,long back inside
+2026-11-26,in,orb,1,-0.4122,0.0733,-0.4855,short stop
+2026-11-26,in,vwap,9,-0.7886,0.6601,-1.4487,9 flips
+2026-11-26,jp,hold,0,0.5375,0.0,0.5375,close to close
+2026-11-26,jp,momentum,1,-0.6144,0.18,-0.7944,long
+2026-11-26,jp,noise,1,0.2154,0.18,0.0354,long back inside
+2026-11-26,jp,orb,1,-0.6781,0.18,-0.8581,long stop
+2026-11-26,jp,vwap,11,-0.0996,1.98,-2.0796,11 flips
+2026-11-26,uk,hold,0,1.7857,0.0,1.7857,close to close
+2026-11-26,uk,momentum,1,-0.1732,0.14,-0.3132,long
+2026-11-26,uk,noise,2,0.2707,0.28,-0.0093,"long back inside, long closed at bell"
+2026-11-26,uk,orb,1,0.3912,0.14,0.2512,long close
+2026-11-26,uk,vwap,3,0.4842,0.42,0.0642,3 flips
+2026-11-27,hk,hold,0,1.875,0.0,1.875,close to close
+2026-11-27,hk,momentum,1,0.2636,0.19,0.0736,long
+2026-11-27,hk,noise,2,1.4222,0.38,1.0422,"long back inside, long closed at bell"
+2026-11-27,hk,orb,1,1.1525,0.19,0.9625,long close
+2026-11-27,hk,vwap,9,0.5314,1.71,-1.1786,9 flips
+2026-11-27,in,hold,0,-1.0768,0.0,-1.0768,close to close
+2026-11-27,in,momentum,1,0.106,0.0733,0.0326,short
+2026-11-27,in,noise,3,-0.0579,0.22,-0.2779,"short back inside, short back inside, short closed at bell"
+2026-11-27,in,orb,1,0.6022,0.0733,0.5289,short close
+2026-11-27,in,vwap,5,0.3531,0.3667,-0.0136,5 flips
+2026-11-27,jp,hold,0,2.2055,0.0,2.2055,close to close
+2026-11-27,jp,momentum,1,0.1802,0.18,0.0002,long
+2026-11-27,jp,noise,1,0.2458,0.18,0.0658,long closed at bell
+2026-11-27,jp,orb,1,-0.8347,0.18,-1.0147,short stop
+2026-11-27,jp,vwap,2,1.7954,0.36,1.4354,2 flips
+2026-11-27,uk,hold,0,0.8097,0.0,0.8097,close to close
+2026-11-27,uk,momentum,1,-0.0191,0.14,-0.1591,long
+2026-11-27,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-27,uk,orb,1,0.0191,0.14,-0.1209,long close
+2026-11-27,uk,vwap,18,-0.8106,2.52,-3.3306,18 flips
+2026-11-30,hk,hold,0,0.7888,0.0,0.7888,close to close
+2026-11-30,hk,momentum,1,0.0,0.19,-0.19,long
+2026-11-30,hk,noise,0,0,0.0,0.0,stayed inside
+2026-11-30,hk,orb,1,-0.7881,0.19,-0.9781,short stop
+2026-11-30,hk,vwap,3,0.0886,0.57,-0.4814,3 flips
+2026-11-30,in,hold,0,1.3863,0.0,1.3863,close to close
+2026-11-30,in,momentum,1,0.1352,0.0733,0.0619,long
+2026-11-30,in,noise,2,-0.0685,0.1467,-0.2152,"long back inside, long closed at bell"
+2026-11-30,in,orb,1,0.5465,0.0733,0.4732,long close
+2026-11-30,in,vwap,6,0.4041,0.4401,-0.036,6 flips
+2026-11-30,jp,hold,0,2.2233,0.0,2.2233,close to close
+2026-11-30,jp,momentum,1,0.032,0.18,-0.148,long
+2026-11-30,jp,noise,0,0,0.0,0.0,stayed inside
+2026-11-30,jp,orb,1,-0.6743,0.18,-0.8543,long stop
+2026-11-30,jp,vwap,5,0.1762,0.9,-0.7238,5 flips
+2026-11-30,uk,hold,0,-0.0956,0.0,-0.0956,close to close
+2026-11-30,uk,momentum,1,-0.1405,0.14,-0.2805,long
+2026-11-30,uk,noise,0,0,0.0,0.0,stayed inside
+2026-11-30,uk,orb,1,0.2482,0.14,0.1082,short close
+2026-11-30,uk,vwap,13,-0.1812,1.82,-2.0012,13 flips
+2026-11-30,us,hold,0,2.141,0.0,2.141,close to close
+2026-11-30,us,momentum,1,-0.1909,0.05,-0.2409,long
+2026-11-30,us,noise,0,0,0.0,0.0,stayed inside
+2026-11-30,us,orb,1,-0.4808,0.05,-0.5308,short stop
+2026-11-30,us,vwap,8,-0.8198,0.4,-1.2198,8 flips
+2026-12-01,au,hold,0,2.7615,0.0,2.7615,close to close
+2026-12-01,au,momentum,1,0.0,0.19,-0.19,long
+2026-12-01,au,noise,1,0.1613,0.19,-0.0287,long closed at bell
+2026-12-01,au,orb,1,0.4353,0.19,0.2453,long close
+2026-12-01,au,vwap,3,0.4976,0.57,-0.0724,3 flips
+2026-12-01,hk,hold,0,-0.2609,0.0,-0.2609,close to close
+2026-12-01,hk,momentum,1,-0.0873,0.19,-0.2773,short
+2026-12-01,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-01,hk,orb,1,0.1747,0.19,-0.0153,long close
+2026-12-01,hk,vwap,7,0.0873,1.33,-1.2427,7 flips
+2026-12-01,in,hold,0,-0.1013,0.0,-0.1013,close to close
+2026-12-01,in,momentum,1,-0.1013,0.0733,-0.1746,long
+2026-12-01,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-01,in,orb,1,-0.391,0.0733,-0.4643,long stop
+2026-12-01,in,vwap,6,-0.4763,0.4401,-0.9164,6 flips
+2026-12-01,jp,hold,0,0.5277,0.0,0.5277,close to close
+2026-12-01,jp,momentum,1,0.2222,0.18,0.0422,short
+2026-12-01,jp,noise,1,-0.0802,0.18,-0.2602,short back inside
+2026-12-01,jp,orb,1,-0.6739,0.18,-0.8539,short stop
+2026-12-01,jp,vwap,2,0.9116,0.36,0.5516,2 flips
+2026-12-01,uk,hold,0,0.9188,0.0,0.9188,close to close
+2026-12-01,uk,momentum,1,0.1567,0.14,0.0167,long
+2026-12-01,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-01,uk,orb,1,-0.2286,0.14,-0.3686,short stop
+2026-12-01,uk,vwap,10,0.105,1.4,-1.295,10 flips
+2026-12-01,us,hold,0,0.9678,0.0,0.9678,close to close
+2026-12-01,us,momentum,1,-0.0135,0.05,-0.0635,long
+2026-12-01,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-01,us,orb,1,-0.4377,0.05,-0.4877,long stop
+2026-12-01,us,vwap,4,-0.0181,0.2,-0.2181,4 flips
+2026-12-02,au,hold,0,0.6687,0.0,0.6687,close to close
+2026-12-02,au,momentum,1,0.0246,0.19,-0.1654,long
+2026-12-02,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-02,au,orb,1,-0.1355,0.19,-0.3255,short close
+2026-12-02,au,vwap,7,-0.2343,1.33,-1.5643,7 flips
+2026-12-02,hk,hold,0,-0.5231,0.0,-0.5231,close to close
+2026-12-02,hk,momentum,1,-0.1756,0.19,-0.3656,short
+2026-12-02,hk,noise,3,-0.617,0.57,-1.187,"short back inside, short back inside, short back inside"
+2026-12-02,hk,orb,1,-0.8842,0.19,-1.0742,short close
+2026-12-02,hk,vwap,6,0.3528,1.14,-0.7872,6 flips
+2026-12-02,in,hold,0,-1.0477,0.0,-1.0477,close to close
+2026-12-02,in,momentum,1,-0.1368,0.0733,-0.2101,short
+2026-12-02,in,noise,3,-0.0036,0.22,-0.2236,"short back inside, short back inside, short back inside"
+2026-12-02,in,orb,1,-0.0376,0.0733,-0.1109,short close
+2026-12-02,in,vwap,10,-0.5643,0.7335,-1.2978,10 flips
+2026-12-02,jp,hold,0,0.4773,0.0,0.4773,close to close
+2026-12-02,jp,momentum,1,-0.0158,0.18,-0.1958,long
+2026-12-02,jp,noise,1,-0.2026,0.18,-0.3826,long back inside
+2026-12-02,jp,orb,1,-0.8258,0.18,-1.0058,long stop
+2026-12-02,jp,vwap,3,0.6552,0.54,0.1152,3 flips
+2026-12-02,uk,hold,0,1.2329,0.0,1.2329,close to close
+2026-12-02,uk,momentum,1,0.0319,0.14,-0.1081,long
+2026-12-02,uk,noise,1,0.8313,0.14,0.6913,long closed at bell
+2026-12-02,uk,orb,1,1.0604,0.14,0.9204,long close
+2026-12-02,uk,vwap,6,0.92,0.84,0.08,6 flips
+2026-12-02,us,hold,0,-0.0392,0.0,-0.0392,close to close
+2026-12-02,us,momentum,1,-0.2107,0.05,-0.2607,long
+2026-12-02,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-02,us,orb,1,-0.1973,0.05,-0.2473,long close
+2026-12-02,us,vwap,17,-0.4927,0.85,-1.3427,17 flips
+2026-12-03,au,hold,0,0.7012,0.0,0.7012,close to close
+2026-12-03,au,momentum,1,-0.0122,0.19,-0.2022,long
+2026-12-03,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-03,au,orb,1,-0.1949,0.19,-0.3849,long stop
+2026-12-03,au,vwap,3,0.1704,0.57,-0.3996,3 flips
+2026-12-03,hk,hold,0,-0.6135,0.0,-0.6135,close to close
+2026-12-03,hk,momentum,1,0.0,0.19,-0.19,short
+2026-12-03,hk,noise,1,0.1759,0.19,-0.0141,short back inside
+2026-12-03,hk,orb,1,0.3515,0.19,0.1615,short close
+2026-12-03,hk,vwap,7,-0.0875,1.33,-1.4175,7 flips
+2026-12-03,in,hold,0,0.0,0.0,0.0,close to close
+2026-12-03,in,momentum,1,0.1711,0.0733,0.0977,long
+2026-12-03,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-03,in,orb,1,0.2996,0.0733,0.2263,short close
+2026-12-03,in,vwap,12,-0.2387,0.8802,-1.1189,12 flips
+2026-12-03,jp,hold,0,1.5991,0.0,1.5991,close to close
+2026-12-03,jp,momentum,1,0.0468,0.18,-0.1332,long
+2026-12-03,jp,noise,1,0.344,0.18,0.164,long closed at bell
+2026-12-03,jp,orb,1,0.9915,0.18,0.8115,long close
+2026-12-03,jp,vwap,2,1.1201,0.36,0.7601,2 flips
+2026-12-03,uk,hold,0,-0.0187,0.0,-0.0187,close to close
+2026-12-03,uk,momentum,1,0.1878,0.14,0.0478,long
+2026-12-03,uk,noise,3,-0.2382,0.42,-0.6582,"long back inside, long back inside, long back inside"
+2026-12-03,uk,orb,1,-0.6218,0.14,-0.7618,long stop
+2026-12-03,uk,vwap,14,-0.6557,1.96,-2.6157,14 flips
+2026-12-03,us,hold,0,0.0244,0.0,0.0244,close to close
+2026-12-03,us,momentum,1,-0.0813,0.05,-0.1313,short
+2026-12-03,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-03,us,orb,1,0.4485,0.05,0.3985,long close
+2026-12-03,us,vwap,5,0.4286,0.25,0.1786,5 flips
+2026-12-04,au,hold,0,0.3054,0.0,0.3054,close to close
+2026-12-04,au,momentum,1,-0.073,0.19,-0.263,long
+2026-12-04,au,noise,2,-0.1823,0.38,-0.5623,"long back inside, long back inside"
+2026-12-04,au,orb,1,0.0731,0.19,-0.1169,long close
+2026-12-04,au,vwap,12,-0.2187,2.28,-2.4987,12 flips
+2026-12-04,hk,hold,0,-1.3228,0.0,-1.3228,close to close
+2026-12-04,hk,momentum,1,-0.2674,0.19,-0.4574,long
+2026-12-04,hk,noise,1,0.3562,0.19,0.1662,short closed at bell
+2026-12-04,hk,orb,1,0.8857,0.19,0.6957,short close
+2026-12-04,hk,vwap,4,1.1455,0.76,0.3855,4 flips
+2026-12-04,in,hold,0,0.3893,0.0,0.3893,close to close
+2026-12-04,in,momentum,1,-0.0477,0.0733,-0.121,short
+2026-12-04,in,noise,1,-0.2005,0.0733,-0.2738,long back inside
+2026-12-04,in,orb,1,-0.6419,0.0733,-0.7152,short stop
+2026-12-04,in,vwap,5,-0.0003,0.3667,-0.367,5 flips
+2026-12-04,jp,hold,0,-2.5869,0.0,-2.5869,close to close
+2026-12-04,jp,momentum,1,0.2245,0.18,0.0445,long
+2026-12-04,jp,noise,2,0.0574,0.36,-0.3026,"long back inside, short closed at bell"
+2026-12-04,jp,orb,1,-0.4191,0.18,-0.5991,long stop
+2026-12-04,jp,vwap,8,1.8172,1.44,0.3772,8 flips
+2026-12-04,uk,hold,0,0.5476,0.0,0.5476,close to close
+2026-12-04,uk,momentum,1,-0.1638,0.14,-0.3038,long
+2026-12-04,uk,noise,2,0.2911,0.28,0.0111,"long back inside, long back inside"
+2026-12-04,uk,orb,1,0.1534,0.14,0.0134,long close
+2026-12-04,uk,vwap,9,0.0705,1.26,-1.1895,9 flips
+2026-12-04,us,hold,0,-1.4709,0.0,-1.4709,close to close
+2026-12-04,us,momentum,1,-0.2492,0.05,-0.2992,short
+2026-12-04,us,noise,2,-0.4314,0.1,-0.5314,"short back inside, short closed at bell"
+2026-12-04,us,orb,1,0.3539,0.05,0.3039,short close
+2026-12-04,us,vwap,6,0.0033,0.3,-0.2967,6 flips
+2026-12-07,au,hold,0,-0.134,0.0,-0.134,close to close
+2026-12-07,au,momentum,1,-0.1218,0.19,-0.3118,long
+2026-12-07,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-07,au,orb,1,-0.1576,0.19,-0.3476,long stop
+2026-12-07,au,vwap,9,-0.133,1.71,-1.843,9 flips
+2026-12-07,hk,hold,0,0.6256,0.0,0.6256,close to close
+2026-12-07,hk,momentum,1,0.0,0.19,-0.19,long
+2026-12-07,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-07,hk,orb,1,-0.5338,0.19,-0.7238,short stop
+2026-12-07,hk,vwap,10,-1.775,1.9,-3.675,10 flips
+2026-12-07,in,hold,0,0.3606,0.0,0.3606,close to close
+2026-12-07,in,momentum,1,-0.0271,0.0733,-0.1005,long
+2026-12-07,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-07,in,orb,1,-0.3124,0.0733,-0.3857,long stop
+2026-12-07,in,vwap,7,-0.3098,0.5134,-0.8232,7 flips
+2026-12-07,jp,hold,0,-0.7519,0.0,-0.7519,close to close
+2026-12-07,jp,momentum,1,-0.0966,0.18,-0.2766,long
+2026-12-07,jp,noise,1,-0.5324,0.18,-0.7124,short back inside
+2026-12-07,jp,orb,1,0.942,0.18,0.762,short close
+2026-12-07,jp,vwap,3,1.45,0.54,0.91,3 flips
+2026-12-07,uk,hold,0,-0.0936,0.0,-0.0936,close to close
+2026-12-07,uk,momentum,1,0.1416,0.14,0.0016,short
+2026-12-07,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-07,uk,orb,1,-0.5366,0.14,-0.6766,short stop
+2026-12-07,uk,vwap,9,0.0486,1.26,-1.2114,9 flips
+2026-12-07,us,hold,0,-0.9682,0.0,-0.9682,close to close
+2026-12-07,us,momentum,1,-0.1695,0.05,-0.2195,short
+2026-12-07,us,noise,1,-0.1596,0.05,-0.2096,short back inside
+2026-12-07,us,orb,1,0.0859,0.05,0.0359,short close
+2026-12-07,us,vwap,6,-0.3839,0.3,-0.6839,6 flips
+2026-12-08,au,hold,0,0.0244,0.0,0.0244,close to close
+2026-12-08,au,momentum,1,-0.0487,0.19,-0.2387,long
+2026-12-08,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-08,au,orb,1,-0.1704,0.19,-0.3604,short stop
+2026-12-08,au,vwap,10,-0.4863,1.9,-2.3863,10 flips
+2026-12-08,hk,hold,0,0.9769,0.0,0.9769,close to close
+2026-12-08,hk,momentum,1,-0.0879,0.19,-0.2779,long
+2026-12-08,hk,noise,2,-0.1758,0.38,-0.5558,"long back inside, long back inside"
+2026-12-08,hk,orb,1,0.2645,0.19,0.0745,long close
+2026-12-08,hk,vwap,6,-0.2673,1.14,-1.4073,6 flips
+2026-12-08,in,hold,0,0.3966,0.0,0.3966,close to close
+2026-12-08,in,momentum,1,-0.1618,0.0733,-0.2352,long
+2026-12-08,in,noise,1,-0.0975,0.0733,-0.1708,long back inside
+2026-12-08,in,orb,1,-0.0101,0.0733,-0.0835,long close
+2026-12-08,in,vwap,8,0.1504,0.5868,-0.4364,8 flips
+2026-12-08,jp,hold,0,0.7253,0.0,0.7253,close to close
+2026-12-08,jp,momentum,1,-0.016,0.18,-0.196,short
+2026-12-08,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-08,jp,orb,1,1.5107,0.18,1.3307,long close
+2026-12-08,jp,vwap,9,0.2757,1.62,-1.3443,9 flips
+2026-12-08,uk,hold,0,-0.2276,0.0,-0.2276,close to close
+2026-12-08,uk,momentum,1,0.1498,0.14,0.0098,long
+2026-12-08,uk,noise,1,-0.143,0.14,-0.283,long back inside
+2026-12-08,uk,orb,1,-0.2788,0.14,-0.4188,long stop
+2026-12-08,uk,vwap,5,0.3219,0.7,-0.3781,5 flips
+2026-12-08,us,hold,0,0.4493,0.0,0.4493,close to close
+2026-12-08,us,momentum,1,-0.069,0.05,-0.119,long
+2026-12-08,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-08,us,orb,1,-0.4124,0.05,-0.4624,long stop
+2026-12-08,us,vwap,5,0.2244,0.25,-0.0256,5 flips
+2026-12-09,au,hold,0,-0.634,0.0,-0.634,close to close
+2026-12-09,au,momentum,1,0.0613,0.19,-0.1287,short
+2026-12-09,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-09,au,orb,1,-0.2083,0.19,-0.3983,short stop
+2026-12-09,au,vwap,10,-0.3423,1.9,-2.2423,10 flips
+2026-12-09,hk,hold,0,-0.4398,0.0,-0.4398,close to close
+2026-12-09,hk,momentum,1,-0.0884,0.19,-0.2784,short
+2026-12-09,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-09,hk,orb,1,-0.5338,0.19,-0.7238,short stop
+2026-12-09,hk,vwap,8,-0.6211,1.52,-2.1411,8 flips
+2026-12-09,in,hold,0,-0.1013,0.0,-0.1013,close to close
+2026-12-09,in,momentum,1,0.0,0.0733,-0.0733,long
+2026-12-09,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-09,in,orb,1,-0.4144,0.0733,-0.4878,long stop
+2026-12-09,in,vwap,17,-0.8541,1.2469,-2.101,17 flips
+2026-12-09,jp,hold,0,-1.1682,0.0,-1.1682,close to close
+2026-12-09,jp,momentum,1,-0.0324,0.18,-0.2124,short
+2026-12-09,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-09,jp,orb,1,-0.2906,0.18,-0.4706,long close
+2026-12-09,jp,vwap,5,0.0652,0.9,-0.8348,5 flips
+2026-12-09,uk,hold,0,0.3366,0.0,0.3366,close to close
+2026-12-09,uk,momentum,1,-0.212,0.14,-0.352,long
+2026-12-09,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-09,uk,orb,1,-0.3161,0.14,-0.4561,long stop
+2026-12-09,uk,vwap,13,-0.5509,1.82,-2.3709,13 flips
+2026-12-09,us,hold,0,0.0387,0.0,0.0387,close to close
+2026-12-09,us,momentum,1,1.1686,0.05,1.1186,long
+2026-12-09,us,noise,1,-0.304,0.05,-0.354,long back inside
+2026-12-09,us,orb,1,-0.6345,0.05,-0.6845,long stop
+2026-12-09,us,vwap,7,0.5143,0.35,0.1643,7 flips
+2026-12-10,au,hold,0,0.2577,0.0,0.2577,close to close
+2026-12-10,au,momentum,1,-0.0245,0.19,-0.2145,long
+2026-12-10,au,noise,2,-0.2688,0.38,-0.6488,"long back inside, long back inside"
+2026-12-10,au,orb,1,-0.2685,0.19,-0.4585,long close
+2026-12-10,au,vwap,5,0.0983,0.95,-0.8517,5 flips
+2026-12-10,hk,hold,0,-0.0883,0.0,-0.0883,close to close
+2026-12-10,hk,momentum,1,0.0,0.19,-0.19,short
+2026-12-10,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-10,hk,orb,1,-0.3524,0.19,-0.5424,long close
+2026-12-10,hk,vwap,8,-0.0882,1.52,-1.6082,8 flips
+2026-12-10,in,hold,0,-0.632,0.0,-0.632,close to close
+2026-12-10,in,momentum,1,0.0136,0.0733,-0.0597,short
+2026-12-10,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-10,in,orb,1,0.3491,0.0733,0.2758,short close
+2026-12-10,in,vwap,2,0.6083,0.1467,0.4616,2 flips
+2026-12-10,jp,hold,0,0.8744,0.0,0.8744,close to close
+2026-12-10,jp,momentum,1,-0.1763,0.18,-0.3563,long
+2026-12-10,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-10,jp,orb,1,0.5428,0.18,0.3628,short close
+2026-12-10,jp,vwap,4,0.0969,0.72,-0.6231,4 flips
+2026-12-10,uk,hold,0,-0.9877,0.0,-0.9877,close to close
+2026-12-10,uk,momentum,1,0.2441,0.14,0.1041,short
+2026-12-10,uk,noise,7,-0.2049,0.98,-1.1849,"short back inside, short back inside, short back inside, short back inside, short back inside, short back inside, short closed at bell"
+2026-12-10,uk,orb,1,0.7287,0.14,0.5887,short close
+2026-12-10,uk,vwap,11,0.3926,1.54,-1.1474,11 flips
+2026-12-10,us,hold,0,-2.927,0.0,-2.927,close to close
+2026-12-10,us,momentum,1,0.1731,0.05,0.1231,short
+2026-12-10,us,noise,1,1.5604,0.05,1.5104,short closed at bell
+2026-12-10,us,orb,1,1.7748,0.05,1.7248,short close
+2026-12-10,us,vwap,2,1.7121,0.1,1.6121,2 flips
+2026-12-11,au,hold,0,-2.5211,0.0,-2.5211,close to close
+2026-12-11,au,momentum,1,0.0,0.19,-0.19,short
+2026-12-11,au,noise,2,0.4123,0.38,0.0323,"short back inside, short closed at bell"
+2026-12-11,au,orb,1,0.6982,0.19,0.5082,short close
+2026-12-11,au,vwap,5,0.6477,0.95,-0.3023,5 flips
+2026-12-11,hk,hold,0,-1.061,0.0,-1.061,close to close
+2026-12-11,hk,momentum,1,0.0893,0.19,-0.1007,short
+2026-12-11,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-11,hk,orb,1,0.3587,0.19,0.1687,long close
+2026-12-11,hk,vwap,2,0.8115,0.38,0.4315,2 flips
+2026-12-11,in,hold,0,0.6803,0.0,0.6803,close to close
+2026-12-11,in,momentum,1,-0.0068,0.0733,-0.0801,short
+2026-12-11,in,noise,1,-0.1688,0.0733,-0.2422,long back inside
+2026-12-11,in,orb,1,0.9206,0.0733,0.8472,long close
+2026-12-11,in,vwap,4,0.7497,0.2934,0.4563,4 flips
+2026-12-11,jp,hold,0,-3.7239,0.0,-3.7239,close to close
+2026-12-11,jp,momentum,1,0.3158,0.18,0.1358,short
+2026-12-11,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-11,jp,orb,1,-0.8589,0.18,-1.0389,long stop
+2026-12-11,jp,vwap,10,-0.9611,1.8,-2.7611,10 flips
+2026-12-11,uk,hold,0,-0.8846,0.0,-0.8846,close to close
+2026-12-11,uk,momentum,1,-0.2284,0.14,-0.3684,short
+2026-12-11,uk,noise,2,-0.3635,0.28,-0.6435,"short back inside, short back inside"
+2026-12-11,uk,orb,1,-0.3111,0.14,-0.4511,short stop
+2026-12-11,uk,vwap,6,0.8139,0.84,-0.0261,6 flips
+2026-12-11,us,hold,0,0.2772,0.0,0.2772,close to close
+2026-12-11,us,momentum,1,0.017,0.05,-0.033,short
+2026-12-11,us,noise,1,0.0198,0.05,-0.0302,long back inside
+2026-12-11,us,orb,1,-0.541,0.05,-0.591,short stop
+2026-12-11,us,vwap,4,0.0077,0.2,-0.1923,4 flips
+2026-12-14,hk,hold,0,0.5362,0.0,0.5362,close to close
+2026-12-14,hk,momentum,1,-0.0888,0.19,-0.2788,long
+2026-12-14,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-14,hk,orb,1,-0.3568,0.19,-0.5468,short close
+2026-12-14,hk,vwap,16,-1.7786,3.04,-4.8186,16 flips
+2026-12-14,in,hold,0,-0.3716,0.0,-0.3716,close to close
+2026-12-14,in,momentum,1,0.0305,0.0733,-0.0428,short
+2026-12-14,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-14,in,orb,1,0.1388,0.0733,0.0655,short close
+2026-12-14,in,vwap,3,0.149,0.22,-0.0711,3 flips
+2026-12-14,jp,hold,0,1.9006,0.0,1.9006,close to close
+2026-12-14,jp,momentum,1,0.0819,0.18,-0.0981,long
+2026-12-14,jp,noise,1,-0.2451,0.18,-0.4251,long back inside
+2026-12-14,jp,orb,1,-0.2936,0.18,-0.4736,long close
+2026-12-14,jp,vwap,9,-0.3433,1.62,-1.9633,9 flips
+2026-12-14,uk,hold,0,0.0,0.0,0.0,close to close
+2026-12-14,uk,momentum,1,0.019,0.14,-0.121,short
+2026-12-14,uk,noise,1,-0.1325,0.14,-0.2725,long back inside
+2026-12-14,uk,orb,1,-0.2847,0.14,-0.4247,long stop
+2026-12-14,uk,vwap,15,-0.2275,2.1,-2.3275,15 flips
+2026-12-14,us,hold,0,-1.1313,0.0,-1.1313,close to close
+2026-12-14,us,momentum,1,-0.4837,0.05,-0.5337,long
+2026-12-14,us,noise,2,-0.3619,0.1,-0.4619,"long back inside, short back inside"
+2026-12-14,us,orb,1,-0.618,0.05,-0.668,long stop
+2026-12-14,us,vwap,4,1.5236,0.2,1.3236,4 flips
+2026-12-15,au,hold,0,-0.5148,0.0,-0.5148,close to close
+2026-12-15,au,momentum,1,0.0757,0.19,-0.1143,short
+2026-12-15,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-15,au,orb,1,0.0631,0.19,-0.1269,long close
+2026-12-15,au,vwap,7,-0.4675,1.33,-1.7975,7 flips
+2026-12-15,hk,hold,0,-0.8889,0.0,-0.8889,close to close
+2026-12-15,hk,momentum,1,0.1791,0.19,-0.0109,short
+2026-12-15,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-15,hk,orb,0,0,0.0,0.0,no breakout
+2026-12-15,hk,vwap,13,-1.6164,2.47,-4.0864,13 flips
+2026-12-15,in,hold,0,0.3086,0.0,0.3086,close to close
+2026-12-15,in,momentum,1,0.0068,0.0733,-0.0666,long
+2026-12-15,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-15,in,orb,1,0.0574,0.0733,-0.0159,short close
+2026-12-15,in,vwap,4,0.0466,0.2934,-0.2468,4 flips
+2026-12-15,jp,hold,0,-0.769,0.0,-0.769,close to close
+2026-12-15,jp,momentum,1,0.2631,0.18,0.0831,short
+2026-12-15,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-15,jp,orb,1,-0.4112,0.18,-0.5912,long stop
+2026-12-15,jp,vwap,8,-0.1484,1.44,-1.5884,8 flips
+2026-12-15,uk,hold,0,-1.4242,0.0,-1.4242,close to close
+2026-12-15,uk,momentum,1,-0.3189,0.14,-0.4589,short
+2026-12-15,uk,noise,1,0.6507,0.14,0.5107,short closed at bell
+2026-12-15,uk,orb,1,1.0267,0.14,0.8867,short close
+2026-12-15,uk,vwap,8,0.6159,1.12,-0.5041,8 flips
+2026-12-15,us,hold,0,-1.2704,0.0,-1.2704,close to close
+2026-12-15,us,momentum,1,-0.5374,0.05,-0.5874,long
+2026-12-15,us,noise,4,-0.0402,0.2,-0.2402,"short back inside, short back inside, short back inside, short closed at bell"
+2026-12-15,us,orb,1,1.4626,0.05,1.4126,short close
+2026-12-15,us,vwap,1,1.7481,0.05,1.6981,1 flips
+2026-12-16,au,hold,0,-1.1863,0.0,-1.1863,close to close
+2026-12-16,au,momentum,1,0.0638,0.19,-0.1262,short
+2026-12-16,au,noise,3,-0.6274,0.57,-1.1974,"short back inside, short back inside, short back inside"
+2026-12-16,au,orb,1,-0.1023,0.19,-0.2923,short close
+2026-12-16,au,vwap,6,0.1405,1.14,-0.9995,6 flips
+2026-12-16,hk,hold,0,-0.8969,0.0,-0.8969,close to close
+2026-12-16,hk,momentum,1,0.2708,0.19,0.0808,short
+2026-12-16,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-16,hk,orb,1,0.1813,0.19,-0.0087,long close
+2026-12-16,hk,vwap,4,0.4553,0.76,-0.3047,4 flips
+2026-12-16,in,hold,0,-0.8857,0.0,-0.8857,close to close
+2026-12-16,in,momentum,1,0.0273,0.0733,-0.0461,short
+2026-12-16,in,noise,2,-0.1701,0.1467,-0.3168,"short back inside, short closed at bell"
+2026-12-16,in,orb,1,0.2518,0.0733,0.1784,short close
+2026-12-16,in,vwap,9,-0.1598,0.6601,-0.8199,9 flips
+2026-12-16,jp,hold,0,-0.2473,0.0,-0.2473,close to close
+2026-12-16,jp,momentum,1,-0.0165,0.18,-0.1965,short
+2026-12-16,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-16,jp,orb,1,1.6636,0.18,1.4836,long close
+2026-12-16,jp,vwap,4,1.1412,0.72,0.4212,4 flips
+2026-12-16,uk,hold,0,-1.1944,0.0,-1.1944,close to close
+2026-12-16,uk,momentum,1,0.1071,0.14,-0.0329,short
+2026-12-16,uk,noise,3,0.0514,0.42,-0.3686,"short back inside, short back inside, short closed at bell"
+2026-12-16,uk,orb,1,0.3691,0.14,0.2291,short close
+2026-12-16,uk,vwap,4,0.2626,0.56,-0.2974,4 flips
+2026-12-16,us,hold,0,1.098,0.0,1.098,close to close
+2026-12-16,us,momentum,1,-0.2894,0.05,-0.3394,long
+2026-12-16,us,noise,1,-0.1964,0.05,-0.2464,long closed at bell
+2026-12-16,us,orb,1,-0.4337,0.05,-0.4837,short stop
+2026-12-16,us,vwap,5,0.0891,0.25,-0.1609,5 flips
+2026-12-17,au,hold,0,0.0383,0.0,0.0383,close to close
+2026-12-17,au,momentum,1,-0.0383,0.19,-0.2283,long
+2026-12-17,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-17,au,orb,1,0.1402,0.19,-0.0498,short close
+2026-12-17,au,vwap,11,0.0751,2.09,-2.0149,11 flips
+2026-12-17,hk,hold,0,-0.2715,0.0,-0.2715,close to close
+2026-12-17,hk,momentum,1,0.0907,0.19,-0.0993,short
+2026-12-17,hk,noise,0,0,0.0,0.0,stayed inside
+2026-12-17,hk,orb,1,-0.1812,0.19,-0.3712,long close
+2026-12-17,hk,vwap,5,-0.0913,0.95,-1.0413,5 flips
+2026-12-17,in,hold,0,-0.2933,0.0,-0.2933,close to close
+2026-12-17,in,momentum,1,-0.0137,0.0733,-0.087,short
+2026-12-17,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-17,in,orb,1,-0.4227,0.0733,-0.496,short stop
+2026-12-17,in,vwap,7,-0.5109,0.5134,-1.0243,7 flips
+2026-12-17,jp,hold,0,2.7438,0.0,2.7438,close to close
+2026-12-17,jp,momentum,1,0.0805,0.18,-0.0995,long
+2026-12-17,jp,noise,1,1.0896,0.18,0.9096,long closed at bell
+2026-12-17,jp,orb,1,1.3203,0.18,1.1403,long close
+2026-12-17,jp,vwap,3,0.9119,0.54,0.3719,3 flips
+2026-12-17,uk,hold,0,0.3314,0.0,0.3314,close to close
+2026-12-17,uk,momentum,1,-0.1167,0.14,-0.2567,short
+2026-12-17,uk,noise,1,-0.088,0.14,-0.228,short back inside
+2026-12-17,uk,orb,1,0.3119,0.14,0.1719,long close
+2026-12-17,uk,vwap,23,-0.9246,3.22,-4.1446,23 flips
+2026-12-17,us,hold,0,3.3042,0.0,3.3042,close to close
+2026-12-17,us,momentum,1,0.071,0.05,0.021,long
+2026-12-17,us,noise,1,1.1634,0.05,1.1134,long closed at bell
+2026-12-17,us,orb,1,1.2803,0.05,1.2303,long close
+2026-12-17,us,vwap,1,1.7503,0.05,1.7003,1 flips
+2026-12-18,au,hold,0,0.5617,0.0,0.5617,close to close
+2026-12-18,au,momentum,1,0.1908,0.19,0.0008,long
+2026-12-18,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-18,au,orb,1,-0.0254,0.19,-0.2154,short close
+2026-12-18,au,vwap,7,-0.1774,1.33,-1.5074,7 flips
+2026-12-18,hk,hold,0,0.6352,0.0,0.6352,close to close
+2026-12-18,hk,momentum,1,0.2712,0.19,0.0812,long
+2026-12-18,hk,noise,2,-0.0897,0.38,-0.4697,"long back inside, long back inside"
+2026-12-18,hk,orb,1,0.0901,0.19,-0.0999,short close
+2026-12-18,hk,vwap,6,0.0008,1.14,-1.1392,6 flips
+2026-12-18,in,hold,0,0.65,0.0,0.65,close to close
+2026-12-18,in,momentum,1,-0.0578,0.0733,-0.1312,short
+2026-12-18,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-18,in,orb,1,-0.5447,0.0733,-0.6181,short stop
+2026-12-18,in,vwap,4,0.287,0.2934,-0.0064,4 flips
+2026-12-18,jp,hold,0,1.1422,0.0,1.1422,close to close
+2026-12-18,jp,momentum,1,0.0159,0.18,-0.1641,long
+2026-12-18,jp,noise,1,-0.5533,0.18,-0.7333,long back inside
+2026-12-18,jp,orb,1,-0.5536,0.18,-0.7336,long close
+2026-12-18,jp,vwap,8,0.0343,1.44,-1.4057,8 flips
+2026-12-18,uk,hold,0,1.1271,0.0,1.1271,close to close
+2026-12-18,uk,momentum,1,0.1347,0.14,-0.0053,long
+2026-12-18,uk,noise,1,0.1347,0.14,-0.0053,long closed at bell
+2026-12-18,uk,orb,1,0.6752,0.14,0.5352,long close
+2026-12-18,uk,vwap,12,0.3948,1.68,-1.2852,12 flips
+2026-12-18,us,hold,0,1.1431,0.0,1.1431,close to close
+2026-12-18,us,momentum,1,-0.1032,0.05,-0.1532,short
+2026-12-18,us,noise,1,0.374,0.05,0.324,long closed at bell
+2026-12-18,us,orb,1,1.2036,0.05,1.1536,long close
+2026-12-18,us,vwap,2,1.3378,0.1,1.2378,2 flips
+2026-12-21,hk,hold,0,0.9919,0.0,0.9919,close to close
+2026-12-21,hk,momentum,1,-0.0892,0.19,-0.2792,long
+2026-12-21,hk,noise,4,0.0896,0.76,-0.6704,"long back inside, long back inside, long back inside, long closed at bell"
+2026-12-21,hk,orb,0,0,0.0,0.0,no breakout
+2026-12-21,hk,vwap,11,-1.1624,2.09,-3.2524,11 flips
+2026-12-21,in,hold,0,-0.8259,0.0,-0.8259,close to close
+2026-12-21,in,momentum,1,-0.0069,0.0733,-0.0802,short
+2026-12-21,in,noise,3,-0.137,0.22,-0.3571,"short back inside, short back inside, short back inside"
+2026-12-21,in,orb,1,0.0685,0.0733,-0.0049,short close
+2026-12-21,in,vwap,9,-0.4718,0.6601,-1.1319,9 flips
+2026-12-21,jp,hold,0,1.7337,0.0,1.7337,close to close
+2026-12-21,jp,momentum,1,-0.0625,0.18,-0.2425,long
+2026-12-21,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-21,jp,orb,1,-0.5028,0.18,-0.6828,short stop
+2026-12-21,jp,vwap,4,0.3926,0.72,-0.3274,4 flips
+2026-12-21,uk,hold,0,0.3459,0.0,0.3459,close to close
+2026-12-21,uk,momentum,1,-0.0575,0.14,-0.1975,short
+2026-12-21,uk,noise,2,-0.1735,0.28,-0.4535,"short back inside, short back inside"
+2026-12-21,uk,orb,1,-0.3281,0.14,-0.4681,short stop
+2026-12-21,uk,vwap,6,0.0976,0.84,-0.7424,6 flips
+2026-12-21,us,hold,0,0.583,0.0,0.583,close to close
+2026-12-21,us,momentum,1,0.0643,0.05,0.0143,long
+2026-12-21,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-21,us,orb,1,-0.2686,0.05,-0.3186,short close
+2026-12-21,us,vwap,7,-0.3879,0.35,-0.7379,7 flips
+2026-12-22,au,hold,0,1.1172,0.0,1.1172,close to close
+2026-12-22,au,momentum,1,0.0628,0.19,-0.1272,long
+2026-12-22,au,noise,0,0,0.0,0.0,stayed inside
+2026-12-22,au,orb,1,0.3254,0.19,0.1354,short close
+2026-12-22,au,vwap,8,-0.0631,1.52,-1.5831,8 flips
+2026-12-22,hk,hold,0,0.0,0.0,0.0,close to close
+2026-12-22,hk,momentum,1,-0.0892,0.19,-0.2792,long
+2026-12-22,hk,noise,1,-0.1778,0.19,-0.3678,long back inside
+2026-12-22,hk,orb,1,-0.3559,0.19,-0.5459,long close
+2026-12-22,hk,vwap,4,0.6246,0.76,-0.1354,4 flips
+2026-12-22,in,hold,0,-0.4455,0.0,-0.4455,close to close
+2026-12-22,in,momentum,1,-0.0413,0.0733,-0.1147,short
+2026-12-22,in,noise,2,-0.0971,0.1467,-0.2438,"short back inside, short back inside"
+2026-12-22,in,orb,1,-0.0448,0.0733,-0.1181,short close
+2026-12-22,in,vwap,6,0.4951,0.4401,0.055,6 flips
+2026-12-22,jp,hold,0,-0.5941,0.0,-0.5941,close to close
+2026-12-22,jp,momentum,1,-0.0472,0.18,-0.2272,short
+2026-12-22,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-22,jp,orb,1,-0.5308,0.18,-0.7108,long stop
+2026-12-22,jp,vwap,9,0.156,1.62,-1.464,9 flips
+2026-12-22,uk,hold,0,0.5362,0.0,0.5362,close to close
+2026-12-22,uk,momentum,1,-0.1901,0.14,-0.3301,long
+2026-12-22,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-22,uk,orb,1,-0.3747,0.14,-0.5147,short stop
+2026-12-22,uk,vwap,3,-0.0312,0.42,-0.4512,3 flips
+2026-12-22,us,hold,0,-0.3923,0.0,-0.3923,close to close
+2026-12-22,us,momentum,1,-0.1512,0.05,-0.2012,short
+2026-12-22,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-22,us,orb,1,-0.2911,0.05,-0.3411,short stop
+2026-12-22,us,vwap,8,-0.3339,0.4,-0.7339,8 flips
+2026-12-23,au,hold,0,0.9542,0.0,0.9542,close to close
+2026-12-23,au,momentum,1,-0.1366,0.19,-0.3266,long
+2026-12-23,au,noise,2,-0.4711,0.38,-0.8511,"long back inside, long back inside"
+2026-12-23,au,orb,1,-0.3102,0.19,-0.5002,long stop
+2026-12-23,au,vwap,12,-0.224,2.28,-2.504,12 flips
+2026-12-23,hk,hold,0,1.875,0.0,1.875,close to close
+2026-12-23,hk,momentum,1,-0.0876,0.19,-0.2776,long
+2026-12-23,hk,noise,6,0.0885,1.14,-1.0515,"long back inside, long back inside, long back inside, long back inside, long back inside, long closed at bell"
+2026-12-23,hk,orb,1,0.0,0.19,-0.19,long close
+2026-12-23,hk,vwap,8,0.0012,1.52,-1.5188,8 flips
+2026-12-23,in,hold,0,-0.0344,0.0,-0.0344,close to close
+2026-12-23,in,momentum,1,0.0,0.0733,-0.0733,short
+2026-12-23,in,noise,0,0,0.0,0.0,stayed inside
+2026-12-23,in,orb,1,-0.3441,0.0733,-0.4174,long stop
+2026-12-23,in,vwap,9,-0.5824,0.6601,-1.2426,9 flips
+2026-12-23,jp,hold,0,-1.2897,0.0,-1.2897,close to close
+2026-12-23,jp,momentum,1,-0.0159,0.18,-0.1959,short
+2026-12-23,jp,noise,3,-0.0956,0.54,-0.6356,"short back inside, short back inside, short closed at bell"
+2026-12-23,jp,orb,1,-0.4571,0.18,-0.6371,long stop
+2026-12-23,jp,vwap,5,0.5225,0.9,-0.3775,5 flips
+2026-12-23,uk,hold,0,0.9714,0.0,0.9714,close to close
+2026-12-23,uk,momentum,1,-0.1883,0.14,-0.3283,long
+2026-12-23,uk,noise,1,0.189,0.14,0.049,long closed at bell
+2026-12-23,uk,orb,1,-0.1423,0.14,-0.2823,short stop
+2026-12-23,uk,vwap,3,0.3392,0.42,-0.0808,3 flips
+2026-12-23,us,hold,0,0.7932,0.0,0.7932,close to close
+2026-12-23,us,momentum,1,0.1855,0.05,0.1355,long
+2026-12-23,us,noise,1,-0.2941,0.05,-0.3441,long back inside
+2026-12-23,us,orb,1,0.38,0.05,0.33,long close
+2026-12-23,us,vwap,5,0.4946,0.25,0.2446,5 flips
+2026-12-24,in,hold,0,-0.5372,0.0,-0.5372,close to close
+2026-12-24,in,momentum,1,-0.1179,0.0733,-0.1912,short
+2026-12-24,in,noise,2,0.0623,0.1467,-0.0844,"short back inside, short closed at bell"
+2026-12-24,in,orb,1,0.3313,0.0733,0.2579,short close
+2026-12-24,in,vwap,4,0.3138,0.2934,0.0204,4 flips
+2026-12-24,jp,hold,0,0.7489,0.0,0.7489,close to close
+2026-12-24,jp,momentum,1,0.0,0.18,-0.18,long
+2026-12-24,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-24,jp,orb,1,-0.206,0.18,-0.386,short close
+2026-12-24,jp,vwap,2,0.584,0.36,0.224,2 flips
+2026-12-25,jp,hold,0,-0.6959,0.0,-0.6959,close to close
+2026-12-25,jp,momentum,1,-0.0478,0.18,-0.2278,short
+2026-12-25,jp,noise,1,-0.4141,0.18,-0.5941,short back inside
+2026-12-25,jp,orb,1,0.1907,0.18,0.0107,short close
+2026-12-25,jp,vwap,6,-0.1894,1.08,-1.2694,6 flips
+2026-12-28,hk,hold,0,-1.3146,0.0,-1.3146,close to close
+2026-12-28,hk,momentum,1,0.0,0.19,-0.19,short
+2026-12-28,hk,noise,1,0.53,0.19,0.34,short closed at bell
+2026-12-28,hk,orb,1,0.793,0.19,0.603,short close
+2026-12-28,hk,vwap,1,1.1414,0.19,0.9514,1 flips
+2026-12-28,in,hold,0,0.1246,0.0,0.1246,close to close
+2026-12-28,in,momentum,1,-0.1212,0.0733,-0.1945,short
+2026-12-28,in,noise,2,-0.4967,0.1467,-0.6434,"short back inside, short back inside"
+2026-12-28,in,orb,1,0.0208,0.0733,-0.0526,long close
+2026-12-28,in,vwap,14,-0.4025,1.0269,-1.4294,14 flips
+2026-12-28,jp,hold,0,-0.43,0.0,-0.43,close to close
+2026-12-28,jp,momentum,1,-0.2244,0.18,-0.4044,short
+2026-12-28,jp,noise,1,-0.2405,0.18,-0.4205,short back inside
+2026-12-28,jp,orb,1,0.016,0.18,-0.164,short close
+2026-12-28,jp,vwap,9,-0.6226,1.62,-2.2426,9 flips
+2026-12-28,us,hold,0,0.5705,0.0,0.5705,close to close
+2026-12-28,us,momentum,1,0.0122,0.05,-0.0378,long
+2026-12-28,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-28,us,orb,1,0.1519,0.05,0.1019,long close
+2026-12-28,us,vwap,7,-0.0352,0.35,-0.3852,7 flips
+2026-12-29,hk,hold,0,0.7105,0.0,0.7105,close to close
+2026-12-29,hk,momentum,1,-0.1761,0.19,-0.3661,long
+2026-12-29,hk,noise,1,-0.0876,0.19,-0.2776,long back inside
+2026-12-29,hk,orb,1,-0.3509,0.19,-0.5409,long stop
+2026-12-29,hk,vwap,9,-0.439,1.71,-2.149,9 flips
+2026-12-29,in,hold,0,-0.5567,0.0,-0.5567,close to close
+2026-12-29,in,momentum,1,0.1916,0.0733,0.1183,long
+2026-12-29,in,noise,1,0.132,0.0733,0.0586,short closed at bell
+2026-12-29,in,orb,1,-0.3628,0.0733,-0.4361,long stop
+2026-12-29,in,vwap,5,0.5535,0.3667,0.1868,5 flips
+2026-12-29,jp,hold,0,1.1996,0.0,1.1996,close to close
+2026-12-29,jp,momentum,1,0.1583,0.18,-0.0217,long
+2026-12-29,jp,noise,0,0,0.0,0.0,stayed inside
+2026-12-29,jp,orb,1,-0.3644,0.18,-0.5444,long stop
+2026-12-29,jp,vwap,8,0.2062,1.44,-1.2338,8 flips
+2026-12-29,uk,hold,0,0.3773,0.0,0.3773,close to close
+2026-12-29,uk,momentum,1,0.0188,0.14,-0.1212,long
+2026-12-29,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-29,uk,orb,1,0.0939,0.14,-0.0461,short close
+2026-12-29,uk,vwap,6,0.1838,0.84,-0.6562,6 flips
+2026-12-29,us,hold,0,-0.3249,0.0,-0.3249,close to close
+2026-12-29,us,momentum,1,-0.0014,0.05,-0.0514,short
+2026-12-29,us,noise,0,0,0.0,0.0,stayed inside
+2026-12-29,us,orb,1,0.0936,0.05,0.0436,short close
+2026-12-29,us,vwap,6,-0.0488,0.3,-0.3488,6 flips
+2026-12-30,hk,hold,0,0.97,0.0,0.97,close to close
+2026-12-30,hk,momentum,1,0.0874,0.19,-0.1026,long
+2026-12-30,hk,noise,1,0.0,0.19,-0.19,long closed at bell
+2026-12-30,hk,orb,1,0.4386,0.19,0.2486,long close
+2026-12-30,hk,vwap,3,0.4412,0.57,-0.1288,3 flips
+2026-12-30,in,hold,0,-0.5494,0.0,-0.5494,close to close
+2026-12-30,in,momentum,1,-0.0315,0.0733,-0.1048,long
+2026-12-30,in,noise,4,-0.488,0.2934,-0.7814,"long back inside, long back inside, short back inside, short closed at bell"
+2026-12-30,in,orb,1,-0.5027,0.0733,-0.5761,long stop
+2026-12-30,in,vwap,4,1.2645,0.2934,0.9711,4 flips
+2026-12-30,jp,hold,0,0.49,0.0,0.49,close to close
+2026-12-30,jp,momentum,1,-0.0157,0.18,-0.1957,short
+2026-12-30,jp,noise,1,-0.2355,0.18,-0.4155,long back inside
+2026-12-30,jp,orb,1,-0.3487,0.18,-0.5287,short stop
+2026-12-30,jp,vwap,6,0.2847,1.08,-0.7953,6 flips
