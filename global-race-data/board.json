@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-30 12:56 UTC",
+ "updated": "2026-12-30 12:58 UTC",
  "status": {
   "us": "SPY: 58 sessions loaded, 0 new",
   "in": "NIFTYBEES.NS: 60 sessions loaded, 0 new",
   "au": "STW.AX: 43 sessions loaded, 0 new",
   "uk": "ISF.L: 58 sessions loaded, 0 new",
-  "de": "^GDAXI: 59 sessions loaded, 45 new",
+  "de": "^GDAXI: 59 sessions loaded, 0 new",
   "jp": "1321.T: 60 sessions loaded, 0 new",
-  "hk": "2800.HK: 59 sessions loaded, 0 new"
+  "hk": "2800.HK: 59 sessions loaded, 0 new",
+  "us_stocks": "from forward-test-data/review/race.csv, 0.08% of the account per trade in costs, 177 new rows",
+  "in_stocks": "from forward-test-data-india/review/race.csv, 0.15% of the account per trade in costs, 175 new rows"
  },
  "board": [
   {
@@ -639,6 +641,78 @@
    "back_trades": 0,
    "back_win_days": 18,
    "back_worst": -1.9641
+  },
+  {
+   "market": "US stocks",
+   "key": "us_stocks",
+   "strategy": "15-min ORB, top 3 by money traded",
+   "skey": "v2",
+   "how": "the ORB rule the forward test has traded since October",
+   "fwd_days": 0,
+   "fwd_net": 0,
+   "fwd_trades": 0,
+   "fwd_win_days": 0,
+   "back_days": 96,
+   "back_net": -23.9034,
+   "back_gross": -0.8634000000000005,
+   "back_cost": 23.04,
+   "back_trades": 288,
+   "back_win_days": 42,
+   "back_worst": -3.21
+  },
+  {
+   "market": "US stocks",
+   "key": "us_stocks",
+   "strategy": "Stocks in Play ORB",
+   "skey": "sip",
+   "how": "top 3 stocks by relative volume, stop 10% of ATR, long or short",
+   "fwd_days": 0,
+   "fwd_net": 0,
+   "fwd_trades": 0,
+   "fwd_win_days": 0,
+   "back_days": 81,
+   "back_net": -23.909799999999997,
+   "back_gross": -9.1098,
+   "back_cost": 14.8,
+   "back_trades": 185,
+   "back_win_days": 20,
+   "back_worst": -2.598
+  },
+  {
+   "market": "India stocks",
+   "key": "in_stocks",
+   "strategy": "15-min ORB, top 3 by money traded",
+   "skey": "v2",
+   "how": "the ORB rule the forward test has traded since October",
+   "fwd_days": 0,
+   "fwd_net": 0,
+   "fwd_trades": 0,
+   "fwd_win_days": 0,
+   "back_days": 95,
+   "back_net": -48.3457,
+   "back_gross": -5.507300000000001,
+   "back_cost": 42.8358,
+   "back_trades": 282,
+   "back_win_days": 34,
+   "back_worst": -3.4427
+  },
+  {
+   "market": "India stocks",
+   "key": "in_stocks",
+   "strategy": "Stocks in Play ORB",
+   "skey": "sip",
+   "how": "top 3 stocks by relative volume, stop 10% of ATR, long or short",
+   "fwd_days": 0,
+   "fwd_net": 0,
+   "fwd_trades": 0,
+   "fwd_win_days": 0,
+   "back_days": 80,
+   "back_net": -5.1812000000000005,
+   "back_gross": 20.9468,
+   "back_cost": 26.1268,
+   "back_trades": 172,
+   "back_win_days": 25,
+   "back_worst": -1.7327
   }
  ]
 }
