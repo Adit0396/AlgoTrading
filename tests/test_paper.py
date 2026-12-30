@@ -150,7 +150,9 @@ class EarlyBreakout(unittest.TestCase):
         return paper.describe([(19.48, "CGCL", five, {"atr": 12.7})], {}, now_min, sp, self.DAY, fetch=fetch)[0]
 
     def live(self, p):
-        return paper.live_order({"date": self.DAY, "picks": [p]})
+        from unittest import mock
+        with mock.patch.object(paper, "LIVE_FROM", self.DAY):   # real orders are off; test the sizing anyway
+            return paper.live_order({"date": self.DAY, "picks": [p]})
 
     def test_breakout_in_the_unfinished_bar_is_skipped(self):
         bars = {570: b(220.86, 223.34, 220.65, 222.56), 571: b(222.15, 222.29, 220.75, 221), 572: b(220.91, 221.34, 220.06, 220.58)}
