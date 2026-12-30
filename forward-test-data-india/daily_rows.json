@@ -659,6 +659,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    65,
    92
+  ],
+  [
+   "'2026-12-30",
+   "'ABSLAMC (Aditya Birla Sun Life AMC Ltd.) stop; BAJFINANCE (Bajaj Finance Ltd.) stop; BHARTIARTL (Bharti Airtel Ltd.) stop",
+   3,
+   0,
+   3,
+   0,
+   -14389.35,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   32,
+   59
   ]
  ]
 }

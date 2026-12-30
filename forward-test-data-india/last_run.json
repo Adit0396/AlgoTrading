@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "picks": [
-        "HSCL",
-        "BOSCHLTD",
-        "ICICIBANK"
+        "BHARTIARTL",
+        "BAJFINANCE",
+        "ABSLAMC"
       ],
-      "pnl_inr": -11561.33
+      "pnl_inr": -14389.35
     }
   ],
   "charts_loaded": 495,
