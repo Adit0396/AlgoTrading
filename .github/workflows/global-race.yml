@@ -1,0 +1,46 @@
+name: Global strategy race
+
+# Simulation only: no orders. Five index-ETF strategies on seven markets, net of costs.
+# Runs after the US close; GitHub often starts it hours late, which is fine (Yahoo keeps 60 days).
+
+on:
+  schedule:
+    - cron: "20 23 * * 1-5"
+  push:
+    branches: [main]
+    paths: [global_race.py, .github/workflows/global-race.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: global-race
+  cancel-in-progress: false
+
+jobs:
+  race:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest tests.test_global_race
+      - name: Race
+        run: python -I -u global_race.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "orb-forward-test bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add global-race-data 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "Global strategy race $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
