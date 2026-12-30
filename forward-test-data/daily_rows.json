@@ -527,6 +527,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    87,
    105
+  ],
+  [
+   "'2026-12-29",
+   "'CSCO (Cisco Systems, Inc.) closed 3:55; META (Meta Platforms, Inc.) stop; SPCX (Space Exploration Technologies Corp.) target",
+   3,
+   1,
+   1,
+   1,
+   59.65,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   48,
+   108
   ]
  ]
 }
