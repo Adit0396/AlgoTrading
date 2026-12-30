@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 12:58 UTC",
+ "updated": "2026-12-30 12:59 UTC",
  "status": {
   "us": "SPY: 58 sessions loaded, 0 new",
   "in": "NIFTYBEES.NS: 60 sessions loaded, 0 new",
@@ -8,8 +8,8 @@
   "de": "^GDAXI: 59 sessions loaded, 0 new",
   "jp": "1321.T: 60 sessions loaded, 0 new",
   "hk": "2800.HK: 59 sessions loaded, 0 new",
-  "us_stocks": "from forward-test-data/review/race.csv, 0.08% of the account per trade in costs, 177 new rows",
-  "in_stocks": "from forward-test-data-india/review/race.csv, 0.15% of the account per trade in costs, 175 new rows"
+  "us_stocks": "from forward-test-data/review/race.csv, 0.08% of the account per trade in costs, 0 new rows",
+  "in_stocks": "from forward-test-data-india/review/race.csv, 0.15% of the account per trade in costs, 0 new rows"
  },
  "board": [
   {
