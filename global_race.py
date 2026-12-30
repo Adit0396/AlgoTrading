@@ -66,11 +66,57 @@ STRATS = [
 ]
 FIELDS = ["date", "market", "strategy", "trades", "gross_pct", "cost_pct", "net_pct", "detail"]
 
+# Stock strategies already raced each day by research.py (no costs there). Their P&L is turned into % of
+# that race's account and each trade is charged a round trip on a third of the leveraged account (the
+# largest position those races take). key, label, race file, account, max position, cost per trade
+STOCK_RACES = [
+    ("us_stocks", "US stocks", "forward-test-data/review/race.csv", 5000.0, 5000.0 * 4 / 3, None),
+    ("in_stocks", "India stocks", "forward-test-data-india/review/race.csv", 500000.0, 500000.0 * 5 / 3, None),
+]
+STOCK_STRATS = [
+    ("v2", "15-min ORB, top 3 by money traded", "the ORB rule the forward test has traded since October"),
+    ("sip", "Stocks in Play ORB", "top 3 stocks by relative volume, stop 10% of ATR, long or short"),
+]
+
 
 def india_bps():
     from live_check import charges
     v = 600_000
     return charges(v, v) / v * 1e4 + 3.0
+
+
+def stock_trade_cost_pct(key, account, position):
+    """One round trip on `position`, as % of the account: Zerodha charges + 5 bps spread in India,
+    IBKR fixed $0.005 a share (min $1) + 3 bps spread in the US (a $60 share assumed)."""
+    if key == "in_stocks":
+        from live_check import charges
+        return (charges(position, position) + position * 5e-4) / account * 100
+    shares = position / 60.0
+    return (2 * max(1.0, 0.005 * shares) + position * 3e-4) / account * 100
+
+
+def stock_rows(rows, here=HERE):
+    have = {(r["date"], r["market"]) for r in rows}
+    status = {}
+    for key, label, rel, account, position, _ in STOCK_RACES:
+        path = os.path.join(here, rel)
+        if not os.path.exists(path):
+            status[key] = "no race file"
+            continue
+        per = stock_trade_cost_pct(key, account, position)
+        new = 0
+        with open(path, newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r["strategy"] not in dict((k, 1) for k, _, _ in STOCK_STRATS) or (r["date"], key) in have:
+                    continue
+                n = int(r["trades"])
+                g = float(r["pnl"]) / account * 100
+                rows.append({"date": r["date"], "market": key, "strategy": r["strategy"], "trades": n,
+                             "gross_pct": round(g, 4), "cost_pct": round(n * per, 4),
+                             "net_pct": round(g - n * per, 4), "detail": r["detail"][:120]})
+                new += 1
+        status[key] = "from %s, %.2f%% of the account per trade in costs, %d new rows" % (rel, per, new)
+    return rows, status
 
 
 def cost_bps(m):
@@ -243,8 +289,10 @@ def update(rows, fetch_fn=fetch):
 
 def board(rows):
     out = []
-    for m in MARKETS:
-        for k, name, how in STRATS:
+    groups = [(m[0], m[1], STRATS) for m in MARKETS] + [(k, label, STOCK_STRATS) for k, label, *_ in STOCK_RACES]
+    for mk, mlabel, strats in groups:
+        m = (mk, mlabel)
+        for k, name, how in strats:
             rs = [r for r in rows if r["market"] == m[0] and r["strategy"] == k]
             fwd = [r for r in rs if r["date"] >= FORWARD_FROM]
             fwd_days = sorted({r["date"] for r in fwd})[:FORWARD_DAYS]
@@ -292,6 +340,8 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     path = os.path.join(a.out, "race.csv")
     rows, status = update(load(path))
+    rows, st2 = stock_rows(rows)
+    status.update(st2)
     rows.sort(key=lambda r: (r["date"], r["market"], r["strategy"]))
     with open(path, "w", newline="") as fh:
         w = csv.DictWriter(fh, FIELDS)
