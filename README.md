@@ -208,6 +208,17 @@ const data = await res.json();   // data.totals, data.daily, data.picks
 
 GitHub caches raw files for up to about 5 minutes, so a new run can take that long to show.
 
+## Global strategy race (7 markets, net of costs)
+
+`global_race.py` races five strategies on the main index ETF of seven markets (US SPY, India NIFTYBEES,
+Australia STW, UK ISF, Germany DAX, Japan 1321, Hong Kong 2800): 15-minute opening-range breakout,
+VWAP trend, intraday momentum, noise-area momentum and buy-and-hold, plus the two US and India stock
+strategies from the research race. Every trade pays that market's estimated costs (Zerodha charges in
+India, IBKR fixed commissions elsewhere, plus spread). Results are stored per day in
+`global-race-data/race.csv`; the board ranks a 60-day backtest and a 30-day forward race from 31 Dec 2026.
+Simulation only: no orders. Runs daily after the US close (`.github/workflows/global-race.yml`).
+Tests: `python -m unittest tests.test_global_race`.
+
 ## India paper test (Rs 10,000, real time)
 
 `paper.py` runs the one version that survived costs in `live_check.py` (Stocks in Play ORB, 15-minute
