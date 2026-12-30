@@ -52,7 +52,8 @@ MARKETS = [
     ("in", "India", "NIFTYBEES.NS", "Nippon India Nifty 50 BeES", "Asia/Kolkata", (9, 15), (15, 30), None),
     ("au", "Australia", "STW.AX", "SPDR S&P/ASX 200 ETF", "Australia/Sydney", (10, 10), (16, 0), 19.0),
     ("uk", "UK", "ISF.L", "iShares Core FTSE 100 ETF", "Europe/London", (8, 0), (16, 30), 14.0),
-    ("de", "Germany", "EXS1.DE", "iShares Core DAX ETF", "Europe/Berlin", (9, 0), (17, 30), 12.0),
+    ("de", "Germany", ("EXS1.DE", "DBXD.DE", "^GDAXI"), "DAX ETF (iShares Core DAX, Xtrackers DAX or the index)",
+     "Europe/Berlin", (9, 0), (17, 30), 12.0),
     ("jp", "Japan", "1321.T", "Nikkei 225 ETF (Nomura)", "Asia/Tokyo", (9, 0), (15, 30), 18.0),
     ("hk", "Hong Kong", "2800.HK", "Tracker Fund of Hong Kong", "Asia/Hong_Kong", (9, 30), (16, 0), 19.0),
 ]
@@ -112,6 +113,10 @@ def sessions(text, tz, open_hm, close_hm):
         raw.setdefault(t.strftime("%Y-%m-%d"), {})[m] = {"o": o, "h": h, "l": l, "c": c, "v": v or 0}
     if not raw:
         return {}
+    if not any(b["v"] for d in raw.values() for b in d.values()):   # an index has no volume: weight bars equally
+        for d in raw.values():
+            for b_ in d.values():
+                b_["v"] = 1
     slots = sorted({m for d in raw.values() for m in d})
     # the usual session: minutes seen on at least half the days (drops odd auction bars, keeps lunch gaps out)
     count = {m: sum(1 for d in raw.values() if m in d) for m in slots}
@@ -176,15 +181,15 @@ def day_results(m, days, iso):
     t = orb(D, last)
     out["orb"] = (len(t), pct(t), ", ".join("%s %s" % ("long" if x["side"] > 0 else "short", x["why"]) for x in t)
                   or "no breakout")
-    ts = st.vwap_trend(m[2], D, last, ACCOUNT, 0)
+    ts = st.vwap_trend(m[1], D, last, ACCOUNT, 0)
     if ts is not None:
         out["vwap"] = (len(ts), pct(as_simple(ts)), "%d flips" % len(ts))
     prev = sorted(d for d in days if d < iso)
     pc = days[prev[-1]][max(days[prev[-1]])]["c"] if prev else None
-    ts = st.intraday_momentum(m[2], D, pc, 5, last - 6, last, ACCOUNT, 0)
+    ts = st.intraday_momentum(m[1], D, pc, 5, last - 6, last, ACCOUNT, 0)
     if ts is not None:
         out["momentum"] = (len(ts), pct(as_simple(ts)), ", ".join("%s" % x["side"] for x in ts) or "no signal")
-    ts = st.noise_area(m[2], days, iso, last, ACCOUNT, 0)
+    ts = st.noise_area(m[1], days, iso, last, ACCOUNT, 0)
     if ts is not None:
         out["noise"] = (len(ts), pct(as_simple(ts)), ", ".join("%s %s" % (x["side"], x["outcome"]) for x in ts)
                         or "stayed inside")
@@ -206,11 +211,20 @@ def update(rows, fetch_fn=fetch):
     have = {(r["date"], r["market"]) for r in rows}
     status = {}
     for m in MARKETS:
-        try:
-            days = sessions(fetch_fn(m[2]), m[4], m[5], m[6])
-        except Exception as e:  # noqa: BLE001
-            status[m[0]] = "data failed: %s" % e
-            print(status[m[0]])
+        days, used, err = {}, None, None
+        for sym in (m[2] if isinstance(m[2], tuple) else (m[2],)):
+            try:
+                days = sessions(fetch_fn(sym), m[4], m[5], m[6])
+            except Exception as e:  # noqa: BLE001
+                err = e
+                continue
+            print("  %s %s: %d sessions" % (m[1], sym, len(days)))
+            if len(days) >= 20:
+                used = sym
+                break
+        if not used:
+            status[m[0]] = "data failed: %s" % (err or "too few full sessions")
+            print(m[1], status[m[0]])
             continue
         bps = cost_bps(m)
         new = 0
@@ -222,7 +236,7 @@ def update(rows, fetch_fn=fetch):
                 rows.append({"date": iso, "market": m[0], "strategy": k, "trades": n, "gross_pct": round(g, 4),
                              "cost_pct": round(cost, 4), "net_pct": round(g - cost, 4), "detail": detail})
             new += 1
-        status[m[0]] = "%d sessions loaded, %d new" % (len(days), new)
+        status[m[0]] = "%s: %d sessions loaded, %d new" % (used, len(days), new)
         print(m[1], status[m[0]])
     return rows, status
 
@@ -267,7 +281,7 @@ def sheet_rows(b, status, today):
                      round(x["fwd_net"] / 100 * AUD), x["fwd_trades"], x["fwd_win_days"], x["back_days"],
                      round(x["back_net"], 2), round(x["back_net"] / 100 * AUD), round(x["back_gross"], 2),
                      round(x["back_cost"], 2), x["back_trades"], x["back_win_days"], round(x["back_worst"], 2)])
-    rows += [[], ["Data"]] + [[m[1], m[2], m[3], status.get(m[0], "")] for m in MARKETS]
+    rows += [[], ["Data"]] + [[m[1], m[3], status.get(m[0], "")] for m in MARKETS]
     return rows
 
 
