@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30 12:55 UTC",
+ "updated": "2026-12-30 12:56 UTC",
  "status": {
-  "us": "58 sessions loaded, 44 new",
-  "in": "60 sessions loaded, 46 new",
-  "au": "43 sessions loaded, 29 new",
-  "uk": "58 sessions loaded, 44 new",
-  "de": "2 sessions loaded, 0 new",
-  "jp": "60 sessions loaded, 46 new",
-  "hk": "59 sessions loaded, 45 new"
+  "us": "SPY: 58 sessions loaded, 0 new",
+  "in": "NIFTYBEES.NS: 60 sessions loaded, 0 new",
+  "au": "STW.AX: 43 sessions loaded, 0 new",
+  "uk": "ISF.L: 58 sessions loaded, 0 new",
+  "de": "^GDAXI: 59 sessions loaded, 45 new",
+  "jp": "1321.T: 60 sessions loaded, 0 new",
+  "hk": "2800.HK: 59 sessions loaded, 0 new"
  },
  "board": [
   {
@@ -380,13 +380,13 @@
    "fwd_net": 0,
    "fwd_trades": 0,
    "fwd_win_days": 0,
-   "back_days": 0,
-   "back_net": 0,
-   "back_gross": 0,
-   "back_cost": 0,
-   "back_trades": 0,
-   "back_win_days": 0,
-   "back_worst": 0.0
+   "back_days": 45,
+   "back_net": -2.0249,
+   "back_gross": 3.3750999999999998,
+   "back_cost": 5.3999999999999995,
+   "back_trades": 45,
+   "back_win_days": 12,
+   "back_worst": -0.7022
   },
   {
    "market": "Germany",
@@ -398,13 +398,13 @@
    "fwd_net": 0,
    "fwd_trades": 0,
    "fwd_win_days": 0,
-   "back_days": 0,
-   "back_net": 0,
-   "back_gross": 0,
-   "back_cost": 0,
-   "back_trades": 0,
-   "back_win_days": 0,
-   "back_worst": 0.0
+   "back_days": 45,
+   "back_net": -44.0639,
+   "back_gross": 9.6961,
+   "back_cost": 53.76,
+   "back_trades": 448,
+   "back_win_days": 7,
+   "back_worst": -3.2533
   },
   {
    "market": "Germany",
@@ -416,13 +416,13 @@
    "fwd_net": 0,
    "fwd_trades": 0,
    "fwd_win_days": 0,
-   "back_days": 0,
-   "back_net": 0,
-   "back_gross": 0,
-   "back_cost": 0,
-   "back_trades": 0,
-   "back_win_days": 0,
-   "back_worst": 0.0
+   "back_days": 45,
+   "back_net": -6.0712,
+   "back_gross": -0.6712,
+   "back_cost": 5.3999999999999995,
+   "back_trades": 45,
+   "back_win_days": 7,
+   "back_worst": -0.4345
   },
   {
    "market": "Germany",
@@ -434,13 +434,13 @@
    "fwd_net": 0,
    "fwd_trades": 0,
    "fwd_win_days": 0,
-   "back_days": 0,
-   "back_net": 0,
-   "back_gross": 0,
-   "back_cost": 0,
-   "back_trades": 0,
-   "back_win_days": 0,
-   "back_worst": 0.0
+   "back_days": 45,
+   "back_net": -0.19659999999999994,
+   "back_gross": 6.0434,
+   "back_cost": 6.24,
+   "back_trades": 52,
+   "back_win_days": 12,
+   "back_worst": -0.8583
   },
   {
    "market": "Germany",
@@ -452,13 +452,13 @@
    "fwd_net": 0,
    "fwd_trades": 0,
    "fwd_win_days": 0,
-   "back_days": 0,
-   "back_net": 0,
-   "back_gross": 0,
-   "back_cost": 0,
+   "back_days": 45,
+   "back_net": 5.5908999999999995,
+   "back_gross": 5.5908999999999995,
+   "back_cost": 0.0,
    "back_trades": 0,
-   "back_win_days": 0,
-   "back_worst": 0.0
+   "back_win_days": 26,
+   "back_worst": -2.5847
   },
   {
    "market": "Japan",
