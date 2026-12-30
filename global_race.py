@@ -313,10 +313,10 @@ def sheet_rows(b, status, today):
     started = any(x["fwd_days"] for x in b)
     key = "fwd_net" if started else "back_net"
     ranked = sorted(b, key=lambda x: -x[key])
-    rows = [["Global strategy race: 5 strategies x 7 markets, each on the market's main index ETF, net of trading costs. "
-             "Simulation only, no orders."],
+    rows = [["Global strategy race: 5 index-ETF strategies in 7 markets, plus 2 stock strategies in the US and India, "
+             "all net of trading costs. Simulation only, no orders."],
             ["Forward race: %d trading days from %s (each market counts its own sessions). Backtest: the earlier sessions "
-             "Yahoo still has (about 45). A$ = result on an A$10,000 account, exchange-rate moves ignored. Updated %s."
+             "Yahoo still has (about 45 for the ETFs; the stock strategies since August). A$ = result on an A$10,000 account, exchange-rate moves ignored. Updated %s."
              % (FORWARD_DAYS, FORWARD_FROM, today)],
             ["Costs per round trip: " + "; ".join("%s %.0f bps" % (m[1], cost_bps(m)) for m in MARKETS)
              + ". Buy and hold has no costs."],
