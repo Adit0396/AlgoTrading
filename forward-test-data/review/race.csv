@@ -490,4 +490,10 @@ date,strategy,trades,pnl,detail
 2026-12-29,sip,3,-115.44,SGLY short -$49.96; YOU short -$27.17; IONQ long -$38.31
 2026-12-29,vwap,6,6.93,6 flips; +$6.93
 2026-12-29,momentum,1,-0.06,SPY short -$0.06 (first half hour -0.04%)
-2026-12-29,noise,0,0,stayed inside the noise area
+2026-12-29,noise,0,0.0,stayed inside the noise area
+2026-12-30,v2,3,-54.33,MSFT -$35.80; DELL -$49.92; IONQ +$31.39
+2026-12-30,learned,3,-54.33,Current rule: MSFT DELL IONQ
+2026-12-30,sip,2,-60.82,SUNB long not triggered; AVPT long -$14.35; SGLY long -$46.47
+2026-12-30,vwap,6,20.39,6 flips; +$20.39
+2026-12-30,momentum,1,-2.88,SPY short -$2.88 (first half hour -0.01%)
+2026-12-30,noise,2,0.03,SPY short +$2.19; SPY short -$2.16

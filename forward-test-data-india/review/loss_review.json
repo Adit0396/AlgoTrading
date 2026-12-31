@@ -1911,5 +1911,62 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 788.62
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "ABSLAMC",
+  "name": "Aditya Birla Sun Life AMC Ltd.",
+  "outcome": "stop",
+  "exit_time": "14:25",
+  "pnl": -4978.0,
+  "wrong": "Chased the breakout (2.41% above the range); Wide stop (risk 3.48% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "BAJFINANCE",
+  "name": "Bajaj Finance Ltd.",
+  "outcome": "stop",
+  "exit_time": "11:20",
+  "pnl": -4983.85,
+  "wrong": "Chased the breakout (0.74% above the range); Wide stop (risk 1.70% of price)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if chased the breakout",
+   "skip if wide stop"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -4859.0
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "BHARTIARTL",
+  "name": "Bharti Airtel Ltd.",
+  "outcome": "stop",
+  "exit_time": "13:10",
+  "pnl": -4427.5,
+  "wrong": "Chased the breakout (0.59% above the range)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Buy the pullback"
+  ],
+  "skips": [
+   "skip if chased the breakout"
+  ],
+  "best": "Buy the pullback (no trade)",
+  "best_pnl": 0.0
  }
 ]

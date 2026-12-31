@@ -498,3 +498,9 @@ date,strategy,trades,pnl,detail
 2026-12-29,vwap,5,3026.77,"5 flips; +₹3,026.77"
 2026-12-29,momentum,1,679.02,NIFTYBEES long +₹679.02 (first half hour +0.13%)
 2026-12-29,noise,1,920.08,NIFTYBEES short +₹920.08
+2026-12-30,v2,3,-14389.35,"BHARTIARTL -₹4,427.50; BAJFINANCE -₹4,983.85; ABSLAMC -₹4,978.00"
+2026-12-30,learned,3,-14389.35,Current rule: BHARTIARTL BAJFINANCE ABSLAMC
+2026-12-30,sip,1,-1433.42,"EMAMILTD long not triggered; WOCKPHARMA long not triggered; KAYNES short -₹1,433.42"
+2026-12-30,vwap,4,6405.16,"4 flips; +₹6,405.16"
+2026-12-30,momentum,1,-767.8,NIFTYBEES long -₹767.80 (first half hour +1.03%)
+2026-12-30,noise,3,-2351.89,"NIFTYBEES long -₹533.51; NIFTYBEES long -₹1,171.63; NIFTYBEES short -₹646.75"

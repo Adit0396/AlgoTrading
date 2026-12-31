@@ -1612,5 +1612,45 @@
   ],
   "best": "Buy the pullback",
   "best_pnl": -12.66
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "DELL",
+  "name": "Dell Technologies Inc.",
+  "outcome": "stop",
+  "exit_time": "11:15",
+  "pnl": -49.8,
+  "wrong": "Market falling at entry (index -0.04% since the open)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -41.08
+ },
+ {
+  "date": "2026-12-30",
+  "symbol": "MSFT",
+  "name": "Microsoft Corporation",
+  "outcome": "stop",
+  "exit_time": "12:55",
+  "pnl": -35.8,
+  "wrong": "Market falling at entry (index -0.04% since the open); Ordinary volume (0.4x usual volume)",
+  "after": "was up 0.5R before turning down",
+  "fixes": [
+   [
+    "Target 0.5R",
+    17.9
+   ]
+  ],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if ordinary volume"
+  ],
+  "best": "Target 0.5R",
+  "best_pnl": 17.9
  }
 ]
