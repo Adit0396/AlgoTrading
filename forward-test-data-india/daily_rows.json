@@ -671,6 +671,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    32,
    59
+  ],
+  [
+   "'2026-12-31",
+   "'DIXON (Dixon Technologies (India) Ltd.) target; HINDALCO (Hindalco Industries Ltd.) stop; POLYCAB (Polycab India Ltd.) stop",
+   3,
+   1,
+   2,
+   0,
+   -5073.76,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   48,
+   64
   ]
  ]
 }
