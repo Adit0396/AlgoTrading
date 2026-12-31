@@ -1831,6 +1831,11 @@ date,market,strategy,trades,gross_pct,cost_pct,net_pct,detail
 2026-12-29,us,vwap,6,-0.0488,0.3,-0.3488,6 flips
 2026-12-29,us_stocks,sip,3,-2.3088,0.24,-2.5488,SGLY short -$49.96; YOU short -$27.17; IONQ long -$38.31
 2026-12-29,us_stocks,v2,3,1.1974,0.24,0.9574,SPCX +$49.06; META -$13.98; CSCO +$24.79
+2026-12-30,de,hold,0,0.2696,0.0,0.2696,close to close
+2026-12-30,de,momentum,1,0.0,0.12,-0.12,long
+2026-12-30,de,noise,1,-0.018,0.12,-0.138,long back inside
+2026-12-30,de,orb,1,-0.2567,0.12,-0.3767,long stop
+2026-12-30,de,vwap,6,0.0025,0.72,-0.7175,6 flips
 2026-12-30,hk,hold,0,0.97,0.0,0.97,close to close
 2026-12-30,hk,momentum,1,0.0874,0.19,-0.1026,long
 2026-12-30,hk,noise,1,0.0,0.19,-0.19,long closed at bell
@@ -1841,8 +1846,22 @@ date,market,strategy,trades,gross_pct,cost_pct,net_pct,detail
 2026-12-30,in,noise,4,-0.488,0.2934,-0.7814,"long back inside, long back inside, short back inside, short closed at bell"
 2026-12-30,in,orb,1,-0.5027,0.0733,-0.5761,long stop
 2026-12-30,in,vwap,4,1.2645,0.2934,0.9711,4 flips
+2026-12-30,in_stocks,sip,1,-0.2867,0.1519,-0.4386,"EMAMILTD long not triggered; WOCKPHARMA long not triggered; KAYNES short -₹1,433.42"
+2026-12-30,in_stocks,v2,3,-2.8779,0.4557,-3.3336,"BHARTIARTL -₹4,427.50; BAJFINANCE -₹4,983.85; ABSLAMC -₹4,978.00"
 2026-12-30,jp,hold,0,0.49,0.0,0.49,close to close
 2026-12-30,jp,momentum,1,-0.0157,0.18,-0.1957,short
 2026-12-30,jp,noise,1,-0.2355,0.18,-0.4155,long back inside
 2026-12-30,jp,orb,1,-0.3487,0.18,-0.5287,short stop
 2026-12-30,jp,vwap,6,0.2847,1.08,-0.7953,6 flips
+2026-12-30,uk,hold,0,0.094,0.0,0.094,close to close
+2026-12-30,uk,momentum,1,-0.0188,0.14,-0.1588,long
+2026-12-30,uk,noise,0,0,0.0,0.0,stayed inside
+2026-12-30,uk,orb,1,0.106,0.14,-0.034,short close
+2026-12-30,uk,vwap,9,-0.2643,1.26,-1.5243,9 flips
+2026-12-30,us,hold,0,-0.9019,0.0,-0.9019,close to close
+2026-12-30,us,momentum,1,-0.0658,0.05,-0.1158,short
+2026-12-30,us,noise,2,0.1067,0.1,0.0067,"short back inside, short closed at bell"
+2026-12-30,us,orb,1,0.7644,0.05,0.7144,short close
+2026-12-30,us,vwap,5,0.5253,0.25,0.2753,5 flips
+2026-12-30,us_stocks,sip,2,-1.2164,0.16,-1.3764,SUNB long not triggered; AVPT long -$14.35; SGLY long -$46.47
+2026-12-30,us_stocks,v2,3,-1.0866,0.24,-1.3266,MSFT -$35.80; DELL -$49.92; IONQ +$31.39
