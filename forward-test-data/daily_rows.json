@@ -539,6 +539,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    48,
    108
+  ],
+  [
+   "'2026-12-30",
+   "'DELL (Dell Technologies Inc.) stop; IONQ (IonQ, Inc.) closed 3:55; MSFT (Microsoft Corporation) stop",
+   3,
+   0,
+   2,
+   1,
+   -54.21,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   47,
+   89
   ]
  ]
 }

@@ -43,3 +43,4 @@ date,picks,trades,target,stop,flat,day_pnl,running_pnl,candidates,broke_out
 2026-12-24,"AAPL (Apple Inc.) not scored; AMD (Advanced Micro Devices, Inc.) stop; NVDA (NVIDIA Corporation) stop",2,0,2,0,-98.01,-198.01,118,140
 2026-12-28,"MU (Micron Technology, Inc.) closed 3:55; NVDA (NVIDIA Corporation) target; SNDK (Sandisk Corporation) closed 3:55",3,1,0,2,37.09,-160.92,87,105
 2026-12-29,"CSCO (Cisco Systems, Inc.) closed 3:55; META (Meta Platforms, Inc.) stop; SPCX (Space Exploration Technologies Corp.) target",3,1,1,1,59.65,-101.27,48,108
+2026-12-30,"DELL (Dell Technologies Inc.) stop; IONQ (IonQ, Inc.) closed 3:55; MSFT (Microsoft Corporation) stop",3,0,2,1,-54.21,-155.48,47,89
