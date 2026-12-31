@@ -1,9 +1,9 @@
 {
- "sessions": 17,
+ "sessions": 18,
  "orders": 26,
  "filled": 11,
  "not_triggered": 15,
- "skipped_late": 3,
+ "skipped_late": 4,
  "missed_days": 0,
  "wins": 2,
  "net": -637.35,
@@ -79,6 +79,10 @@
   ],
   [
    "2026-12-30",
+   0
+  ],
+  [
+   "2026-12-31",
    0
   ]
  ]
