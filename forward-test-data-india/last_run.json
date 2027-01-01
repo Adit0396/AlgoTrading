@@ -1,13 +1,13 @@
 {
   "days": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "picks": [
-        "POLYCAB",
-        "HINDALCO",
-        "DIXON"
+        "CUPID",
+        "PATANJALI",
+        "MCX"
       ],
-      "pnl_inr": -5073.76
+      "pnl_inr": 4026.57
     }
   ],
   "charts_loaded": 495,

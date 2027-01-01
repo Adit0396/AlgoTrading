@@ -683,6 +683,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    48,
    64
+  ],
+  [
+   "'2027-01-01",
+   "'CUPID (Cupid Ltd.) closed 3:15; MCX (Multi Commodity Exchange of India Ltd.) closed 3:15; PATANJALI (Patanjali Foods Ltd.) target",
+   3,
+   1,
+   0,
+   2,
+   4026.57,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   54,
+   59
   ]
  ]
 }
