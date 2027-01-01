@@ -551,6 +551,18 @@
    "=SUM(INDIRECT(\"G2:G\"&ROW()))",
    47,
    89
+  ],
+  [
+   "'2026-12-31",
+   "'NKE (Nike, Inc.) stop; SNOW (Snowflake Inc.) stop; VLO (Valero Energy Corporation) stop",
+   3,
+   0,
+   3,
+   0,
+   -117.7,
+   "=SUM(INDIRECT(\"G2:G\"&ROW()))",
+   36,
+   67
   ]
  ]
 }

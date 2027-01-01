@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:50:35Z",
+ "generated_at": "2027-01-01T02:01:15Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -27,20 +27,20 @@
   "news_hours": 18
  },
  "totals": {
-  "sessions": 45,
-  "trades": 134,
+  "sessions": 46,
+  "trades": 137,
   "target": 49,
-  "stop": 50,
+  "stop": 53,
   "flat": 35,
   "winners": 62,
-  "win_rate": 0.463,
-  "pnl_usd": -155.48,
-  "return_on_account": -0.0311,
-  "avg_r": -0.022,
-  "predicted_target_first_pct": 30.847,
-  "actual_target_first_pct": 36.6,
-  "predicted_stop_first_pct": 33.517,
-  "actual_stop_first_pct": 37.3
+  "win_rate": 0.453,
+  "pnl_usd": -273.18,
+  "return_on_account": -0.0546,
+  "avg_r": -0.044,
+  "predicted_target_first_pct": 31.132,
+  "actual_target_first_pct": 35.8,
+  "predicted_stop_first_pct": 33.985,
+  "actual_stop_first_pct": 38.7
  },
  "daily": [
   {
@@ -267,6 +267,11 @@
    "date": "2026-12-30",
    "pnl_usd": -54.21,
    "cumulative_usd": -155.48
+  },
+  {
+   "date": "2026-12-31",
+   "pnl_usd": -117.7,
+   "cumulative_usd": -273.18
   }
  ],
  "picks": [
@@ -9091,82 +9096,82 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-30T13:52:41+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Super Micro Is Down 12% in a Year. What Will It Take to Get SMCI Stock Back to $30?",
      "link": "https://www.tikr.com/blog/super-micro-is-down-12-in-a-year-what-will-it-take-to-get-smci-stock-back-to-30?ref=yahoofinance&tlnk=yf-261230-6g74v6vf&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T13:52:41+00:00",
+     "title": "Super Micro Is Down 12% in a Year. What Will It Take to Get SMCI Stock Back to $30?"
     },
     {
-     "time": "2026-12-30T13:21:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Good news, Gen Z: One-third of employers plan to hire more entry-level talent in 2027\u2014and only 1% are planning to replace jobs with AI",
      "link": "https://finance.yahoo.com/economy/articles/good-news-gen-z-one-132100802.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T13:21:00+00:00",
+     "title": "Good news, Gen Z: One-third of employers plan to hire more entry-level talent in 2027\u2014and only 1% are planning to replace jobs with AI"
     },
     {
-     "time": "2026-12-30T13:06:55+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "SpaceX Is \u201cthe Largest Single Customer of NVIDIA,\u201d per David Faber. One Buyer Now Swings Nvidia\u2019s Estimates",
      "link": "https://www.tikr.com/blog/spacex-is-the-largest-single-customer-of-nvidia-per-david-faber-one-buyer-now-swings-nvidias-estimates?ref=yahoofinance&tlnk=yf-261230-82f462q7&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T13:06:55+00:00",
+     "title": "SpaceX Is \u201cthe Largest Single Customer of NVIDIA,\u201d per David Faber. One Buyer Now Swings Nvidia\u2019s Estimates"
     },
     {
-     "time": "2026-12-30T13:00:27+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "HPE Stock Looks Cheap. Is It A Real Bargain?",
      "link": "https://www.trefis.com/stock/hpe/articles/640160/hpe-stock-looks-cheap-is-it-a-real-bargain/2026-12-30?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-30T13:00:27+00:00",
+     "title": "HPE Stock Looks Cheap. Is It A Real Bargain?"
     },
     {
-     "time": "2026-12-30T11:24:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Dell & 3 More Stocks With Strong Interest Coverage to Buy for 2027",
      "link": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-strong-112400085.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-30T11:24:00+00:00",
+     "title": "Dell & 3 More Stocks With Strong Interest Coverage to Buy for 2027"
     },
     {
-     "time": "2026-12-30T11:16:39+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Jim Cramer: \u201cMany Think\u201d DRAM Prices \u201cAre Peaking.\u201d Micron\u2019s Long-Term Contracts Have to Stop Another 2023",
      "link": "https://www.tikr.com/blog/jim-cramer-many-think-dram-prices-are-peaking-microns-long-term-contracts-have-to-stop-another-2023?ref=yahoofinance&tlnk=yf-261230-mfqp59wm&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-30T11:16:39+00:00",
+     "title": "Jim Cramer: \u201cMany Think\u201d DRAM Prices \u201cAre Peaking.\u201d Micron\u2019s Long-Term Contracts Have to Stop Another 2023"
     },
     {
-     "time": "2026-12-30T11:16:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth",
      "link": "https://finance.yahoo.com/technology/articles/everpures-hyperscaler-business-drives-long-111600666.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T11:16:00+00:00",
+     "title": "How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth"
     },
     {
-     "time": "2026-12-30T08:13:18+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Singapore hits Megaspeed\u2014the company at the center of Nvidia\u2019s China scandal\u2014with criminal charges",
      "link": "https://finance.yahoo.com/technology/ai/articles/singapore-hits-megaspeed-company-center-081318382.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T08:13:18+00:00",
+     "title": "Singapore hits Megaspeed\u2014the company at the center of Nvidia\u2019s China scandal\u2014with criminal charges"
     }
    ]
   },
@@ -9214,80 +9219,80 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-30T15:04:31+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "\u2018An Important Operational Milestone,\u2019 Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India\u2019s Largest Quantum Computer",
      "link": "https://247wallst.com/investing/2026/12/30/an-important-operational-milestone-says-rigetti-ceo-subodh-kulkarni-the-quantum-stock-has-lost-53-this-year-despite-delivering-indias-largest-quantum-computer/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "people"
      ],
-     "important": false
+     "time": "2026-12-30T15:04:31+00:00",
+     "title": "\u2018An Important Operational Milestone,\u2019 Says Rigetti CEO Subodh Kulkarni. The Quantum Stock Has Lost 53% This Year Despite Delivering India\u2019s Largest Quantum Computer"
     },
     {
-     "time": "2026-12-30T14:20:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
      "link": "https://www.fool.com/investing/2026/12/30/why-ionq-looks-like-the-quantum-stock-to-own-as-it-joins-the-s-and-p-midcap-400/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-30T14:20:02+00:00",
+     "title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400"
     },
     {
-     "time": "2026-12-30T13:35:50+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "What IonQ to Joinning the S&P MidCap 400 Means for the Stock",
      "link": "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T13:35:50+00:00",
+     "title": "What IonQ to Joinning the S&P MidCap 400 Means for the Stock"
     },
     {
-     "time": "2026-12-30T13:00:27+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "How Low Can D-Wave Stock Go?",
      "link": "https://www.trefis.com/stock/qbts/articles/640162/how-low-can-d-wave-stock-go/2026-12-30?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T13:00:27+00:00",
+     "title": "How Low Can D-Wave Stock Go?"
     },
     {
-     "time": "2026-12-30T10:21:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Meet the Cornerstone Quantum Computing Stock Billionaires Have Piled Into for 2027 (It's Not IonQ, Rigetti Computing, or D-Wave Quantum!)",
      "link": "https://www.fool.com/investing/2026/12/30/meet-cornerstone-quantum-computing-stock-billionaires-piled-into-2027-not-ionq-rigetti-or-dwave-quantum/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T10:21:02+00:00",
+     "title": "Meet the Cornerstone Quantum Computing Stock Billionaires Have Piled Into for 2027 (It's Not IonQ, Rigetti Computing, or D-Wave Quantum!)"
     },
     {
-     "time": "2026-12-30T05:47:21+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Rigetti Sinks 20% in a Week as the Chip Export Bill Drags Quantum Stocks Down. Is the Selloff Overdone?",
      "link": "https://www.tikr.com/blog/rigetti-sinks-20-in-a-week-as-the-chip-export-bill-drags-quantum-stocks-down-is-the-selloff-overdone?ref=yahoofinance&tlnk=yf-261230-658x9rhg&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T05:47:21+00:00",
+     "title": "Rigetti Sinks 20% in a Week as the Chip Export Bill Drags Quantum Stocks Down. Is the Selloff Overdone?"
     },
     {
-     "time": "2026-12-30T04:35:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
      "link": "https://www.fool.com/investing/2026/12/29/prediction-down-60-this-is-what-a-usd10-000-investment-in-ionq-could-be-worth-by-year-end-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T04:35:02+00:00",
+     "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027"
     },
     {
-     "time": "2026-12-30T01:07:38+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "IonQ Stock Is Up 8.4% What's Changed After S&P MidCap 400 Addition",
      "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-8-4-whats-010738104.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-30T01:07:38+00:00",
+     "title": "IonQ Stock Is Up 8.4% What's Changed After S&P MidCap 400 Addition"
     }
    ]
   },
@@ -9332,6 +9337,219 @@
    "breakout_price": 465.0,
    "rank": 1.0,
    "candidates": 47.0,
+   "rule": "v3",
+   "news": []
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "NKE",
+   "name": "Nike, Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 32.42,
+   "stop": 32.22,
+   "target": 32.62,
+   "risk_per_share": 0.2,
+   "shares": 154.0,
+   "position_usd": 4992.68,
+   "max_loss_usd": 30.8,
+   "tm_target_pct": 45.2,
+   "tm_stop_pct": 54.5,
+   "tm_neither_pct": 0.4,
+   "tm_green_pct": 45.4,
+   "tm_avg_r": -0.093,
+   "hist_fired": 31.0,
+   "hist_target": 10.0,
+   "hist_stop": 12.0,
+   "hist_close": 9.0,
+   "hist_avg_r": -0.015,
+   "verdict": "Close to a coin flip: target first 45.2 % vs stop first 54.5 %.",
+   "actual_outcome": "stop",
+   "exit_time": "10:50",
+   "exit_price": 32.22,
+   "r_multiple": -1.0,
+   "pnl_usd": -30.8,
+   "dollar_volume_to_1015": 118605633.0,
+   "scan_hits": 67.0,
+   "seed": 19.0,
+   "run_at": "2027-01-01 01:57 UTC",
+   "note": "",
+   "news_before_entry": "3 items (deal, earnings, risk); latest: Down 49% YTD, Is Nike Stock a Discount or a Bull Trap?",
+   "or_high": 32.38,
+   "or_low": 32.06,
+   "breakout_pct": 0.12,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 32.38,
+   "rank": 2.0,
+   "candidates": 36.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-31T14:39:21+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Down 49% YTD, Is Nike Stock a Discount or a Bull Trap?",
+     "link": "https://www.barchart.com/story/news/9494294/down-49-ytd-is-nike-stock-a-discount-or-a-bull-trap?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-31T13:03:05+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "A $600,000 Portfolio in Regions Financial, Nike and Atlantic Union Bankshares Pays $30,030 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "link": "https://www.tikr.com/blog/a-600000-portfolio-in-regions-financial-nike-and-atlantic-union-bankshares-pays-29235-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-q3m4c9xj&.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-30T21:39:27+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "After a Nike deal collapsed, fitness brand faces bankruptcy woes",
+     "link": "https://www.thestreet.com/retail/peloton-rival-fitlab-assault-fitness-faces-chapter-11-bankruptcy-deadline?.tsrc=rss",
+     "tags": [
+      "deal",
+      "risk"
+     ],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "SNOW",
+   "name": "Snowflake Inc.",
+   "entry_time": "10:15 AM",
+   "entry": 314.48,
+   "stop": 310.09,
+   "target": 318.87,
+   "risk_per_share": 4.39,
+   "shares": 11.0,
+   "position_usd": 3459.28,
+   "max_loss_usd": 48.29,
+   "tm_target_pct": 42.2,
+   "tm_stop_pct": 51.3,
+   "tm_neither_pct": 6.6,
+   "tm_green_pct": 45.3,
+   "tm_avg_r": -0.093,
+   "hist_fired": 32.0,
+   "hist_target": 9.0,
+   "hist_stop": 12.0,
+   "hist_close": 11.0,
+   "hist_avg_r": -0.131,
+   "verdict": "Close to a coin flip: target first 42.2 % vs stop first 51.3 %.",
+   "actual_outcome": "stop",
+   "exit_time": "11:15",
+   "exit_price": 310.09,
+   "r_multiple": -1.0,
+   "pnl_usd": -48.29,
+   "dollar_volume_to_1015": 187375400.0,
+   "scan_hits": 67.0,
+   "seed": 19.0,
+   "run_at": "2027-01-01 01:57 UTC",
+   "note": "",
+   "news_before_entry": "5 items (earnings); latest: Buying Anthropic Now Is A Bet On 2026",
+   "or_high": 311.93,
+   "or_low": 308.26,
+   "breakout_pct": 0.82,
+   "breakout_time": "9:50 AM",
+   "breakout_price": 313.35,
+   "rank": 1.0,
+   "candidates": 36.0,
+   "rule": "v3",
+   "news": [
+    {
+     "time": "2026-12-31T13:20:19+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Buying Anthropic Now Is A Bet On 2026",
+     "link": "https://www.trefis.com/stock/ant/articles/640682/buying-anthropic-now-is-a-bet-on-2026/2026-12-31?.tsrc=rss",
+     "tags": [
+      "earnings"
+     ],
+     "important": false
+    },
+    {
+     "time": "2026-12-31T10:05:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
+     "link": "https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-31T06:41:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-snowflake-064100646.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-31T03:12:42+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Missed Snowflake (SNOW)'s Run? What Holders Had To Believe",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/missed-snowflake-snow-run-holders-031242461.html?.tsrc=rss",
+     "tags": [],
+     "important": false
+    },
+    {
+     "time": "2026-12-31T03:05:02+00:00",
+     "source": "Yahoo Finance",
+     "kind": "headline",
+     "title": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+     "link": "https://www.fool.com/coverage/better-buy/2026/12/30/fastly-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+     "tags": [],
+     "important": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "VLO",
+   "name": "Valero Energy Corporation",
+   "entry_time": "10:15 AM",
+   "entry": 383.47,
+   "stop": 380.5,
+   "target": 386.44,
+   "risk_per_share": 2.97,
+   "shares": 13.0,
+   "position_usd": 4985.11,
+   "max_loss_usd": 38.61,
+   "tm_target_pct": 42.8,
+   "tm_stop_pct": 56.5,
+   "tm_neither_pct": 0.7,
+   "tm_green_pct": 43.2,
+   "tm_avg_r": -0.137,
+   "hist_fired": 28.0,
+   "hist_target": 9.0,
+   "hist_stop": 12.0,
+   "hist_close": 7.0,
+   "hist_avg_r": -0.088,
+   "verdict": "Leans toward the stop: target first 42.8 % vs stop first 56.5 %.",
+   "actual_outcome": "stop",
+   "exit_time": "10:35",
+   "exit_price": 380.5,
+   "r_multiple": -1.0,
+   "pnl_usd": -38.61,
+   "dollar_volume_to_1015": 111760339.0,
+   "scan_hits": 67.0,
+   "seed": 19.0,
+   "run_at": "2027-01-01 01:57 UTC",
+   "note": "",
+   "news_before_entry": "no headlines in the 18 hours before entry",
+   "or_high": 382.74,
+   "or_low": 378.27,
+   "breakout_pct": 0.19,
+   "breakout_time": "10:10 AM",
+   "breakout_price": 382.99,
+   "rank": 3.0,
+   "candidates": 36.0,
    "rule": "v3",
    "news": []
   }
