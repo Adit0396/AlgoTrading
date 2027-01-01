@@ -504,3 +504,9 @@ date,strategy,trades,pnl,detail
 2026-12-30,vwap,4,6405.16,"4 flips; +₹6,405.16"
 2026-12-30,momentum,1,-767.8,NIFTYBEES long -₹767.80 (first half hour +1.03%)
 2026-12-30,noise,3,-2351.89,"NIFTYBEES long -₹533.51; NIFTYBEES long -₹1,171.63; NIFTYBEES short -₹646.75"
+2026-12-31,v2,3,-5073.76,"POLYCAB -₹4,921.00; HINDALCO -₹4,997.76; DIXON +₹4,845.00"
+2026-12-31,learned,3,-5073.76,Current rule: POLYCAB HINDALCO DIXON
+2026-12-31,sip,2,-6641.63,"TEJASNET short -₹1,820.16; VOLTAS short not triggered; PATANJALI long -₹4,821.47"
+2026-12-31,vwap,12,-3232.81,"12 flips; -₹3,232.81"
+2026-12-31,momentum,1,764.72,NIFTYBEES long +₹764.72 (first half hour +0.19%)
+2026-12-31,noise,2,-1142.69,"NIFTYBEES long -₹1,907.41; NIFTYBEES long +₹764.72"

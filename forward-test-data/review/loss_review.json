@@ -1518,7 +1518,7 @@
   "outcome": "stop",
   "exit_time": "12:35",
   "pnl": -48.33,
-  "wrong": "Ordinary volume (0.5x usual volume)",
+  "wrong": "Ordinary volume (0.6x usual volume)",
   "after": "",
   "fixes": [],
   "avoided": [],
@@ -1652,5 +1652,64 @@
   ],
   "best": "Target 0.5R",
   "best_pnl": 17.9
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "NKE",
+  "name": "Nike, Inc.",
+  "outcome": "stop",
+  "exit_time": "10:50",
+  "pnl": -30.8,
+  "wrong": "Market falling at entry (index -0.23% since the open); Fresh breakout (broke out at 10:10); Ordinary volume (0.7x usual volume)",
+  "after": "",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout",
+   "skip if ordinary volume"
+  ],
+  "best": "Stop at range low",
+  "best_pnl": 0.0
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "SNOW",
+  "name": "Snowflake Inc.",
+  "outcome": "stop",
+  "exit_time": "11:15",
+  "pnl": -48.29,
+  "wrong": "Market falling at entry (index -0.23% since the open); Chased the breakout (0.82% above the range)",
+  "after": "",
+  "fixes": [],
+  "avoided": [],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if chased the breakout"
+  ],
+  "best": "Buy the pullback",
+  "best_pnl": -29.44
+ },
+ {
+  "date": "2026-12-31",
+  "symbol": "VLO",
+  "name": "Valero Energy Corporation",
+  "outcome": "stop",
+  "exit_time": "10:35",
+  "pnl": -38.61,
+  "wrong": "Market falling at entry (index -0.23% since the open); Fresh breakout (broke out at 10:10)",
+  "after": "stopped within 20 minutes",
+  "fixes": [],
+  "avoided": [
+   "Wait 15 minutes"
+  ],
+  "skips": [
+   "skip if market falling at entry",
+   "skip if fresh breakout"
+  ],
+  "best": "Wait 15 minutes (no trade)",
+  "best_pnl": 0.0
  }
 ]

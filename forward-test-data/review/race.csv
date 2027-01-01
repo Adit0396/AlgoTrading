@@ -497,3 +497,9 @@ date,strategy,trades,pnl,detail
 2026-12-30,vwap,6,20.39,6 flips; +$20.39
 2026-12-30,momentum,1,-2.88,SPY short -$2.88 (first half hour -0.01%)
 2026-12-30,noise,2,0.03,SPY short +$2.19; SPY short -$2.16
+2026-12-31,v2,3,-119.24,SNOW -$48.29; NKE -$32.34; VLO -$38.61
+2026-12-31,learned,3,-119.24,Current rule: SNOW NKE VLO
+2026-12-31,sip,2,-22.24,EPD short -$7.95; FCX long not triggered; SCCO long -$14.29
+2026-12-31,vwap,6,17.22,6 flips; +$17.22
+2026-12-31,momentum,1,2.21,SPY short +$2.21 (first half hour -0.31%)
+2026-12-31,noise,2,10.45,SPY short +$19.86; SPY short -$9.41
