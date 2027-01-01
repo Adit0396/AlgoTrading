@@ -1,0 +1,54 @@
+{
+ "date": "2027-01-01",
+ "published_min": 573,
+ "published_utc": "2027-01-01T04:02:29",
+ "rule": "Stocks in Play ORB, 15-min range, stop 25% of ATR, buying only, Rs 10,000 account",
+ "charts": 495,
+ "failed": 1,
+ "picks": [
+  {
+   "symbol": "JBMA",
+   "name": "JBM Auto Ltd.",
+   "rel_vol": 13.28,
+   "range_high": 468.95001220703125,
+   "range_low": 428.1000061035156,
+   "open": 430.25,
+   "atr": 22.2,
+   "trigger": 469.0,
+   "limit": 470.45,
+   "stop": 463.45,
+   "qty": 18,
+   "value": 8442,
+   "risk": 100,
+   "status": "order"
+  },
+  {
+   "symbol": "PATANJALI",
+   "name": "Patanjali Foods Ltd.",
+   "rel_vol": 3.78,
+   "range_high": 253.4499969482422,
+   "range_low": 234.39999389648438,
+   "open": 250.0,
+   "atr": 24.13,
+   "status": "skip: range fell (would be a short)"
+  },
+  {
+   "symbol": "SUMICHEM",
+   "name": "Sumitomo Chemical India Ltd.",
+   "rel_vol": 3.45,
+   "range_high": 346.70001220703125,
+   "range_low": 336.04998779296875,
+   "open": 338.1499938964844,
+   "atr": 13.91,
+   "trigger": 346.75,
+   "limit": 347.8,
+   "stop": 343.25,
+   "qty": 28,
+   "value": 9709,
+   "risk": 98,
+   "status": "skip: already broke out before the alert"
+  }
+ ],
+ "live": null,
+ "alert": "PAPER (practise, don't place) ORB 2027-01-01, 09:33 IST\n1) BUY JBMA 18 sh, Intraday, SL: trigger 469.00, limit 470.45. Once filled: SELL SL-M trigger 463.45. Close by 3:15 PM IST.\n- PATANJALI: range fell (would be a short)\n- SUMICHEM: already broke out before the alert"
+}
