@@ -53,3 +53,6 @@ date,symbol,name,rel_vol,status,published,trigger,limit,stop,qty,entry,entry_tim
 2026-12-31,PATANJALI,Patanjali Foods Ltd.,5.65,skip: already broke out before the alert,09:33,,,,,,,,,,,,,,,
 2026-12-31,TEJASNET,Tejas Networks Ltd.,25.2,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
 2026-12-31,VOLTAS,Voltas Ltd.,9.07,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2027-01-01,JBMA,JBM Auto Ltd.,13.28,order,09:33,469.0,470.45,463.45,18,,,,,not triggered,,,,,not triggered,0.0
+2027-01-01,PATANJALI,Patanjali Foods Ltd.,3.78,skip: range fell (would be a short),09:33,,,,,,,,,,,,,,,
+2027-01-01,SUMICHEM,Sumitomo Chemical India Ltd.,3.45,skip: already broke out before the alert,09:33,,,,,,,,,,,,,,,
