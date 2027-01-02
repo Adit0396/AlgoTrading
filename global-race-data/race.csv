@@ -1879,3 +1879,10 @@ date,market,strategy,trades,gross_pct,cost_pct,net_pct,detail
 2026-12-31,us,vwap,8,-0.0305,0.4,-0.4305,8 flips
 2026-12-31,us_stocks,sip,2,-0.4448,0.16,-0.6048,EPD short -$7.95; FCX long not triggered; SCCO long -$14.29
 2026-12-31,us_stocks,v2,3,-2.3848,0.24,-2.6248,SNOW -$48.29; NKE -$32.34; VLO -$38.61
+2027-01-01,in,hold,0,0.7733,0.0,0.7733,close to close
+2027-01-01,in,momentum,1,0.0484,0.0733,-0.0249,long
+2027-01-01,in,noise,3,0.1836,0.22,-0.0365,"long back inside, long back inside, long closed at bell"
+2027-01-01,in,orb,1,0.434,0.0733,0.3606,long close
+2027-01-01,in,vwap,5,0.4659,0.3667,0.0992,5 flips
+2027-01-01,in_stocks,sip,2,-1.4009,0.3038,-1.7047,"JBMA long not triggered; PATANJALI short -₹4,999.44; SUMICHEM long -₹2,005.05"
+2027-01-01,in_stocks,v2,3,0.8053,0.4557,0.3496,"CUPID +₹241.92; PATANJALI +₹4,993.65; MCX -₹1,209.00"
