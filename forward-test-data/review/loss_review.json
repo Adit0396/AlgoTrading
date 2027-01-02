@@ -1518,7 +1518,7 @@
   "outcome": "stop",
   "exit_time": "12:35",
   "pnl": -48.33,
-  "wrong": "Ordinary volume (0.6x usual volume)",
+  "wrong": "Ordinary volume (0.5x usual volume)",
   "after": "",
   "fixes": [],
   "avoided": [],

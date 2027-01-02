@@ -510,3 +510,9 @@ date,strategy,trades,pnl,detail
 2026-12-31,vwap,12,-3232.81,"12 flips; -₹3,232.81"
 2026-12-31,momentum,1,764.72,NIFTYBEES long +₹764.72 (first half hour +0.19%)
 2026-12-31,noise,2,-1142.69,"NIFTYBEES long -₹1,907.41; NIFTYBEES long +₹764.72"
+2027-01-01,v2,3,4026.57,"CUPID +₹241.92; PATANJALI +₹4,993.65; MCX -₹1,209.00"
+2027-01-01,learned,3,4026.57,Current rule: CUPID PATANJALI MCX
+2027-01-01,sip,2,-7004.49,"JBMA long not triggered; PATANJALI short -₹4,999.44; SUMICHEM long -₹2,005.05"
+2027-01-01,vwap,5,2518.8,"5 flips; +₹2,518.80"
+2027-01-01,momentum,1,-449.82,NIFTYBEES short -₹449.82 (first half hour -0.19%)
+2027-01-01,noise,1,86.53,NIFTYBEES long +₹86.53
