@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:01:15Z",
+ "generated_at": "2027-01-02T02:03:01Z",
  "simulation_only": true,
  "settings": {
   "market": "US",
@@ -9384,36 +9384,36 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-31T14:39:21+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Down 49% YTD, Is Nike Stock a Discount or a Bull Trap?",
      "link": "https://www.barchart.com/story/news/9494294/down-49-ytd-is-nike-stock-a-discount-or-a-bull-trap?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-31T14:39:21+00:00",
+     "title": "Down 49% YTD, Is Nike Stock a Discount or a Bull Trap?"
     },
     {
-     "time": "2026-12-31T13:03:05+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "A $600,000 Portfolio in Regions Financial, Nike and Atlantic Union Bankshares Pays $30,030 a Year in Dividends. Here\u2019s What Happens if One Cuts",
      "link": "https://www.tikr.com/blog/a-600000-portfolio-in-regions-financial-nike-and-atlantic-union-bankshares-pays-29235-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-q3m4c9xj&.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-31T13:03:05+00:00",
+     "title": "A $600,000 Portfolio in Regions Financial, Nike and Atlantic Union Bankshares Pays $30,030 a Year in Dividends. Here\u2019s What Happens if One Cuts"
     },
     {
-     "time": "2026-12-30T21:39:27+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "After a Nike deal collapsed, fitness brand faces bankruptcy woes",
      "link": "https://www.thestreet.com/retail/peloton-rival-fitlab-assault-fitness-faces-chapter-11-bankruptcy-deadline?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "deal",
       "risk"
      ],
-     "important": false
+     "time": "2026-12-30T21:39:27+00:00",
+     "title": "After a Nike deal collapsed, fitness brand faces bankruptcy woes"
     }
    ]
   },
@@ -9461,51 +9461,51 @@
    "rule": "v3",
    "news": [
     {
-     "time": "2026-12-31T13:20:19+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Buying Anthropic Now Is A Bet On 2026",
      "link": "https://www.trefis.com/stock/ant/articles/640682/buying-anthropic-now-is-a-bet-on-2026/2026-12-31?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [
       "earnings"
      ],
-     "important": false
+     "time": "2026-12-31T13:20:19+00:00",
+     "title": "Buying Anthropic Now Is A Bet On 2026"
     },
     {
-     "time": "2026-12-31T10:05:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
      "link": "https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-31T10:05:02+00:00",
+     "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?"
     },
     {
-     "time": "2026-12-31T06:41:00+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo",
      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-snowflake-064100646.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-31T06:41:00+00:00",
+     "title": "The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo"
     },
     {
-     "time": "2026-12-31T03:12:42+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Missed Snowflake (SNOW)'s Run? What Holders Had To Believe",
      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-snowflake-snow-run-holders-031242461.html?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-31T03:12:42+00:00",
+     "title": "Missed Snowflake (SNOW)'s Run? What Holders Had To Believe"
     },
     {
-     "time": "2026-12-31T03:05:02+00:00",
-     "source": "Yahoo Finance",
+     "important": false,
      "kind": "headline",
-     "title": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
      "link": "https://www.fool.com/coverage/better-buy/2026/12/30/fastly-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+     "source": "Yahoo Finance",
      "tags": [],
-     "important": false
+     "time": "2026-12-31T03:05:02+00:00",
+     "title": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?"
     }
    ]
   },
